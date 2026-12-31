@@ -1,32 +1,35 @@
 # 每日個資 / 資安 / AI 雷達報告（2026-12-31）
 
-- **產出時間**：`2026-12-31 14:11 (UTC+8)`
-- **今日總篇數**：**211** 篇（個資 25 / 資安 72 / AI 157）
+- **產出時間**：`2026-12-31 14:13 (UTC+8)`
+- **今日總篇數**：**212** 篇（個資 26 / 資安 72 / AI 157）
 - **來源健康度**：**35 / 36**（含正常無新文 `ok_empty` 0 個、失敗 1 個）
 
 ## 今日重點摘要
 
-> 摘要 API 暫時異常，改顯示各分類熱度 Top 3 標題摘要
+> 由 gemini-3.5-flash-lite 綜合當日熱度 Top 10 文章自動彙整
 
 ### 個資（Privacy）
 
-- 【Hacker News】Sony updates PlayStation privacy policy with AI rules users can't opt out of
-- 【Hacker News】We have forgotten that privacy is a means, not a goal [video]
-- 【Hacker News】AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic
+- Sony更新PlayStation隱私權政策，新增使用者無法選擇退出的AI相關規則，引發外界對隱私與監控的討論。
+- 企業雲端軟體商Zoho遭受社交工程攻擊，導致員工工作帳號遭入侵，恐使客戶發票、合約及個人資料外洩。
+- 資安公司發現全球超過2,000個網站暗藏惡意程式，舊版iOS使用者僅需瀏覽網頁即可能導致個人資料遭到竊取。
+- 瑞興銀行疑似遭受資安事件影響關閉網銀，好市多亦傳出有870筆會員個資遭到存取，突顯個資保護的嚴峻挑戰。
 
 ### 資安（Security）
 
-- 【Hacker News】Software Isn't Having a Comeback. Cybersecurity Is
-- 【Hacker News】AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic
-- 【iThome】傳Anthropic阻止了駭客竊取Claude程式碼、敏感資料的行動
+- Anthropic成功偵測並阻止駭客企圖竊取Claude模型程式碼與敏感資料的行動，官方確認未造成資料外洩。
+- Google證實旗下Gemini 4 Hydrogen與Carbon的程式碼遭駭客利用員工憑證漏洞竊取，目前用戶資料未受影響。
+- 美國政府首度發布聯合聲明點名面臨AI威脅的密碼演算法，呼籲各界加速移轉至後量子密碼學（PQC）。
+- 勒索軟體組織Hyflock聲稱竊取三星資料並公開部分內容，要求資安公司驗證真實性以藉此施壓企業協商。
 
 ### AI（人工智慧）
 
-- 【Hacker News】How LLMs work, an intuitive and visual guide
-- 【Hacker News】Sony updates PlayStation privacy policy with AI rules users can't opt out of
-- 【Hacker News】The Most Important Question of the Post-AI Era
+- Hacker News熱門討論焦點被AI全面主導，其中多數話題集中於Anthropic與Claude，並延伸至隱私與審查議題。
+- Anthropic成功攔截企圖竊取Claude模型資料的駭客行動，凸顯頂尖AI巨頭面臨的高度資安與智慧財產權威脅。
+- Google確認Gemini 4系列模型的程式碼遭到攻擊者竊取，凸顯AI大廠的內部憑證與程式碼資安防護至關重要。
+- 美國政府警告超級智慧（SI）進展將威脅現有密碼學，促使各界加速推動後量子密碼學（PQC）以因應AI時代風險。
 
-## 個資 Top 10（共 25 篇）
+## 個資 Top 10（共 26 篇）
 
 1. **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**
    - 來源：Hacker News（國際）｜熱度：92.9（HN 722 pts / 423 msgs）｜發布時間：2026-12-29 19:37 UTC+8
@@ -36,18 +39,18 @@
    - 來源：Hacker News（國際）｜熱度：66.4（HN 62 pts / 38 msgs）｜發布時間：2026-12-30 04:40 UTC+8
 4. **[傳Anthropic阻止了駭客竊取Claude程式碼、敏感資料的行動](https://www.ithome.com.tw/news/181836)**
    - 來源：iThome（台灣）｜熱度：62.0（單一來源（新））｜發布時間：2026-12-31 14:09 UTC+8
-5. **[iPhone光開網頁就可能被盜個資！全球逾2千網站藏惡意程式](https://3c.ltn.com.tw/news/68872)**
+5. **[Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩](https://www.ithome.com.tw/news/181829)**
+   - 來源：iThome（台灣）｜熱度：60.0（單一來源（新））｜發布時間：2026-12-31 14:12 UTC+8
+6. **[iPhone光開網頁就可能被盜個資！全球逾2千網站藏惡意程式](https://3c.ltn.com.tw/news/68872)**
    - 來源：自由時報即時新聞（台灣）｜熱度：59.9（單一來源（新））｜發布時間：2026-12-31 14:00 UTC+8
-6. **[Google Confirms Hackers Stole Code From Two Gemini 4 AI Models](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/)**
+7. **[Google Confirms Hackers Stole Code From Two Gemini 4 AI Models](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/)**
    - 來源：Hackread（國際）｜熱度：59.8（單一來源（新））｜發布時間：2026-12-31 09:01 UTC+8
-7. **[聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性](https://www.ithome.com.tw/news/181826)**
+8. **[聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性](https://www.ithome.com.tw/news/181826)**
    - 來源：iThome（台灣）｜熱度：58.9（單一來源（新））｜發布時間：2026-12-31 11:35 UTC+8
-8. **[瑞興銀行疑遭駭關閉網銀，好市多 870 筆會員個資遭存取](https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13669)**
-   - 來源：資安人（台灣）｜熱度：58.0（單一來源（新））｜發布時間：2026-12-31 14:11 UTC+8
-9. **[Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)**
+9. **[瑞興銀行疑遭駭關閉網銀，好市多 870 筆會員個資遭存取](https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13669)**
+   - 來源：資安人（台灣）｜熱度：58.0（單一來源（新））｜發布時間：2026-12-31 14:13 UTC+8
+10. **[Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html)**
    - 來源：The Hacker News（國際）｜熱度：58.0（單一來源（新））｜發布時間：2026-12-31 09:18 UTC+8
-10. **[日本數位廳電子申請系統、檔案共享系統接連被駭，恐有大量個資外洩](https://www.ithome.com.tw/news/181833)**
-   - 來源：iThome（台灣）｜熱度：57.5（單一來源（新））｜發布時間：2026-12-31 12:58 UTC+8
 
 ## 資安 Top 10（共 72 篇）
 
@@ -59,28 +62,30 @@
    - 來源：iThome（台灣）｜熱度：62.0（單一來源（新））｜發布時間：2026-12-31 14:09 UTC+8
 4. **[Cybersecurity's Holiday from Hell](https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout)**
    - 來源：Hacker News（國際）｜熱度：60.7（HN 55 pts / 18 msgs）｜發布時間：2026-12-30 02:40 UTC+8
-5. **[iPhone光開網頁就可能被盜個資！全球逾2千網站藏惡意程式](https://3c.ltn.com.tw/news/68872)**
+5. **[Zoho員工遭社交工程攻擊，客戶發票與合約資訊恐外洩](https://www.ithome.com.tw/news/181829)**
+   - 來源：iThome（台灣）｜熱度：60.0（單一來源（新））｜發布時間：2026-12-31 14:12 UTC+8
+6. **[iPhone光開網頁就可能被盜個資！全球逾2千網站藏惡意程式](https://3c.ltn.com.tw/news/68872)**
    - 來源：自由時報即時新聞（台灣）｜熱度：59.9（單一來源（新））｜發布時間：2026-12-31 14:00 UTC+8
-6. **[美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學](https://www.ithome.com.tw/news/181835)**
+7. **[美國政府首度點名受AI威脅的密碼演算法，呼籲加速移轉至後量子密碼學](https://www.ithome.com.tw/news/181835)**
    - 來源：iThome（台灣）｜熱度：59.9（單一來源（新））｜發布時間：2026-12-31 13:56 UTC+8
-7. **[Google Confirms Hackers Stole Code From Two Gemini 4 AI Models](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/)**
+8. **[Google Confirms Hackers Stole Code From Two Gemini 4 AI Models](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/)**
    - 來源：Hackread（國際）｜熱度：59.8（單一來源（新））｜發布時間：2026-12-31 09:01 UTC+8
-8. **[營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎](https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/)**
+9. **[營運正常卻申報「重大資安事件」？Google Gemini 4 程式碼失竊，關鍵影響成謎](https://infosecu.technews.tw/2026/12/31/google-confirms-gemini-4-code-theft/)**
    - 來源：科技新報 TechNews（台灣）｜熱度：58.9（單一來源（新））｜發布時間：2026-12-31 11:40 UTC+8
-9. **[聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性](https://www.ithome.com.tw/news/181826)**
+10. **[聲稱竊取三星資料的Hyflock駭客疑公開部分資訊，還要資安公司驗證真實性](https://www.ithome.com.tw/news/181826)**
    - 來源：iThome（台灣）｜熱度：58.9（單一來源（新））｜發布時間：2026-12-31 11:35 UTC+8
-10. **[NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries](https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html)**
-   - 來源：The Hacker News（國際）｜熱度：58.4（單一來源（新））｜發布時間：2026-12-31 10:17 UTC+8
 
 ## AI Top 10（共 157 篇）
 
-1. **[How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)**
+1. **[LLM 如何運作：直覺且視覺化的指南](https://www.jonathanlhuang.com/llms/)**
+   - 原文標題：How LLMs work, an intuitive and visual guide
    - 來源：Hacker News（國際）｜熱度：97.7（HN 904 pts / 192 msgs）｜發布時間：2026-12-31 00:38 UTC+8
 2. **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**
    - 來源：Hacker News（國際）｜熱度：92.9（HN 722 pts / 423 msgs）｜發布時間：2026-12-29 19:37 UTC+8
 3. **[The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)**
    - 來源：Hacker News（國際）｜熱度：75.0（HN 58 pts / 66 msgs）｜發布時間：2026-12-31 07:16 UTC+8
-4. **[AI is going to kill us all](https://news.ycombinator.com/item?id=51123267)**
+4. **[AI 將毀滅我們所有人](https://news.ycombinator.com/item?id=51123267)**
+   - 原文標題：AI is going to kill us all
    - 來源：Hacker News（國際）｜熱度：68.5（HN 20 pts / 50 msgs）｜發布時間：2026-12-31 03:44 UTC+8
 5. **[AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643)**
    - 來源：Hacker News（國際）｜熱度：66.4（HN 62 pts / 38 msgs）｜發布時間：2026-12-30 04:40 UTC+8
@@ -92,7 +97,8 @@
    - 來源：iThome（台灣）｜熱度：59.9（單一來源（新））｜發布時間：2026-12-31 13:56 UTC+8
 9. **[Google Confirms Hackers Stole Code From Two Gemini 4 AI Models](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/)**
    - 來源：Hackread（國際）｜熱度：59.8（單一來源（新））｜發布時間：2026-12-31 09:01 UTC+8
-10. **[AI is taking away my vacation](https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation)**
+10. **[AI 正在剝奪我的假期](https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation)**
+   - 原文標題：AI is taking away my vacation
    - 來源：Hacker News（國際）｜熱度：59.7（HN 23 pts / 18 msgs）｜發布時間：2026-12-31 05:55 UTC+8
 
 ## 來源抓取狀態總覽
@@ -136,4 +142,4 @@
 | Ars Technica AI | 國際 | 媒體 | `ok` | 20 |  |
 | MarkTechPost | 國際 | 媒體 | `ok` | 10 |  |
 | arXiv cs.AI | 國際 | 媒體 | `disabled` | 0 | 平日論文量極大，易淹沒新聞版面，保留於設定檔供按需開啟。 |
-| Hacker News | 國際 | 社群 | `ok` | 128 |  |
+| Hacker News | 國際 | 社群 | `ok` | 137 |  |

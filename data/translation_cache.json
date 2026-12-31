@@ -1,1 +1,278 @@
-{}
+{
+  "https://theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
+    "title_zh": "Claude 的辦公室套件是邁向職場內容平庸化合乎邏輯的一步",
+    "summary_zh": "Claude 版本的 Google Docs 絕對有其道理。如果你花很多時間在工作中使用 Claude，而且我知道有人確實如此，那麼為什麼不直接在旁邊提供一個方便的地方來建立可共用的文件呢……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+    "title_zh": "國會對大型科技公司宏大計畫的指南",
+    "summary_zh": "民主黨人在 2026 年期中選舉中針對大型科技公司與 AI 監管發表了許多宏論。到了 1 月 3 日，他們將有機會將這些計畫付諸實行。這次選舉充斥著各種訊息…",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": {
+    "title_zh": "Anthropic 移除會默默掃描裝置的 Claude 功能",
+    "summary_zh": "在引發強烈反彈並被指控具備檢查功能後，Anthropic 已從 Claude Desktop 應用程式中移除了一個侵入性模組，該模組先前被用來默默蒐集部分使用者裝置的資訊。",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs": {
+    "title_zh": "如何讓 Google Docs 裡的 AI 彈出視窗消失",
+    "summary_zh": "以下是你需要採取的步驟，好讓那些討厭的「使用 Gemini 撰寫」彈出視窗消失。",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+    "title_zh": "Meta 一直在兜售關於 AI 的美好願景，但私底下其 AI 長卻描繪了不同的面貌",
+    "summary_zh": "如果你還認為有任何事情是私密的，不妨去問問 Alexandr Wang 最近過得怎麼樣。",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026": {
+    "title_zh": "我們挖掘、我們糾纏、我們發布：我們在 2026 年最愛的獨家報導",
+    "summary_zh": "以下是我們精選的一些最愛報導，涵蓋資安與國防、AI、電動車與自動駕駛車、創投以及氣候科技。",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments": {
+    "title_zh": "Nvidia 自 2023 年以來最大手筆的新創投資，從 AI 實驗室到機器人",
+    "summary_zh": "過去幾年來，Nvidia 利用其暴增的財富投資了超過 100 家 AI 新創公司。以下是這家半導體巨頭規模最大的幾筆投資。",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027": {
+    "title_zh": "2027 年 AI 使用成本將會降低，但打造成本將會提高",
+    "summary_zh": "AI 投資人與創辦人預測，2027 年智慧成本將會下降、基礎設施將會整併，且前沿實驗室的定價能力將面臨壓力，這將重塑 AI 公司的競爭方式以及投資人資金的去向……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": {
+    "title_zh": "Google Cloud 開源 SpannerCG，專為寫程式代理設計的程式碼圖譜",
+    "summary_zh": "SpannerCG 是 Google Cloud 推出的開源程式碼圖譜，AI 寫程式代理會透過 MCP 查詢它，而不是搜尋檔案。Google 宣稱能減少高達 50% 的 token，但外部測試結果褒貶不一。這篇文章...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://marktechpost.com/2026/12/30/what-is-an-agent-harness": {
+    "title_zh": "什麼是 AI 代理外殼（Agent Harness）？其運作原理、成本與失敗之處",
+    "summary_zh": "代理外殼是包圍在 AI 模型周圍、讓它能夠執行工作的軟體。它負責執行迴圈、賦予模型工具、檢查每個動作並決定何時停止。本指南將說明其運作原理、...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model": {
+    "title_zh": "阿里巴巴通義千問（Qwen）發布 Qwen-Image-3.5，支援百次以上迴圈圖像編輯",
+    "summary_zh": "阿里巴巴的 Qwen 團隊發布了 Qwen-Image-3.5，這是一個託管式的圖像生成與編輯模型。它在 Arena 的單一圖像編輯排行榜上獲得 1,481 分，接受 10 張參考圖片，每千次輸出收費 0.012 美元...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://hallattorneys.com/anthropic": {
+    "title_zh": "Anthropic Claude 桌面版隱私集體訴訟",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://en.wikipedia.org/wiki/Facebook_privacy_and_copyright_hoaxes": {
+    "title_zh": "Facebook 隱私與著作權惡作劇",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653": {
+    "title_zh": "南韓批准公私合力前沿 AI 公司的資金",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51126369": {
+    "title_zh": "NSA 1998 年的 KEA 測試向量在其私鑰中使用了未設種子的 4.3BSD rand()",
+    "summary_zh": "10 月份，Anthropic 指出 NIST 橢圓曲線種子是從 Unix 時間戳記取得種子的 lrand48 輸出，因為他們注意到某些種子的每個 32 位元組其最高位元都是清空的，這就是特徵...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/gojiplus/pratfall": {
+    "title_zh": "Show HN：零相依、兼顧隱私且帶有上下文的 GitHub Issue 當機報告",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": {
+    "title_zh": "Claude 桌面版隱私爭議考驗著 Anthropic 的安全宣傳",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption": {
+    "title_zh": "Signal 的 Meredith Whittaker 警告 AI 可能在兩年內終結私密通訊",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://mikolajbiernat.com/blog/ai-is-taking-away-my-vacation": {
+    "title_zh": "AI 正在剝奪我的假期",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://flicktoy.com/": {
+    "title_zh": "Show HN: FlickToy – 支援 TikTok 風格滑動瀏覽的互動式 AI 小遊戲串流",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://moltbunker.com/": {
+    "title_zh": "專為 AI Agent 設計的自主基礎設施",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://trybreakpoint.vercel.app/": {
+    "title_zh": "Reakpoint – Prompt 注入對戰競技場，嘗試對 LLM 進行越獄",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51124342": {
+    "title_zh": "Show HN: Whodis – 掌握哪些 AI Agent 訪問了你的網站以及它們在哪裡卡住",
+    "summary_zh": "AI Agent 現在可能正卡在你的網站上，而傳統的機器人偵測工具很難辨識出它們。我是 Sid，我正與 @ebrivera 和 @ry4nrodriguez_ 共同開發 Whodis。它能告訴你哪些訪客是...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/EmpoweredHouse/eh-os": {
+    "title_zh": "Empowered House OS：用於執行 AI 構建之商業應用的自架平台",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/kevinpdev/rl-step-by-step/blob/main/blog.ipynb": {
+    "title_zh": "LLM Agent 強化學習的視覺化逐步範例",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/dboreham/vaxllm": {
+    "title_zh": "Show HN: 在 VAX 電腦上執行 LLM 推論",
+    "summary_zh": "我一直在想，以當時可用的硬體來看，人類在電腦發展史上多早以前就有可能發明 LLM 的概念。在感恩節假期期間，我修復了我的 VAX 電腦...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://wordspies.com/research.html": {
+    "title_zh": "Show HN: 使用邏輯遊戲對長期發展的前沿 LLM 進行基準測試",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51125907": {
+    "title_zh": "Ask HN: 中間推理 Token 對實際訓練有幫助嗎？",
+    "summary_zh": "Hacker News 最近出現一股趨勢，將專有前沿模型的推理軌跡上傳到 Hugging Face 和其他各種開源資料共享網站，以協助改善開源 LLM。據我所知...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51125892": {
+    "title_zh": "Ask HN: 你現在還會使用偵錯工具（Debugger）嗎？",
+    "summary_zh": "我過去一直很喜歡用 debugger 和 pry 這類工具來對 Javascript 和 Ruby 程式碼進行偵錯。我現在發現自己不再使用它們了，因為 LLM 讓用不同方式偵錯程式碼變得更加容易...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51123267": {
+    "title_zh": "AI 將毀滅我們所有人",
+    "summary_zh": "我一直很難理解該領域頂尖企業所散布的這種持續恐懼感。在過去的幾個月裡，這感覺就像是一場旨在摧毀...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://wonderstand.ai/tools/guard": {
+    "title_zh": "詐騙集團擁有 AI Agent，你也應該擁有",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage": {
+    "title_zh": "Blackboard 確認全球 LMS 服務中斷背後涉及資安漏洞與資料外洩",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://sh.reddit.com/r/ExperiencedDevs/comments/1yxfmfv/the_unreadability_of_llmgenerated_text_and_you": {
+    "title_zh": "LLM 生成文字的可讀性與你的關係",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51122197": {
+    "title_zh": "Ask HN: FastRender 網頁引擎與 Anthropic 的編譯器一年後情況如何？",
+    "summary_zh": "大約一年前，Cursor 推出了由 LLM 編寫的網頁引擎引起轟動，不久之後 Anthropic 也在 2 月推出了他們的 C 語言編譯器。據我所知，它們都已經被放棄了（正如當時許多人預測的那樣）...",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION": {
+    "title_zh": "一鍵將任何 LLM 壓縮 3 倍，幾近無損，vLLM 的後繼者",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://internetguy.dev/smoltrino.html": {
+    "title_zh": "我用自己的遊戲規則擊敗了一家千萬美元新創公司 —— 最佳化我自己的 LLM",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51121731": {
+    "title_zh": "向 HN 提問：訓練 LLM 可能仍缺少的夢幻資料集",
+    "summary_zh": "將 Bravo 電視台的實境秀影片片段 [1]，結合觀眾剖析各個片段的論壇討論，是我曾幻想過清理並準備用來訓練模型的資料集。由於 StackOverflow……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51121498": {
+    "title_zh": "Show HN：Hack 現已針對 iPhone Duo 進行最佳化，並新增封鎖 AI 貼文的開關",
+    "summary_zh": "大家好，我開發並維護 HACK 已經超過 9 年了。這是 Hacker News 功能最豐富的 iOS、macOS 與 Android App。上個月，我對 iOS 版本進行了最大幅度的更新……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://damienmh.substack.com/p/testing-claude-opus-56s-kernel-limitations": {
+    "title_zh": "在 Apple Silicon 上測試 Claude Opus 5.6 的核心限制",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/manojmannava10/quanterpretation": {
+    "title_zh": "我打造了一個工具，可在你自己的提示詞上測試本機 LLM",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://github.com/arsh-infinity/pythagorean-circle": {
+    "title_zh": "Show HN：AI 能看出一般人類看不出的錯誤嗎？",
+    "summary_zh": "我有一個想法，關於一種新的數字系統，其中的無限以不同的方式運作並在某種程度上受到限制。我當時有一個粗略的概念。10 天前我重新審視了那個關於這個悖論的粗略想法。在其中……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://jonathanlhuang.com/llms": {
+    "title_zh": "LLM 如何運作：直覺且視覺化的指南",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://openloss.com/": {
+    "title_zh": "Show HN：Openloss – 透過壓縮基準測試 172 個開源權重基礎 LLM",
+    "summary_zh": "大家好！我用類似困惑度（Perplexity）的評分方式（位元/位元組，bits per byte）對各種開源權重 LLM 進行了評分，這類似於 Anthropic 和 OpenAI 的文章。僅對基礎模型（非指令微調版）進行評分，理想情況下是純粹的下一個 Token 預測……",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://aiwarded.com/2026/ai-model": {
+    "title_zh": "LLM 票選年度 AI 模型：Kimi K3 勝出，但 Kimi 投給了 GPT-5.4",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms": {
+    "title_zh": "從尋找漏洞到發布修補程式：在 LLM 時代擴展 Firefox 資安防護 [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  },
+  "https://alphaxiv.org/abs/2612.double-dissociation": {
+    "title_zh": "在凍結的 LLM 內部將記憶與數學運算分離",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2026-12-31T14:13:18.321957+08:00"
+  }
+}
