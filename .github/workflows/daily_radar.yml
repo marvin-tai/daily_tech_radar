@@ -1,0 +1,47 @@
+name: Daily Tech Radar
+
+on:
+  schedule:
+    # 每日台北時間 08:00 (UTC+8) = UTC 00:00
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Daily Tech Radar pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          ENABLE_CARD_TRANSLATION: ${{ vars.ENABLE_CARD_TRANSLATION || 'false' }}
+        run: python run_radar.py
+
+      - name: Commit and push updated radar outputs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ reports/ docs/
+          if git diff --staged --quiet; then
+            echo "No changes in data/, reports/, or docs/. Skipping commit."
+          else
+            git commit -m "chore(radar): update daily tech radar $(TZ=Asia/Taipei date +%Y-%m-%d)"
+            git push
+          fi
