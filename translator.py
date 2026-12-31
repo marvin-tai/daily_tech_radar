@@ -113,21 +113,35 @@ def save_cache(
     )
 
 
+TRANSLATION_RESPONSE_SCHEMA: dict[str, Any] = {
+    "type": "ARRAY",
+    "items": {
+        "type": "OBJECT",
+        "properties": {
+            "id": {"type": "INTEGER"},
+            "title_zh": {"type": "STRING"},
+            "summary_zh": {"type": "STRING"},
+        },
+        "required": ["id", "title_zh", "summary_zh"],
+    },
+}
+
+
 def _call_gemini_batch(
     batch_payload: list[dict[str, Any]],
     api_key: str,
     model: str,
     session: requests.Session | None = None,
 ) -> dict[int, dict[str, str]]:
-    """Call Gemini REST API for a batch of 15-20 articles."""
+    """Call Gemini REST API for a batch of 15-20 articles with strict JSON schema."""
     prompt = (
         "你是台灣資安、個資與 AI 科技新聞專業編譯。\n"
-        "請將以下 JSON 陣列中每一筆的 title 與 summary 翻譯成「台灣慣用的正體中文」（繁體中文）。\n"
+        "請將以下 JSON 陣列中「每一筆」的 title 與 summary 完整翻譯成「台灣慣用的正體中文」（繁體中文），不可遺漏任何一筆。\n"
         "翻譯規則：\n"
         "1. 使用台灣科技與資安慣用語（例如：資安、個資、資料外洩、漏洞、勒索軟體、修補、伺服器、模型、程式碼）。\n"
         "2. 保留常見英文專有名詞、公司與技術縮寫（例如：CVE、AI、LLM、API、Zero-day、GPT、Claude、Gemini、OpenAI、DeepMind、CISA、DDoS、XSS、RCE）。\n"
         "3. 若 summary 為空字串，回傳空字串即可。\n"
-        "4. 嚴格回傳 JSON 陣列，每筆包含 id (整數)、title_zh (字串)、summary_zh (字串)，不得包含其他說明文字。\n\n"
+        "4. 嚴格回傳 JSON 陣列，每筆必須保留原始 id (整數)，並提供 title_zh (字串) 與 summary_zh (字串)。\n\n"
         f"輸入資料：\n{json.dumps(batch_payload, ensure_ascii=False)}"
     )
 
@@ -136,11 +150,15 @@ def _call_gemini_batch(
         api_key=api_key,
         model=model,
         temperature=0.2,
+        response_schema=TRANSLATION_RESPONSE_SCHEMA,
         session=session,
     )
 
-    if isinstance(parsed, dict) and "items" in parsed:
-        parsed = parsed["items"]
+    if isinstance(parsed, dict):
+        for val in parsed.values():
+            if isinstance(val, list):
+                parsed = val
+                break
     if not isinstance(parsed, list):
         raise ValueError("Gemini translation output is not a JSON list")
 
@@ -152,10 +170,17 @@ def _call_gemini_batch(
             row_id = int(row["id"])
         except (TypeError, ValueError):
             continue
-        title_zh = str(row.get("title_zh") or "").strip()
-        summary_zh = str(row.get("summary_zh") or "").strip()
+        title_zh = str(row.get("title_zh") or row.get("title") or "").strip()
+        summary_zh = str(row.get("summary_zh") or row.get("summary") or "").strip()
         if title_zh:
             mapping[row_id] = {"title_zh": title_zh, "summary_zh": summary_zh}
+
+    if len(mapping) < len(batch_payload):
+        logger.warning(
+            "Gemini translation batch mapped %d/%d items.",
+            len(mapping),
+            len(batch_payload),
+        )
     return mapping
 
 

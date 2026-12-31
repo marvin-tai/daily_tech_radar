@@ -70,6 +70,17 @@ def _build_fallback_highlights(
     return highlights
 
 
+SUMMARY_RESPONSE_SCHEMA: dict[str, Any] = {
+    "type": "OBJECT",
+    "properties": {
+        "privacy": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "security": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "ai": {"type": "ARRAY", "items": {"type": "STRING"}},
+    },
+    "required": ["privacy", "security", "ai"],
+}
+
+
 def _call_gemini_daily_summary(
     prompt_payload: dict[str, list[dict[str, str]]],
     api_key: str,
@@ -94,6 +105,7 @@ def _call_gemini_daily_summary(
         api_key=api_key,
         model=model,
         temperature=0.3,
+        response_schema=SUMMARY_RESPONSE_SCHEMA,
         session=session,
     )
     if not isinstance(parsed, dict):

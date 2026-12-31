@@ -1,4 +1,4 @@
-"""Unified Gemini REST client supporting AI Studio and Vertex AI Express keys with clear diagnostics."""
+"""Unified Gemini REST client with structured responseSchema, 503/429 retry, and endpoint fallback."""
 
 from __future__ import annotations
 
@@ -6,6 +6,7 @@ import json
 import logging
 import os
 import re
+import time
 from typing import Any
 
 import requests
@@ -16,7 +17,7 @@ logger = logging.getLogger(__name__)
 
 VERTEX_EXPRESS_API_BASE = "https://aiplatform.googleapis.com/v1/publishers/google/models"
 
-# Per-process cache remembering which base URL succeeded for a given model/run
+# Per-process cache remembering which base URL succeeded for a given run
 _RESOLVED_API_BASE: str | None = None
 
 
@@ -72,18 +73,24 @@ def call_gemini_json(
     api_key: str,
     model: str,
     temperature: float = 0.2,
+    response_schema: dict[str, Any] | None = None,
     session: requests.Session | None = None,
-    timeout: int = 45,
+    timeout: int = 60,
+    max_retries: int = 2,
 ) -> Any:
-    """Call Gemini generateContent expecting JSON output, with automatic AI Studio -> Vertex Express fallback."""
+    """Call Gemini generateContent expecting JSON output, with schema enforcement and transient retry."""
     global _RESOLVED_API_BASE
+
+    gen_config: dict[str, Any] = {
+        "temperature": temperature,
+        "responseMimeType": "application/json",
+    }
+    if response_schema:
+        gen_config["responseSchema"] = response_schema
 
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": temperature,
-            "responseMimeType": "application/json",
-        },
+        "generationConfig": gen_config,
     }
     headers = {
         "Content-Type": "application/json",
@@ -96,24 +103,38 @@ def call_gemini_json(
 
     for idx, base_url in enumerate(bases):
         endpoint = f"{base_url}/{model}:generateContent"
-        resp = requester.post(endpoint, headers=headers, json=body, timeout=timeout)
+        resp = None
+        for attempt in range(max_retries + 1):
+            resp = requester.post(endpoint, headers=headers, json=body, timeout=timeout)
+            if resp.status_code == 200:
+                if not os.environ.get("GEMINI_API_BASE", "").strip():
+                    _RESOLVED_API_BASE = base_url
+                data = resp.json()
+                candidates = data.get("candidates") or []
+                if not candidates:
+                    raise ValueError("Gemini response missing candidates")
+                parts = ((candidates[0].get("content") or {}).get("parts")) or []
+                raw_text = "".join(str(p.get("text") or "") for p in parts)
+                return json.loads(strip_json_fences(raw_text))
 
-        if resp.status_code == 200:
-            if not os.environ.get("GEMINI_API_BASE", "").strip():
-                _RESOLVED_API_BASE = base_url
-            data = resp.json()
-            candidates = data.get("candidates") or []
-            if not candidates:
-                raise ValueError("Gemini response missing candidates")
-            parts = ((candidates[0].get("content") or {}).get("parts")) or []
-            raw_text = "".join(str(p.get("text") or "") for p in parts)
-            return json.loads(strip_json_fences(raw_text))
+            if resp.status_code in (429, 503) and attempt < max_retries:
+                backoff = 2 * (attempt + 1)
+                logger.warning(
+                    "Gemini returned HTTP %s (attempt %d/%d); retrying in %ds...",
+                    resp.status_code,
+                    attempt + 1,
+                    max_retries + 1,
+                    backoff,
+                )
+                time.sleep(backoff)
+                continue
+            break
 
         detail = _extract_error_detail(resp)
         errors.append(f"{base_url}: {detail}")
 
         # Only retry alternate surface on auth/permission mismatch (401/403)
-        if resp.status_code in (401, 403) and idx + 1 < len(bases):
+        if resp is not None and resp.status_code in (401, 403) and idx + 1 < len(bases):
             logger.info(
                 "Gemini endpoint %s returned HTTP %s; retrying fallback endpoint %s",
                 base_url,
