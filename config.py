@@ -36,7 +36,7 @@ TRANSLATION_CACHE_DAYS = 7
 SUMMARY_MAX_CHARS = 200
 
 # Gemini translation & daily summary settings
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 TRANSLATION_BATCH_SIZE = 18
