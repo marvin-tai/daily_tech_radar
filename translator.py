@@ -14,7 +14,6 @@ import requests
 
 from config import (
     DEFAULT_GEMINI_MODEL,
-    GEMINI_API_BASE,
     SUMMARY_MAX_CHARS,
     TRANSLATION_BATCH_SIZE,
     TRANSLATION_CACHE_DAYS,
@@ -23,6 +22,7 @@ from config import (
     is_card_translation_enabled,
     now_utc8,
 )
+from gemini_client import call_gemini_json
 from processor import normalize_url
 
 logger = logging.getLogger(__name__)
@@ -113,22 +113,13 @@ def save_cache(
     )
 
 
-def _strip_json_fences(text: str) -> str:
-    cleaned = (text or "").strip()
-    if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
-        cleaned = re.sub(r"\s*```$", "", cleaned)
-    return cleaned.strip()
-
-
 def _call_gemini_batch(
     batch_payload: list[dict[str, Any]],
     api_key: str,
     model: str,
     session: requests.Session | None = None,
 ) -> dict[int, dict[str, str]]:
-    """Call Gemini REST API v1beta for a batch of 15-20 articles."""
-    endpoint = f"{GEMINI_API_BASE}/{model}:generateContent"
+    """Call Gemini REST API for a batch of 15-20 articles."""
     prompt = (
         "你是台灣資安、個資與 AI 科技新聞專業編譯。\n"
         "請將以下 JSON 陣列中每一筆的 title 與 summary 翻譯成「台灣慣用的正體中文」（繁體中文）。\n"
@@ -140,31 +131,13 @@ def _call_gemini_batch(
         f"輸入資料：\n{json.dumps(batch_payload, ensure_ascii=False)}"
     )
 
-    body = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.2,
-            "responseMimeType": "application/json",
-        },
-    }
-
-    headers = {
-        "Content-Type": "application/json",
-        "x-goog-api-key": api_key,
-    }
-
-    requester = session or requests
-    resp = requester.post(endpoint, headers=headers, json=body, timeout=30)
-    resp.raise_for_status()
-    data = resp.json()
-
-    candidates = data.get("candidates") or []
-    if not candidates:
-        raise ValueError("Gemini response missing candidates")
-
-    parts = ((candidates[0].get("content") or {}).get("parts")) or []
-    raw_text = "".join(str(p.get("text") or "") for p in parts)
-    parsed = json.loads(_strip_json_fences(raw_text))
+    parsed = call_gemini_json(
+        prompt=prompt,
+        api_key=api_key,
+        model=model,
+        temperature=0.2,
+        session=session,
+    )
 
     if isinstance(parsed, dict) and "items" in parsed:
         parsed = parsed["items"]

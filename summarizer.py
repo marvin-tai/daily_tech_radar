@@ -13,25 +13,17 @@ import requests
 
 from config import (
     DEFAULT_GEMINI_MODEL,
-    GEMINI_API_BASE,
     SUMMARY_MAX_CHARS,
     TZ_UTC8,
     now_utc8,
 )
+from gemini_client import call_gemini_json
 from translator import truncate_summary
 
 logger = logging.getLogger(__name__)
 
 NO_ACTIVITY_MESSAGE = "今日無重大相關動態"
 TOPICS = ("privacy", "security", "ai")
-
-
-def _strip_json_fences(text: str) -> str:
-    cleaned = (text or "").strip()
-    if cleaned.startswith("```"):
-        cleaned = re.sub(r"^```(?:json)?\s*", "", cleaned)
-        cleaned = re.sub(r"\s*```$", "", cleaned)
-    return cleaned.strip()
 
 
 def _select_top_per_topic(
@@ -84,8 +76,7 @@ def _call_gemini_daily_summary(
     model: str,
     session: requests.Session | None = None,
 ) -> dict[str, list[str]]:
-    """Make exactly one Gemini REST API call to synthesize 3-5 Traditional Chinese bullets per topic."""
-    endpoint = f"{GEMINI_API_BASE}/{model}:generateContent"
+    """Make one Gemini REST API call to synthesize 3-5 Traditional Chinese bullets per topic."""
     prompt = (
         "你是台灣資安、個資保護與 AI 科技情報分析師。\n"
         "請根據下方三個分類（privacy 個資、security 資安、ai 人工智慧）當日熱度最高的文章標題與簡短摘要，"
@@ -98,30 +89,13 @@ def _call_gemini_daily_summary(
         f"輸入資料：\n{json.dumps(prompt_payload, ensure_ascii=False)}"
     )
 
-    body = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.3,
-            "responseMimeType": "application/json",
-        },
-    }
-    headers = {
-        "Content-Type": "application/json",
-        "x-goog-api-key": api_key,
-    }
-
-    requester = session or requests
-    resp = requester.post(endpoint, headers=headers, json=body, timeout=30)
-    resp.raise_for_status()
-    data = resp.json()
-
-    candidates = data.get("candidates") or []
-    if not candidates:
-        raise ValueError("Gemini summary response missing candidates")
-
-    parts = ((candidates[0].get("content") or {}).get("parts")) or []
-    raw_text = "".join(str(p.get("text") or "") for p in parts)
-    parsed = json.loads(_strip_json_fences(raw_text))
+    parsed = call_gemini_json(
+        prompt=prompt,
+        api_key=api_key,
+        model=model,
+        temperature=0.3,
+        session=session,
+    )
     if not isinstance(parsed, dict):
         raise ValueError("Gemini summary output is not a JSON object")
 

@@ -1323,3 +1323,46 @@ def test_trend_history_idempotency_and_7day_svg_chart(tmp_path: Path) -> None:
     workflow_text = (BASE_DIR / ".github" / "workflows" / "daily_radar.yml").read_text(encoding="utf-8")
     assert "git add data/ reports/ docs/" in workflow_text
 
+
+def test_gemini_client_falls_back_to_vertex_express_on_401() -> None:
+    """Verify 401 on AI Studio automatically retries Vertex AI Express and caches working surface."""
+    from gemini_client import VERTEX_EXPRESS_API_BASE, call_gemini_json, reset_resolved_base
+
+    reset_resolved_base()
+    try:
+        def post_handler(url: str, kwargs: dict[str, Any]) -> FakeResponse:
+            if "generativelanguage.googleapis.com" in url:
+                return FakeResponse(
+                    json_data={
+                        "error": {
+                            "code": 401,
+                            "message": "API key not valid.",
+                            "status": "UNAUTHENTICATED",
+                            "details": [{"reason": "ACCESS_TOKEN_TYPE_UNSUPPORTED"}],
+                        }
+                    },
+                    status_code=401,
+                )
+            assert url.startswith(VERTEX_EXPRESS_API_BASE)
+            return FakeResponse(
+                json_data={
+                    "candidates": [
+                        {"content": {"parts": [{"text": '{"ok": true}'}]}}
+                    ]
+                },
+                status_code=200,
+            )
+
+        sess = FakeSession(post_handler=post_handler)
+        result = call_gemini_json("hello", api_key="AQ.fake-key", model="gemini-2.5-flash", session=sess)
+        assert result == {"ok": True}
+        assert len(sess.post_calls) == 2
+
+        # Second call reuses cached Vertex Express endpoint directly (only 1 POST)
+        result2 = call_gemini_json("hello2", api_key="AQ.fake-key", model="gemini-2.5-flash", session=sess)
+        assert result2 == {"ok": True}
+        assert len(sess.post_calls) == 3
+    finally:
+        reset_resolved_base()
+
+
