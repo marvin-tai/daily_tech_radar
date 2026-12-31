@@ -1,4 +1,4 @@
-"""Output generator: daily JSON snapshots, Markdown report with highlights, and zero-CDN dashboard."""
+"""Output generator: daily JSON snapshots, trend CSV, Markdown report, and zero-CDN SVG dashboard."""
 
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ from config import (
     ensure_output_dirs,
     now_utc8,
 )
+from processor import load_trend_history, update_trend_history
 
 
 def _format_utc8_display(iso_str: str) -> str:
@@ -67,6 +68,7 @@ def build_payload(
     translation_stats: dict[str, Any],
     daily_highlights: dict[str, Any] | None = None,
     summary_stats: dict[str, Any] | None = None,
+    trend_history: list[dict[str, Any]] | None = None,
     reference_now: datetime.datetime | None = None,
 ) -> dict[str, Any]:
     """Build the unified JSON payload saved to data/latest.json and data/YYYY-MM-DD.json."""
@@ -80,6 +82,7 @@ def build_payload(
         "translation_stats": translation_stats,
         "summary_stats": summary_stats or {},
         "daily_highlights": daily_highlights,
+        "trend_history": trend_history if trend_history is not None else [],
         "sources": source_statuses,
         "articles": articles,
     }
@@ -188,7 +191,7 @@ def _safe_embed_json(payload: dict[str, Any]) -> str:
 
 
 def render_dashboard_html(payload: dict[str, Any]) -> str:
-    """Render a completely self-contained, zero-CDN static HTML dashboard."""
+    """Render a completely self-contained, zero-CDN static HTML dashboard with SVG trend chart."""
     embedded_json = _safe_embed_json(payload)
     date_str = payload.get("date", "")
     gen_display = _format_utc8_display(payload.get("generated_at", ""))
@@ -215,6 +218,11 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
       --security-fg: #991b1b;
       --ai-bg: #dcfce7;
       --ai-fg: #166534;
+      --line-privacy: #9333ea;
+      --line-security: #dc2626;
+      --line-ai: #16a34a;
+      --line-total: #2563eb;
+      --grid-line: #e2e8f0;
       --trans-bg: #fef3c7;
       --trans-fg: #92400e;
       --ok-fg: #15803d;
@@ -241,6 +249,11 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
       --security-fg: #fecaca;
       --ai-bg: #052e16;
       --ai-fg: #bbf7d0;
+      --line-privacy: #c084fc;
+      --line-security: #f87171;
+      --line-ai: #4ade80;
+      --line-total: #60a5fa;
+      --grid-line: #334155;
       --trans-bg: #451a03;
       --trans-fg: #fde68a;
       --ok-fg: #4ade80;
@@ -415,6 +428,119 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
 
     .highlight-list li {{
       line-height: 1.48;
+    }}
+
+    /* Zero-CDN Inline SVG Trend Chart */
+    .trend-section {{
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }}
+
+    .trend-header {{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }}
+
+    .trend-header h2 {{
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }}
+
+    .trend-legend {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }}
+
+    .legend-btn {{
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }}
+
+    .legend-btn.muted {{
+      opacity: 0.4;
+      text-decoration: line-through;
+    }}
+
+    .legend-swatch {{
+      width: 14px;
+      height: 3px;
+      border-radius: 2px;
+      display: inline-block;
+    }}
+
+    .legend-swatch-dashed {{
+      width: 14px;
+      height: 0;
+      border-top: 2px dashed var(--line-total);
+      display: inline-block;
+    }}
+
+    .trend-chart-wrap {{
+      position: relative;
+      width: 100%;
+    }}
+
+    .trend-svg {{
+      width: 100%;
+      height: auto;
+      display: block;
+      overflow: visible;
+    }}
+
+    .trend-tooltip {{
+      position: absolute;
+      pointer-events: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.78rem;
+      color: var(--text);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+      min-width: 165px;
+      z-index: 20;
+      display: none;
+    }}
+
+    .trend-tooltip-date {{
+      font-weight: 700;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+    }}
+
+    .trend-tooltip-row {{
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      line-height: 1.45;
+    }}
+
+    .trend-notice {{
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
     }}
 
     .browser-hint {{
@@ -724,6 +850,36 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
       <div class="highlights-grid" id="highlights-grid"></div>
     </section>
 
+    <section class="trend-section" id="trend-section" aria-label="三大議題聲量趨勢圖">
+      <div class="trend-header">
+        <h2>三大議題聲量趨勢圖</h2>
+        <div class="pill-group" id="trend-range-pills">
+          <button class="pill active" data-range="7" type="button">近 7 天</button>
+          <button class="pill" data-range="30" type="button">近 30 天</button>
+          <button class="pill" data-range="all" type="button">全部</button>
+        </div>
+      </div>
+      <div class="trend-legend" id="trend-legend">
+        <button class="legend-btn" data-series="privacy" type="button">
+          <span class="legend-swatch" style="background:var(--line-privacy)"></span>個資 (privacy)
+        </button>
+        <button class="legend-btn" data-series="security" type="button">
+          <span class="legend-swatch" style="background:var(--line-security)"></span>資安 (security)
+        </button>
+        <button class="legend-btn" data-series="ai" type="button">
+          <span class="legend-swatch" style="background:var(--line-ai)"></span>AI (ai)
+        </button>
+        <button class="legend-btn" data-series="total" type="button">
+          <span class="legend-swatch-dashed"></span>總篇數
+        </button>
+      </div>
+      <div class="trend-chart-wrap" id="trend-chart-wrap">
+        <svg id="trend-svg" class="trend-svg" viewBox="0 0 820 260" role="img" aria-label="每日個資、資安、AI 聲量折線圖"></svg>
+        <div id="trend-tooltip" class="trend-tooltip" role="tooltip"></div>
+      </div>
+      <div id="trend-notice" class="trend-notice"></div>
+    </section>
+
     <div class="browser-hint" role="note">
       提示：點擊標題開啟原文，如需閱讀完整中文內容可直接使用瀏覽器翻譯功能。
     </div>
@@ -862,11 +1018,25 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
       }};
 
       var rawEl = document.getElementById("radar-data");
-      var payload = {{ articles: [], sources: [], stats: {{ topic_counts: {{}} }}, translation_stats: {{}}, daily_highlights: null }};
+      var payload = {{
+        articles: [],
+        sources: [],
+        stats: {{ topic_counts: {{}} }},
+        translation_stats: {{}},
+        daily_highlights: null,
+        trend_history: []
+      }};
       try {{
         payload = JSON.parse(rawEl ? rawEl.textContent : "{{}}");
       }} catch (err) {{
-        payload = {{ articles: [], sources: [], stats: {{ topic_counts: {{}} }}, translation_stats: {{}}, daily_highlights: null }};
+        payload = {{
+          articles: [],
+          sources: [],
+          stats: {{ topic_counts: {{}} }},
+          translation_stats: {{}},
+          daily_highlights: null,
+          trend_history: []
+        }};
       }}
 
       var state = {{
@@ -875,7 +1045,14 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
         sourceType: "all",
         sourceId: "all",
         sortBy: "hot_score",
-        query: ""
+        query: "",
+        trendRange: "7",
+        visibleSeries: {{
+          privacy: true,
+          security: true,
+          ai: true,
+          total: true
+        }}
       }};
 
       // Theme initialization with safeStorageGet/Set
@@ -996,6 +1173,234 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
             "</div>"
           );
         }}).join("");
+      }}
+
+      // --- Zero-CDN Native Inline SVG Trend Chart ---
+      var SERIES_DEFS = [
+        {{ key: "total", field: "total_count", label: "總篇數", colorVar: "var(--line-total)", dashed: true }},
+        {{ key: "privacy", field: "privacy_count", label: "個資", colorVar: "var(--line-privacy)", dashed: false }},
+        {{ key: "security", field: "security_count", label: "資安", colorVar: "var(--line-security)", dashed: false }},
+        {{ key: "ai", field: "ai_count", label: "AI", colorVar: "var(--line-ai)", dashed: false }}
+      ];
+
+      function getFilteredTrendRows() {{
+        var allRows = Array.isArray(payload.trend_history) ? payload.trend_history.slice() : [];
+        allRows.sort(function (a, b) {{
+          return String(a.date || "").localeCompare(String(b.date || ""));
+        }});
+        if (state.trendRange === "7") {{
+          return allRows.slice(-7);
+        }}
+        if (state.trendRange === "30") {{
+          return allRows.slice(-30);
+        }}
+        return allRows;
+      }}
+
+      function renderTrendChart() {{
+        var svg = document.getElementById("trend-svg");
+        var noticeEl = document.getElementById("trend-notice");
+        var tooltipEl = document.getElementById("trend-tooltip");
+        if (!svg) return;
+        if (tooltipEl) tooltipEl.style.display = "none";
+
+        var rows = getFilteredTrendRows();
+        var W = 820;
+        var H = 260;
+        var padL = 48;
+        var padR = 24;
+        var padT = 20;
+        var padB = 38;
+        var plotW = W - padL - padR;
+        var plotH = H - padT - padB;
+
+        if (!rows.length) {{
+          svg.innerHTML =
+            '<text x="' + (W / 2) + '" y="' + (H / 2) + '" text-anchor="middle" fill="var(--text-muted)" font-size="13">' +
+            "尚無歷史聲量紀錄" +
+            "</text>";
+          if (noticeEl) noticeEl.textContent = "累積 2 天以上資料後將顯示完整趨勢線";
+          return;
+        }}
+
+        var maxVal = 1;
+        rows.forEach(function (r) {{
+          SERIES_DEFS.forEach(function (s) {{
+            if (state.visibleSeries[s.key]) {{
+              var v = Number(r[s.field]) || 0;
+              if (v > maxVal) maxVal = v;
+            }}
+          }});
+        }});
+        // Round Y-axis max neatly upward
+        var step = Math.max(1, Math.ceil(maxVal / 4));
+        var yMax = step * 4;
+
+        function xPos(idx) {{
+          if (rows.length === 1) return padL + plotW / 2;
+          return padL + (idx / (rows.length - 1)) * plotW;
+        }}
+
+        function yPos(val) {{
+          var ratio = (Number(val) || 0) / Math.max(1, yMax);
+          return padT + plotH - ratio * plotH;
+        }}
+
+        var parts = [];
+
+        // Y-axis gridlines & labels
+        for (var g = 0; g <= 4; g++) {{
+          var yVal = g * step;
+          var y = yPos(yVal);
+          parts.push(
+            '<line x1="' + padL + '" y1="' + y.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + y.toFixed(1) + '" stroke="var(--grid-line)" stroke-width="1" />'
+          );
+          parts.push(
+            '<text x="' + (padL - 8) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end" fill="var(--text-muted)" font-size="11">' + yVal + "</text>"
+          );
+        }}
+
+        // X-axis baseline & thinned date labels
+        parts.push(
+          '<line x1="' + padL + '" y1="' + (padT + plotH) + '" x2="' + (W - padR) + '" y2="' + (padT + plotH) + '" stroke="var(--border)" stroke-width="1.2" />'
+        );
+        var labelInterval = rows.length > 10 ? Math.ceil(rows.length / 8) : 1;
+        rows.forEach(function (r, idx) {{
+          if (idx % labelInterval !== 0 && idx !== rows.length - 1) return;
+          var x = xPos(idx);
+          var shortDate = String(r.date || "").slice(5) || String(r.date || "");
+          parts.push(
+            '<text x="' + x.toFixed(1) + '" y="' + (H - 14) + '" text-anchor="middle" fill="var(--text-muted)" font-size="11">' +
+            escapeHtml(shortDate) +
+            "</text>"
+          );
+        }});
+
+        // Vertical hover guide line (hidden until hover)
+        parts.push(
+          '<line id="trend-crosshair" x1="0" y1="' + padT + '" x2="0" y2="' + (padT + plotH) + '" stroke="var(--border)" stroke-width="1.2" stroke-dasharray="3,3" style="display:none" />'
+        );
+
+        // Series lines & data point circles
+        SERIES_DEFS.forEach(function (s) {{
+          if (!state.visibleSeries[s.key]) return;
+          if (rows.length >= 2) {{
+            var pts = rows.map(function (r, idx) {{
+              return xPos(idx).toFixed(1) + "," + yPos(r[s.field]).toFixed(1);
+            }}).join(" ");
+            parts.push(
+              '<polyline class="trend-line trend-line-' + s.key + '" fill="none" stroke="' + s.colorVar + '" stroke-width="' + (s.dashed ? "1.8" : "2.4") + '" stroke-linejoin="round" stroke-linecap="round"' +
+              (s.dashed ? ' stroke-dasharray="6,4"' : "") +
+              ' points="' + pts + '" />'
+            );
+          }}
+          rows.forEach(function (r, idx) {{
+            var cx = xPos(idx).toFixed(1);
+            var cy = yPos(r[s.field]).toFixed(1);
+            parts.push(
+              '<circle class="trend-dot trend-dot-' + s.key + '" data-idx="' + idx + '" cx="' + cx + '" cy="' + cy + '" r="' + (rows.length === 1 ? "5.5" : "4") + '" fill="' + s.colorVar + '" stroke="var(--surface)" stroke-width="1.5" />'
+            );
+          }});
+        }});
+
+        // Transparent interactive hover columns for reliable tooltip triggering
+        var colW = rows.length === 1 ? plotW : plotW / Math.max(1, rows.length - 1);
+        rows.forEach(function (r, idx) {{
+          var xCenter = xPos(idx);
+          var rx = Math.max(padL, xCenter - colW / 2);
+          var rw = Math.min(W - padR, xCenter + colW / 2) - rx;
+          parts.push(
+            '<rect class="trend-hit" data-idx="' + idx + '" x="' + rx.toFixed(1) + '" y="' + padT + '" width="' + Math.max(12, rw).toFixed(1) + '" height="' + plotH + '" fill="transparent" style="cursor:pointer" />'
+          );
+        }});
+
+        svg.innerHTML = parts.join("");
+
+        if (noticeEl) {{
+          if (rows.length < 2) {{
+            noticeEl.textContent = "目前累積 1 天紀錄，累積 2 天以上資料後將顯示完整趨勢線";
+          }} else {{
+            noticeEl.textContent = "顯示 " + rows[0].date + " 至 " + rows[rows.length - 1].date + "（共 " + rows.length + " 天）｜移至資料點查看明細";
+          }}
+        }}
+
+        // Attach hover listeners via event delegation on SVG
+        svg._trendRows = rows;
+        svg._xPos = xPos;
+      }}
+
+      var trendSvg = document.getElementById("trend-svg");
+      var trendWrap = document.getElementById("trend-chart-wrap");
+      var trendTooltip = document.getElementById("trend-tooltip");
+      if (trendSvg) {{
+        trendSvg.addEventListener("mousemove", function (ev) {{
+          var target = ev.target;
+          var idxAttr = target && target.getAttribute ? target.getAttribute("data-idx") : null;
+          if (idxAttr === null || !trendSvg._trendRows) return;
+          var idx = parseInt(idxAttr, 10);
+          var row = trendSvg._trendRows[idx];
+          if (!row) return;
+
+          var crosshair = document.getElementById("trend-crosshair");
+          if (crosshair && trendSvg._xPos) {{
+            var xVal = trendSvg._xPos(idx).toFixed(1);
+            crosshair.setAttribute("x1", xVal);
+            crosshair.setAttribute("x2", xVal);
+            crosshair.style.display = "block";
+          }}
+
+          if (trendTooltip && trendWrap) {{
+            trendTooltip.innerHTML =
+              '<div class="trend-tooltip-date">' + escapeHtml(row.date) + "</div>" +
+              '<div class="trend-tooltip-row"><span>總篇數</span><strong>' + escapeHtml(row.total_count) + "</strong></div>" +
+              '<div class="trend-tooltip-row"><span style="color:var(--line-privacy)">個資</span><strong>' + escapeHtml(row.privacy_count) + "</strong></div>" +
+              '<div class="trend-tooltip-row"><span style="color:var(--line-security)">資安</span><strong>' + escapeHtml(row.security_count) + "</strong></div>" +
+              '<div class="trend-tooltip-row"><span style="color:var(--line-ai)">AI</span><strong>' + escapeHtml(row.ai_count) + "</strong></div>" +
+              '<div class="trend-tooltip-row"><span>成功來源</span><strong>' + escapeHtml(row.sources_ok_count) + " / " + escapeHtml(row.sources_total_count) + "</strong></div>";
+            trendTooltip.style.display = "block";
+            var rect = trendWrap.getBoundingClientRect ? trendWrap.getBoundingClientRect() : {{ left: 0, top: 0, width: 820 }};
+            var relX = (ev.clientX || 0) - rect.left;
+            var relY = (ev.clientY || 0) - rect.top;
+            var leftPx = relX + 14;
+            if (leftPx + 185 > (rect.width || 820)) {{
+              leftPx = Math.max(8, relX - 185);
+            }}
+            trendTooltip.style.left = leftPx + "px";
+            trendTooltip.style.top = Math.max(8, relY - 24) + "px";
+          }}
+        }});
+
+        trendSvg.addEventListener("mouseleave", function () {{
+          var crosshair = document.getElementById("trend-crosshair");
+          if (crosshair) crosshair.style.display = "none";
+          if (trendTooltip) trendTooltip.style.display = "none";
+        }});
+      }}
+
+      var rangePills = document.getElementById("trend-range-pills");
+      if (rangePills) {{
+        rangePills.addEventListener("click", function (ev) {{
+          var btn = ev.target && ev.target.closest ? ev.target.closest(".pill") : null;
+          if (!btn) return;
+          state.trendRange = btn.getAttribute("data-range") || "7";
+          rangePills.querySelectorAll(".pill").forEach(function (el) {{
+            el.classList.toggle("active", el === btn);
+          }});
+          renderTrendChart();
+        }});
+      }}
+
+      var trendLegend = document.getElementById("trend-legend");
+      if (trendLegend) {{
+        trendLegend.addEventListener("click", function (ev) {{
+          var btn = ev.target && ev.target.closest ? ev.target.closest(".legend-btn") : null;
+          if (!btn) return;
+          var key = btn.getAttribute("data-series");
+          if (!key || !(key in state.visibleSeries)) return;
+          state.visibleSeries[key] = !state.visibleSeries[key];
+          btn.classList.toggle("muted", !state.visibleSeries[key]);
+          renderTrendChart();
+        }});
       }}
 
       function renderSourceStatus() {{
@@ -1225,6 +1630,7 @@ def render_dashboard_html(payload: dict[str, Any]) -> str:
 
       renderKpis();
       renderHighlights();
+      renderTrendChart();
       renderSourceStatus();
       renderArticles();
     }})();
@@ -1245,11 +1651,25 @@ def build_outputs(
     reports_dir: Path = REPORTS_DIR,
     docs_dir: Path = DOCS_DIR,
 ) -> dict[str, Path]:
-    """Write data/YYYY-MM-DD.json, data/latest.json, reports/latest_report.md, and docs/index.html."""
+    """Write trend_history.csv, daily/latest JSON, Markdown report, and zero-CDN HTML dashboard."""
     ref = (reference_now or now_utc8()).astimezone(TZ_UTC8)
     data_dir.mkdir(parents=True, exist_ok=True)
     reports_dir.mkdir(parents=True, exist_ok=True)
     docs_dir.mkdir(parents=True, exist_ok=True)
+
+    stats = compute_summary_stats(articles, source_statuses)
+    date_str = ref.strftime("%Y-%m-%d")
+    trend_csv_path = data_dir / "trend_history.csv"
+    trend_history = update_trend_history(
+        date_str=date_str,
+        total_count=stats["total_articles"],
+        privacy_count=stats["topic_counts"]["privacy"],
+        security_count=stats["topic_counts"]["security"],
+        ai_count=stats["topic_counts"]["ai"],
+        sources_ok_count=stats["successful_sources_total"],
+        sources_total_count=stats["enabled_sources_total"],
+        csv_path=trend_csv_path,
+    )
 
     payload = build_payload(
         articles=articles,
@@ -1257,6 +1677,7 @@ def build_outputs(
         translation_stats=translation_stats,
         daily_highlights=daily_highlights,
         summary_stats=summary_stats,
+        trend_history=trend_history,
         reference_now=ref,
     )
 
@@ -1273,6 +1694,7 @@ def build_outputs(
     dashboard_html_path.write_text(render_dashboard_html(payload), encoding="utf-8")
 
     return {
+        "trend_csv": trend_csv_path,
         "daily_json": daily_json_path,
         "latest_json": latest_json_path,
         "report_md": report_md_path,
@@ -1285,10 +1707,13 @@ def rebuild_from_latest_json(
     reports_dir: Path = REPORTS_DIR,
     docs_dir: Path = DOCS_DIR,
 ) -> dict[str, Path]:
-    """Regenerate report & HTML dashboard directly from data/latest.json."""
+    """Regenerate report & HTML dashboard directly from data/latest.json + trend_history.csv."""
     ensure_output_dirs()
     latest_path = data_dir / "latest.json"
     payload = json.loads(latest_path.read_text(encoding="utf-8"))
+    trend_csv_path = data_dir / "trend_history.csv"
+    if trend_csv_path.exists():
+        payload["trend_history"] = load_trend_history(trend_csv_path)
     report_md_path = reports_dir / "latest_report.md"
     dashboard_html_path = docs_dir / "index.html"
     report_md_path.write_text(render_markdown_report(payload), encoding="utf-8")

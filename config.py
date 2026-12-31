@@ -15,6 +15,7 @@ DATA_DIR = BASE_DIR / "data"
 REPORTS_DIR = BASE_DIR / "reports"
 DOCS_DIR = BASE_DIR / "docs"
 TRANSLATION_CACHE_PATH = DATA_DIR / "translation_cache.json"
+TREND_HISTORY_PATH = DATA_DIR / "trend_history.csv"
 
 # HTTP client defaults
 USER_AGENT = (

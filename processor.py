@@ -2,14 +2,16 @@
 
 from __future__ import annotations
 
+import csv
 import datetime
 import difflib
 import math
 import re
+from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
-from config import LOOKBACK_HOURS, TZ_UTC8, now_utc8
+from config import LOOKBACK_HOURS, TREND_HISTORY_PATH, TZ_UTC8, now_utc8
 
 # Tracking query parameters stripped during URL normalization
 TRACKING_PARAM_PREFIXES = ("utm_", "mtm_", "pk_", "hsa_")
@@ -602,3 +604,80 @@ def score_and_rank_articles(
 
     scored.sort(key=lambda x: (x["hot_score"], x.get("published_at", "")), reverse=True)
     return scored
+
+
+TREND_CSV_COLUMNS = (
+    "date",
+    "total_count",
+    "privacy_count",
+    "security_count",
+    "ai_count",
+    "sources_ok_count",
+    "sources_total_count",
+)
+
+
+def load_trend_history(csv_path: Path = TREND_HISTORY_PATH) -> list[dict[str, Any]]:
+    """Load historical daily volume rows from trend_history.csv sorted by date ascending."""
+    if not csv_path.exists():
+        return []
+
+    rows_by_date: dict[str, dict[str, Any]] = {}
+    try:
+        with csv_path.open("r", encoding="utf-8", newline="") as fh:
+            reader = csv.DictReader(fh)
+            for raw in reader:
+                date_val = str(raw.get("date") or "").strip()
+                if not date_val:
+                    continue
+                try:
+                    rows_by_date[date_val] = {
+                        "date": date_val,
+                        "total_count": int(raw.get("total_count") or 0),
+                        "privacy_count": int(raw.get("privacy_count") or 0),
+                        "security_count": int(raw.get("security_count") or 0),
+                        "ai_count": int(raw.get("ai_count") or 0),
+                        "sources_ok_count": int(raw.get("sources_ok_count") or 0),
+                        "sources_total_count": int(raw.get("sources_total_count") or 0),
+                    }
+                except ValueError:
+                    continue
+    except OSError:
+        return []
+
+    return [rows_by_date[d] for d in sorted(rows_by_date.keys())]
+
+
+def update_trend_history(
+    date_str: str,
+    total_count: int,
+    privacy_count: int,
+    security_count: int,
+    ai_count: int,
+    sources_ok_count: int,
+    sources_total_count: int,
+    csv_path: Path = TREND_HISTORY_PATH,
+) -> list[dict[str, Any]]:
+    """Idempotently upsert the given UTC+8 date row in trend_history.csv without clearing history."""
+    existing = load_trend_history(csv_path=csv_path)
+    rows_by_date = {row["date"]: row for row in existing}
+    rows_by_date[date_str] = {
+        "date": date_str,
+        "total_count": int(total_count),
+        "privacy_count": int(privacy_count),
+        "security_count": int(security_count),
+        "ai_count": int(ai_count),
+        "sources_ok_count": int(sources_ok_count),
+        "sources_total_count": int(sources_total_count),
+    }
+
+    ordered_rows = [rows_by_date[d] for d in sorted(rows_by_date.keys())]
+    csv_path.parent.mkdir(parents=True, exist_ok=True)
+    with csv_path.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=TREND_CSV_COLUMNS, lineterminator="\n")
+        writer.writeheader()
+        for row in ordered_rows:
+            writer.writerow(row)
+
+    return ordered_rows
+

@@ -23,10 +23,12 @@
 
 ## 資料來源清單與備援說明
 
-- **台灣在地來源**：資安人（官方 RSS/網頁 + Google News 備援）、TWCERT/CC（資安新聞 + TVN 漏洞公告 RSS）、PTT（`Tech_Job`、`Soft_Job`、`AI_Art`，含 `over18=1` 與跨年日期推算）、Mobile01（Google News RSS）、Dcard（Google News RSS 為主，直連 API 保留於 `sources.py` 並設為 `enabled=False`）、iThome、中央社 CNA 科技。
-- **國際預設啟用 RSS**：BleepingComputer（含 Google News 備援）、The Hacker News、CISA News、Krebs on Security、The Record、Hackread、OpenAI News、Google DeepMind、Hugging Face Blog、The Verge AI。
-- **國際保留來源（預設 `enabled=False`，可於 `sources.py` 按需開啟）**：Dark Reading、SecurityWeek、Unit 42、Microsoft Security Blog、Google Project Zero、MIT Technology Review AI、arXiv cs.AI。
+- **台灣在地來源**：資安人（官方 RSS/網頁 + Google News 備援）、TWCERT/CC（資安新聞 + TVN 漏洞公告 RSS）、PTT（`Tech_Job`、`Soft_Job`、`AI_Art`，含 `over18=1` 與跨年日期推算）、Mobile01（Google News RSS）、Dcard（Google News RSS 為主，直連 API 保留於 `sources.py` 並設為 `enabled=False`）、iThome、中央社 CNA 科技、自由時報即時新聞、科技新報 TechNews（RSS + Google News 備援）、數位時代 BusinessNext（Google News RSS）。
+- **國際資安權威 RSS（預設全啟用）**：BleepingComputer（含 Google News 備援）、The Hacker News、CISA News、Krebs on Security、The Record、Hackread、Dark Reading、SecurityWeek、Unit 42 (Palo Alto Networks)、Microsoft Security Blog、Google Project Zero、SANS ISC、CSO Online。
+- **國際 AI 與科技媒體 RSS（預設啟用）**：OpenAI News、Google DeepMind、Google AI Blog、Hugging Face Blog、The Verge AI、MIT Technology Review AI、TechCrunch AI、Ars Technica AI、MarkTechPost。
+- **國際保留來源（預設 `enabled=False`）**：arXiv cs.AI（每日論文量大，避免稀釋新聞列表，可於 `sources.py` 按需開啟）。
 - **全球技術社群**：Hacker News Algolia API（HTTPS `search_by_date`，帶 `tags=story`、`hitsPerPage=50`、`numericFilters=created_at_i>...`）。
+- **歷史聲量紀錄與零 CDN SVG 趨勢圖**：每日以冪等模式更新 `data/trend_history.csv`（僅覆寫當日 UTC+8 列，不清除歷史紀錄），並於 `docs/index.html` 以原生 JS + 內嵌 SVG 繪製「三大議題聲量趨勢圖」（支援近 7 天／近 30 天／全部、圖例點擊切換與 hover tooltip）。
 
 ### 為什麼 Dcard 與 Mobile01 採用 Google News RSS 備援？
 

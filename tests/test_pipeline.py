@@ -27,12 +27,15 @@ from collector import (
 )
 from config import BASE_DIR, SUMMARY_MAX_CHARS, TZ_UTC8
 from processor import (
+    TREND_CSV_COLUMNS,
     classify_topics,
     compute_hot_score,
     deduplicate_articles,
     filter_and_classify,
+    load_trend_history,
     normalize_url,
     score_and_rank_articles,
+    update_trend_history,
 )
 from sources import (
     HN_ALGOLIA_ENDPOINT,
@@ -110,16 +113,41 @@ def test_google_news_url_encoding_and_source_config() -> None:
     assert " " not in url
 
     sources = {s.id: s for s in get_sources()}
-    # Taiwan sources including TWCERT/CC and Dcard disabled direct config
-    assert sources["twcert_news"].enabled is True
-    assert sources["twcert_tvn"].enabled is True
-    assert sources["dcard_gnews"].enabled is True
+    enabled_sources = [s for s in sources.values() if s.enabled]
+    assert len(enabled_sources) >= 20
+    assert len(enabled_sources) == 36
+
+    # Verify every configured source has valid structure and HTTPS URL
+    for s in sources.values():
+        assert s.id and s.name
+        assert s.region in ("taiwan", "international")
+        assert s.source_type in ("media", "community")
+        assert s.url.startswith("https://"), f"Non-HTTPS URL on {s.id}: {s.url}"
+
+    # Taiwan expanded sources including LTN, TechNews, BusinessNext, TWCERT/CC
+    for tw_id in (
+        "infosec_tw",
+        "twcert_news",
+        "twcert_tvn",
+        "ptt_tech_job",
+        "ptt_soft_job",
+        "ptt_ai_art",
+        "mobile01_gnews",
+        "dcard_gnews",
+        "ithome",
+        "cna_tech",
+        "ltn_all",
+        "technews",
+        "bnext_gnews",
+    ):
+        assert sources[tw_id].enabled is True
+        assert sources[tw_id].region == "taiwan"
+
     assert sources["dcard_direct"].enabled is False
     assert "Cloudflare" in sources["dcard_direct"].disabled_reason
-    assert sources["mobile01_gnews"].enabled is True
     assert "site%3Ainformationsecurity.com.tw" in sources["infosec_tw"].fallback_url
 
-    # Expanded international enabled-by-default sources
+    # Expanded international security & AI enabled-by-default sources
     for enabled_id in (
         "bleepingcomputer",
         "the_hacker_news",
@@ -127,24 +155,29 @@ def test_google_news_url_encoding_and_source_config() -> None:
         "krebs_on_security",
         "the_record",
         "hackread",
-        "openai_news",
-        "google_deepmind",
-        "huggingface_blog",
-        "the_verge_ai",
-    ):
-        assert sources[enabled_id].enabled is True
-
-    # Preserved optional disabled-by-default international sources
-    for disabled_id in (
         "dark_reading",
         "securityweek",
         "unit42",
         "microsoft_security_blog",
         "google_project_zero",
+        "sans_isc",
+        "cso_online",
+        "openai_news",
+        "google_deepmind",
+        "google_ai_blog",
+        "huggingface_blog",
+        "the_verge_ai",
         "mit_tech_review_ai",
-        "arxiv_cs_ai",
+        "techcrunch_ai",
+        "ars_technica_ai",
+        "marktechpost",
+        "hacker_news",
     ):
-        assert sources[disabled_id].enabled is False
+        assert sources[enabled_id].enabled is True
+        assert sources[enabled_id].region == "international"
+
+    # arXiv cs.AI remains intentionally disabled to avoid flooding news feed
+    assert sources["arxiv_cs_ai"].enabled is False
 
 
 def test_rss_thumbnail_extraction_priority_and_summary_truncation() -> None:
@@ -1101,8 +1134,192 @@ def test_dashboard_sandbox_js_with_broken_localstorage_and_missing_highlights(tm
     if (!elements["article-list"].innerHTML.includes("iThome：台灣 AI 資安與個資法規實務")) {{
       throw new Error("Dashboard failed to render article list");
     }}
+    if (!elements["trend-notice"].textContent.includes("累積 2 天以上資料後將顯示完整趨勢線")) {{
+      throw new Error("1-day trend notice missing: " + elements["trend-notice"].textContent);
+    }}
+    if (!elements["trend-svg"].innerHTML.includes("trend-dot-privacy")) {{
+      throw new Error("1-day single-point circle missing from SVG");
+    }}
     console.log("SANDBOX_OK");
     """
     proc = subprocess.run(["node", "-e", harness], capture_output=True, text=True)
     assert proc.returncode == 0, f"Sandbox JS error: {proc.stderr}"
     assert "SANDBOX_OK" in proc.stdout
+
+
+def test_trend_history_idempotency_and_7day_svg_chart(tmp_path: Path) -> None:
+    """Simulate 7 days in trend_history.csv, verify same-day idempotency, zero CDN, and SVG chart lines."""
+    data_dir = tmp_path / "data"
+    reports_dir = tmp_path / "reports"
+    docs_dir = tmp_path / "docs"
+    csv_path = data_dir / "trend_history.csv"
+
+    # Seed 6 prior days of historical volume data
+    base_day = datetime.date(2026, 12, 25)
+    for offset in range(6):
+        day_str = (base_day + datetime.timedelta(days=offset)).isoformat()
+        update_trend_history(
+            date_str=day_str,
+            total_count=90 + offset * 8,
+            privacy_count=12 + offset * 2,
+            security_count=35 + offset * 3,
+            ai_count=55 + offset * 4,
+            sources_ok_count=33,
+            sources_total_count=36,
+            csv_path=csv_path,
+        )
+
+    assert len(load_trend_history(csv_path)) == 6
+
+    # Day 7 (2026-12-31) first run
+    ref_now = datetime.datetime(2026, 12, 31, 8, 5, tzinfo=TZ_UTC8)
+    sample_articles_v1 = [
+        {
+            "source_id": "ithome",
+            "source_name": "iThome",
+            "region": "taiwan",
+            "source_type": "media",
+            "title_orig": "個資外洩通報",
+            "title_zh": "個資外洩通報",
+            "summary_orig": "摘要",
+            "summary_zh": "摘要",
+            "image_url": None,
+            "is_translated": False,
+            "original_lang": "zh",
+            "url": "https://www.ithome.com.tw/news/1",
+            "published_at": ref_now.isoformat(),
+            "topics": ["privacy", "security"],
+            "heat_metric_type": "cross_source",
+            "mention_count": 1,
+            "mentioned_sources": ["iThome"],
+            "hot_score": 60.0,
+            "heat_label": "單一來源（新）",
+        }
+    ]
+    statuses = [
+        {"id": "ithome", "name": "iThome", "region": "taiwan", "source_type": "media", "enabled": True, "status": "ok", "count": 1, "fallback_used": False, "message": ""},
+        {"id": "dcard_gnews", "name": "Dcard", "region": "taiwan", "source_type": "community", "enabled": True, "status": "ok_empty", "count": 0, "fallback_used": False, "message": ""},
+    ]
+
+    build_outputs(
+        articles=sample_articles_v1,
+        source_statuses=statuses,
+        translation_stats={"enabled": False, "model": "gemini-2.5-flash", "api_key_configured": False},
+        reference_now=ref_now,
+        data_dir=data_dir,
+        reports_dir=reports_dir,
+        docs_dir=docs_dir,
+    )
+    rows_after_run1 = load_trend_history(csv_path)
+    assert len(rows_after_run1) == 7
+    assert rows_after_run1[-1]["date"] == "2026-12-31"
+    assert rows_after_run1[-1]["total_count"] == 1
+
+    # Re-run SAME day (2026-12-31) with 2 articles -> must overwrite day 7 row in-place (still 7 rows!)
+    sample_articles_v2 = sample_articles_v1 + [
+        {
+            "source_id": "technews",
+            "source_name": "科技新報 TechNews",
+            "region": "taiwan",
+            "source_type": "media",
+            "title_orig": "AI 模型新突破",
+            "title_zh": "AI 模型新突破",
+            "summary_orig": "AI 摘要",
+            "summary_zh": "AI 摘要",
+            "image_url": None,
+            "is_translated": False,
+            "original_lang": "zh",
+            "url": "https://technews.tw/2026/12/31/ai-news/",
+            "published_at": ref_now.isoformat(),
+            "topics": ["ai"],
+            "heat_metric_type": "cross_source",
+            "mention_count": 1,
+            "mentioned_sources": ["科技新報 TechNews"],
+            "hot_score": 58.0,
+            "heat_label": "單一來源（新）",
+        }
+    ]
+    paths = build_outputs(
+        articles=sample_articles_v2,
+        source_statuses=statuses,
+        translation_stats={"enabled": False, "model": "gemini-2.5-flash", "api_key_configured": False},
+        reference_now=ref_now,
+        data_dir=data_dir,
+        reports_dir=reports_dir,
+        docs_dir=docs_dir,
+    )
+
+    csv_lines = csv_path.read_text(encoding="utf-8").strip().splitlines()
+    assert csv_lines[0] == ",".join(TREND_CSV_COLUMNS)
+    assert len(csv_lines) == 8  # 1 header + 7 unique dates (no duplicate!)
+    rows_after_run2 = load_trend_history(csv_path)
+    assert len(rows_after_run2) == 7
+    assert rows_after_run2[0]["date"] == "2026-12-25"  # Prior history preserved
+    assert rows_after_run2[-1]["date"] == "2026-12-31"
+    assert rows_after_run2[-1]["total_count"] == 2
+    assert rows_after_run2[-1]["ai_count"] == 1
+    assert rows_after_run2[-1]["sources_ok_count"] == 2
+    assert rows_after_run2[-1]["sources_total_count"] == 2
+
+    # Verify zero external CDN and inline SVG polyline rendering in Node.js
+    html = paths["dashboard_html"].read_text(encoding="utf-8")
+    assert not re.search(r'<script[^>]+src=["\']https?://', html, re.IGNORECASE)
+    assert not re.search(r'<link[^>]+href=["\']https?://', html, re.IGNORECASE)
+
+    data_match = re.search(
+        r'<script id="radar-data" type="application/json">(.*?)</script>', html, flags=re.DOTALL
+    )
+    js_match = re.search(r"<script>(.*?)</script>", html, flags=re.DOTALL)
+    assert data_match and js_match
+
+    harness = f"""
+    const elements = {{}};
+    function makeEl(id) {{
+      return {{
+        id,
+        innerHTML: "",
+        textContent: id === "radar-data" ? {json.dumps(data_match.group(1))} : "",
+        value: "",
+        style: {{ display: "" }},
+        attrs: {{}},
+        setAttribute(k, v) {{ this.attrs[k] = v; }},
+        getAttribute(k) {{ return this.attrs[k] || null; }},
+        addEventListener() {{}},
+        querySelectorAll() {{ return []; }}
+      }};
+    }}
+    global.window = {{
+      localStorage: {{ getItem() {{ return null; }}, setItem() {{}} }},
+      matchMedia() {{ return {{ matches: false }}; }}
+    }};
+    global.document = {{
+      documentElement: makeEl("html"),
+      getElementById(id) {{
+        if (!elements[id]) elements[id] = makeEl(id);
+        return elements[id];
+      }}
+    }};
+    {js_match.group(1)}
+    const svgHtml = elements["trend-svg"].innerHTML;
+    for (const cls of ["trend-line-privacy", "trend-line-security", "trend-line-ai", "trend-line-total"]) {{
+      if (!svgHtml.includes(cls)) {{
+        throw new Error("Missing SVG polyline class: " + cls);
+      }}
+    }}
+    const hitCount = (svgHtml.match(/class="trend-hit"/g) || []).length;
+    if (hitCount !== 7) {{
+      throw new Error("Expected 7 interactive hover columns, got " + hitCount);
+    }}
+    if (!elements["trend-notice"].textContent.includes("共 7 天")) {{
+      throw new Error("Unexpected 7-day notice: " + elements["trend-notice"].textContent);
+    }}
+    console.log("SVG_7DAY_OK");
+    """
+    proc = subprocess.run(["node", "-e", harness], capture_output=True, text=True)
+    assert proc.returncode == 0, f"7-day SVG JS error: {proc.stderr}"
+    assert "SVG_7DAY_OK" in proc.stdout
+
+    # Confirm workflow commits data/ (which includes data/trend_history.csv)
+    workflow_text = (BASE_DIR / ".github" / "workflows" / "daily_radar.yml").read_text(encoding="utf-8")
+    assert "git add data/ reports/ docs/" in workflow_text
+
