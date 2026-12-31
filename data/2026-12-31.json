@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T14:13:18.321957+08:00",
+  "generated_at": "2026-12-31T14:16:22.724601+08:00",
   "date": "2026-12-31",
   "timezone": "UTC+8",
   "stats": {
     "total_articles": 212,
     "topic_counts": {
       "privacy": 26,
-      "security": 72,
-      "ai": 157
+      "security": 71,
+      "ai": 158
     },
     "taiwan_count": 58,
     "international_count": 154,
-    "translated_count": 46,
+    "translated_count": 154,
     "with_image_count": 37,
     "enabled_sources_total": 36,
     "successful_sources_total": 35,
@@ -23,11 +23,11 @@
     "model": "gemini-3.5-flash-lite",
     "skipped_zh": 58,
     "skipped_disabled": 0,
-    "cache_hits": 0,
-    "api_translated": 46,
-    "fallback_original": 108,
-    "api_batches_called": 9,
-    "api_batches_failed": 1,
+    "cache_hits": 46,
+    "api_translated": 108,
+    "fallback_original": 0,
+    "api_batches_called": 6,
+    "api_batches_failed": 0,
     "api_key_configured": true
   },
   "summary_stats": {
@@ -40,25 +40,25 @@
   "daily_highlights": {
     "mode": "gemini",
     "model": "gemini-3.5-flash-lite",
-    "generated_at": "2026-12-31T14:13:18.321957+08:00",
+    "generated_at": "2026-12-31T14:16:22.724601+08:00",
     "note": "由 gemini-3.5-flash-lite 綜合當日熱度 Top 10 文章自動彙整",
     "privacy": [
-      "Sony更新PlayStation隱私權政策，新增使用者無法選擇退出的AI相關規則，引發外界對隱私與監控的討論。",
-      "企業雲端軟體商Zoho遭受社交工程攻擊，導致員工工作帳號遭入侵，恐使客戶發票、合約及個人資料外洩。",
-      "資安公司發現全球超過2,000個網站暗藏惡意程式，舊版iOS使用者僅需瀏覽網頁即可能導致個人資料遭到竊取。",
-      "瑞興銀行疑似遭受資安事件影響關閉網銀，好市多亦傳出有870筆會員個資遭到存取，突顯個資保護的嚴峻挑戰。"
+      "Sony 更新 PlayStation 隱私權政策，納入使用者無法拒絕的 AI 規範，引發外界對玩家個資隱私、監控機制的強烈關注。",
+      "企業雲端軟體商 Zoho 遭社交工程攻擊，兩名員工帳號被駭客入侵並複製客戶資料，發票與合約等個人敏感資訊恐外洩。",
+      "資安調查發現全球逾 2,000 個網站藏有惡意程式碼，舊版 iPhone 用戶僅需瀏覽網頁即面臨個資遭竊的高風險。",
+      "勒索軟體組織 Hyflock 聲稱竊取三星資料並公開部分內容，藉此施壓企業，凸顯企業核心資料與隱私保護面臨嚴峻挑戰。"
     ],
     "security": [
-      "Anthropic成功偵測並阻止駭客企圖竊取Claude模型程式碼與敏感資料的行動，官方確認未造成資料外洩。",
-      "Google證實旗下Gemini 4 Hydrogen與Carbon的程式碼遭駭客利用員工憑證漏洞竊取，目前用戶資料未受影響。",
-      "美國政府首度發布聯合聲明點名面臨AI威脅的密碼演算法，呼籲各界加速移轉至後量子密碼學（PQC）。",
-      "勒索軟體組織Hyflock聲稱竊取三星資料並公開部分內容，要求資安公司驗證真實性以藉此施壓企業協商。"
+      "Google 證實攻擊者利用員工憑證漏洞，從 Gemini 4 Hydrogen 與 Carbon 專案中竊取核心程式碼，所幸使用者資料未受影響。",
+      "Anthropic 成功攔截並阻止駭客竊取 Claude 模型程式碼與敏感資料的行動，突顯當前 AI 巨頭成為網路攻擊的主要目標。",
+      "美國政府首度發布聯合聲明，點名超級智慧發展對現行密碼學帶來的威脅，呼籲各界加速移轉至後量子密碼學以策安全。",
+      "Zoho 發生員工帳號遭社交工程入侵事件，駭客藉此竊取客戶清單、合約及發票細節，並可能進一步利用真實發票進行詐騙。"
     ],
     "ai": [
-      "Hacker News熱門討論焦點被AI全面主導，其中多數話題集中於Anthropic與Claude，並延伸至隱私與審查議題。",
-      "Anthropic成功攔截企圖竊取Claude模型資料的駭客行動，凸顯頂尖AI巨頭面臨的高度資安與智慧財產權威脅。",
-      "Google確認Gemini 4系列模型的程式碼遭到攻擊者竊取，凸顯AI大廠的內部憑證與程式碼資安防護至關重要。",
-      "美國政府警告超級智慧（SI）進展將威脅現有密碼學，促使各界加速推動後量子密碼學（PQC）以因應AI時代風險。"
+      "Hacker News 熱門報導全面被 AI 相關議題佔領，其中多篇聚焦 Anthropic 與 Claude，但討論焦點已從創新轉向隱私、監控與審查。",
+      "Sony 更新 PlayStation 隱私權政策，強制納入使用者無法拒絕的 AI 規範，引發玩家社群對隱私權限的大力議論。",
+      "Google 與 Anthropic 相繼成為駭客組織的攻擊目標，企圖竊取 Gemini 4 與 Claude 等先進 AI 模型的原始碼與核心資產。",
+      "美國政府警告超級智慧研究進展將對現有密碼學帶來威脅，促使資安與 AI 業界加速推動後量子密碼學的防禦轉型。"
     ]
   },
   "trend_history": [
@@ -66,8 +66,8 @@
       "date": "2026-12-31",
       "total_count": 212,
       "privacy_count": 26,
-      "security_count": 72,
-      "ai_count": 157,
+      "security_count": 71,
+      "ai_count": 158,
       "sources_ok_count": 35,
       "sources_total_count": 36
     }
@@ -83,7 +83,7 @@
       "count": 5,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.52
+      "elapsed_sec": 1.39
     },
     {
       "id": "twcert_news",
@@ -95,7 +95,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.68
+      "elapsed_sec": 1.52
     },
     {
       "id": "twcert_tvn",
@@ -107,7 +107,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.25
+      "elapsed_sec": 0.22
     },
     {
       "id": "ptt_tech_job",
@@ -119,7 +119,7 @@
       "count": 24,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.55
+      "elapsed_sec": 0.5
     },
     {
       "id": "ptt_soft_job",
@@ -131,7 +131,7 @@
       "count": 22,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.43
+      "elapsed_sec": 0.41
     },
     {
       "id": "ptt_ai_art",
@@ -155,7 +155,7 @@
       "count": 100,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.43
+      "elapsed_sec": 0.51
     },
     {
       "id": "dcard_gnews",
@@ -167,7 +167,7 @@
       "count": 100,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.37
+      "elapsed_sec": 0.47
     },
     {
       "id": "dcard_direct",
@@ -191,7 +191,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.19
+      "elapsed_sec": 0.92
     },
     {
       "id": "cna_tech",
@@ -203,7 +203,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.17
+      "elapsed_sec": 0.27
     },
     {
       "id": "ltn_all",
@@ -215,7 +215,7 @@
       "count": 40,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.1
+      "elapsed_sec": 0.35
     },
     {
       "id": "technews",
@@ -227,7 +227,7 @@
       "count": 40,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.05
+      "elapsed_sec": 1.87
     },
     {
       "id": "bnext_gnews",
@@ -239,7 +239,7 @@
       "count": 100,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.45
+      "elapsed_sec": 0.47
     },
     {
       "id": "bleepingcomputer",
@@ -251,7 +251,7 @@
       "count": 100,
       "fallback_used": true,
       "message": "Primary failed (HTTP 403); used Google News RSS fallback",
-      "elapsed_sec": 0.53
+      "elapsed_sec": 0.51
     },
     {
       "id": "the_hacker_news",
@@ -263,7 +263,7 @@
       "count": 50,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.1
+      "elapsed_sec": 0.11
     },
     {
       "id": "cisa_news",
@@ -275,7 +275,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.06
+      "elapsed_sec": 0.1
     },
     {
       "id": "krebs_on_security",
@@ -287,7 +287,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.21
+      "elapsed_sec": 0.28
     },
     {
       "id": "the_record",
@@ -299,7 +299,7 @@
       "count": 5,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.15
+      "elapsed_sec": 0.14
     },
     {
       "id": "hackread",
@@ -311,7 +311,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.36
+      "elapsed_sec": 0.37
     },
     {
       "id": "dark_reading",
@@ -323,7 +323,7 @@
       "count": 50,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.33
+      "elapsed_sec": 0.56
     },
     {
       "id": "securityweek",
@@ -335,7 +335,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.11
+      "elapsed_sec": 0.1
     },
     {
       "id": "unit42",
@@ -347,7 +347,7 @@
       "count": 15,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.12
+      "elapsed_sec": 0.13
     },
     {
       "id": "microsoft_security_blog",
@@ -359,7 +359,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.2
+      "elapsed_sec": 1.22
     },
     {
       "id": "google_project_zero",
@@ -371,7 +371,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.55
+      "elapsed_sec": 0.54
     },
     {
       "id": "sans_isc",
@@ -383,7 +383,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.12
+      "elapsed_sec": 0.19
     },
     {
       "id": "cso_online",
@@ -395,7 +395,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.16
+      "elapsed_sec": 0.18
     },
     {
       "id": "openai_news",
@@ -407,7 +407,7 @@
       "count": 1492,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.53
+      "elapsed_sec": 0.52
     },
     {
       "id": "google_deepmind",
@@ -419,7 +419,7 @@
       "count": 100,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.19
+      "elapsed_sec": 0.22
     },
     {
       "id": "google_ai_blog",
@@ -431,7 +431,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.16
+      "elapsed_sec": 0.23
     },
     {
       "id": "huggingface_blog",
@@ -443,7 +443,7 @@
       "count": 100,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.06
+      "elapsed_sec": 0.12
     },
     {
       "id": "the_verge_ai",
@@ -455,7 +455,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.08
+      "elapsed_sec": 0.13
     },
     {
       "id": "mit_tech_review_ai",
@@ -491,7 +491,7 @@
       "count": 20,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.16
+      "elapsed_sec": 0.18
     },
     {
       "id": "marktechpost",
@@ -503,7 +503,7 @@
       "count": 10,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 0.29
+      "elapsed_sec": 0.26
     },
     {
       "id": "arxiv_cs_ai",
@@ -524,10 +524,10 @@
       "source_type": "community",
       "enabled": true,
       "status": "ok",
-      "count": 137,
+      "count": 136,
       "fallback_used": false,
       "message": "",
-      "elapsed_sec": 1.92
+      "elapsed_sec": 2.08
     }
   ],
   "articles": [
@@ -543,7 +543,7 @@
       "published_at": "2026-12-31T00:38:29+08:00",
       "heat_metric_type": "native",
       "native_metrics": {
-        "points": 904,
+        "points": 906,
         "num_comments": 192,
         "hn_id": "51120884"
       },
@@ -560,7 +560,7 @@
       "summary_zh": "",
       "is_translated": true,
       "hot_score": 97.7,
-      "heat_label": "HN 904 pts / 192 msgs"
+      "heat_label": "HN 906 pts / 192 msgs"
     },
     {
       "source_id": "hacker_news",
@@ -588,9 +588,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "title_zh": "Sony 更新 PlayStation 隱私權政策，納入使用者無法拒絕的 AI 規範",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 92.9,
       "heat_label": "HN 722 pts / 423 msgs"
     },
@@ -619,9 +619,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "We have forgotten that privacy is a means, not a goal [video]",
+      "title_zh": "我們已經忘記隱私權是一種手段，而非目的 [影片]",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 85.9,
       "heat_label": "HN 268 pts / 184 msgs"
     },
@@ -650,9 +650,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Software Isn't Having a Comeback. Cybersecurity Is",
+      "title_zh": "軟體產業並未捲土重來，資安產業才是",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 78.2,
       "heat_label": "HN 96 pts / 83 msgs"
     },
@@ -681,9 +681,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "The Most Important Question of the Post-AI Era",
+      "title_zh": "後 AI 時代最重的關鍵問題",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 75.0,
       "heat_label": "HN 58 pts / 66 msgs"
     },
@@ -745,9 +745,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-      "summary_zh": "Top 10 trending stories on Hacker News in 24 hours are about AI, and 6 out of 10 are Anthropic and Claude. Conversation is not about AI innovation, but about privacy, surveillanc and censorship. * Ti…",
-      "is_translated": false,
+      "title_zh": "AI 佔領 Hacker News：所有熱門報導皆與 AI 相關，其中 6 篇關於 Anthropic",
+      "summary_zh": "Hacker News 在 24 小時內的前 10 大熱門報導皆與 AI 有關，其中 10 篇中有 6 篇關於 Anthropic 與 Claude。討論焦點並非 AI 創新，而是個資隱私、監控與審查。",
+      "is_translated": true,
       "hot_score": 66.4,
       "heat_label": "HN 62 pts / 38 msgs"
     },
@@ -776,9 +776,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "title_zh": "若帳號被標記進行安全審查，Anthropic 將忽略訓練退出設定",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 65.8,
       "heat_label": "HN 103 pts / 18 msgs"
     },
@@ -836,9 +836,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Cybersecurity's Holiday from Hell",
+      "title_zh": "資安人員的地獄假期",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 60.7,
       "heat_label": "HN 55 pts / 18 msgs"
     },
@@ -949,9 +949,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
-      "summary_zh": "Google confirms that an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon. User data was unaffected.",
-      "is_translated": false,
+      "title_zh": "Google 證實駭客竊取兩個 Gemini 4 AI 模型的程式碼",
+      "summary_zh": "Google 證實攻擊者利用員工憑證漏洞，從 Gemini 4 Hydrogen 與 Carbon 竊取程式碼。使用者資料未受影響。",
+      "is_translated": true,
       "hot_score": 59.8,
       "heat_label": "單一來源（新）"
     },
@@ -1064,10 +1064,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "summary_zh": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures…",
-      "is_translated": false,
-      "hot_score": 58.4,
+      "title_zh": "在 AI 發現後，NSA 與 CISA 敦促立即針對 3 個密碼系統採取行動",
+      "summary_zh": "美國國家標準與技術研究院已棄用 P-256 與 Ed25519 這兩個廣泛使用的簽章與金鑰交換演算法，並將禁止其用於新的數位簽章...",
+      "is_translated": true,
+      "hot_score": 58.3,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1107,7 +1107,7 @@
       "summary_orig": "",
       "image_url": null,
       "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13671",
-      "published_at": "2026-12-31T14:13:18.321957+08:00",
+      "published_at": "2026-12-31T14:16:22.724601+08:00",
       "heat_metric_type": "cross_source",
       "native_metrics": {},
       "topics": [
@@ -1134,7 +1134,7 @@
       "summary_orig": "",
       "image_url": null,
       "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13669",
-      "published_at": "2026-12-31T14:13:18.321957+08:00",
+      "published_at": "2026-12-31T14:16:22.724601+08:00",
       "heat_metric_type": "cross_source",
       "native_metrics": {},
       "topics": [
@@ -1161,7 +1161,7 @@
       "summary_orig": "",
       "image_url": null,
       "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13675",
-      "published_at": "2026-12-31T14:13:18.321957+08:00",
+      "published_at": "2026-12-31T14:16:22.724601+08:00",
       "heat_metric_type": "cross_source",
       "native_metrics": {},
       "topics": [
@@ -1188,7 +1188,7 @@
       "summary_orig": "",
       "image_url": null,
       "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13670",
-      "published_at": "2026-12-31T14:13:18.321957+08:00",
+      "published_at": "2026-12-31T14:16:22.724601+08:00",
       "heat_metric_type": "cross_source",
       "native_metrics": {},
       "topics": [
@@ -1215,7 +1215,7 @@
       "summary_orig": "",
       "image_url": null,
       "url": "https://www.informationsecurity.com.tw/article/article_detail.aspx?aid=13668",
-      "published_at": "2026-12-31T14:13:18.321957+08:00",
+      "published_at": "2026-12-31T14:16:22.724601+08:00",
       "heat_metric_type": "cross_source",
       "native_metrics": {},
       "topics": [
@@ -1262,6 +1262,33 @@
       "heat_label": "單一來源（新）"
     },
     {
+      "source_id": "bnext_gnews",
+      "source_name": "數位時代 BusinessNext",
+      "region": "taiwan",
+      "source_type": "media",
+      "title_orig": "AI讓1個工程師抵10個人，公司該裁員嗎？為什麼不該裁，而且要小心被「反裁員」？ - 數位時代",
+      "summary_orig": "AI讓1個工程師抵10個人，公司該裁員嗎？為什麼不該裁，而且要小心被「反裁員」？ 數位時代",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLV9XUGRwTVRvZlhhcEdIdmVicnFfd1NJQTZWMUpNX0VsSjFKVWtQcHlHSzFfdWw4aVdEb0p3eC1mZUpkeXJaZldDbDF5T245WDh4X0hMbFdsSmFBREFwTzFtRXRPOVZWczBnd25KMXlKYU05T2J3cl9GcnUwSVpQTU1hMkJnYmE0dm5iV1hQSDItZFdaM1JCRTFR?oc=5",
+      "published_at": "2026-12-31T14:07:00+08:00",
+      "heat_metric_type": "cross_source",
+      "native_metrics": {},
+      "topics": [
+        "ai"
+      ],
+      "normalized_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLV9XUGRwTVRvZlhhcEdIdmVicnFfd1NJQTZWMUpNX0VsSjFKVWtQcHlHSzFfdWw4aVdEb0p3eC1mZUpkeXJaZldDbDF5T245WDh4X0hMbFdsSmFBREFwTzFtRXRPOVZWczBnd25KMXlKYU05T2J3cl9GcnUwSVpQTU1hMkJnYmE0dm5iV1hQSDItZFdaM1JCRTFR",
+      "mentioned_sources": [
+        "數位時代 BusinessNext"
+      ],
+      "mention_count": 1,
+      "original_lang": "zh",
+      "title_zh": "AI讓1個工程師抵10個人，公司該裁員嗎？為什麼不該裁，而且要小心被「反裁員」？ - 數位時代",
+      "summary_zh": "AI讓1個工程師抵10個人，公司該裁員嗎？為什麼不該裁，而且要小心被「反裁員」？ 數位時代",
+      "is_translated": false,
+      "hot_score": 57.9,
+      "heat_label": "單一來源（新）"
+    },
+    {
       "source_id": "the_hacker_news",
       "source_name": "The Hacker News",
       "region": "international",
@@ -1283,10 +1310,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "summary_zh": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the busin…",
-      "is_translated": false,
-      "hot_score": 58.0,
+      "title_zh": "Zoho 確認駭客在妥協兩名員工帳號後竊取客戶資料",
+      "summary_zh": "攻擊者透過社會工程學接管了兩名 Zoho 員工的工作帳號，並利用其中一個帳號「從我們保存客戶記錄的系統中複製資訊」，該業務...",
+      "is_translated": true,
+      "hot_score": 57.9,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1311,9 +1338,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "summary_zh": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an…",
-      "is_translated": false,
+      "title_zh": "AI 輔助駭客在 Halo2Shell 揭露前數週濫用 HaloPSA 票券 API",
+      "summary_zh": "一場人工智慧（AI）輔助的操作在 Halo2Shell 細節公開前 24 天濫用了 HaloPSA 上的匿名票券建立功能。該活動涉及 Numa，這是一個...",
+      "is_translated": true,
       "hot_score": 57.9,
       "heat_label": "單一來源（新）"
     },
@@ -1480,33 +1507,6 @@
       "heat_label": "單一來源（新）"
     },
     {
-      "source_id": "ltn_all",
-      "source_name": "自由時報即時新聞",
-      "region": "taiwan",
-      "source_type": "media",
-      "title_orig": "116年文化幣元旦開領 文化部因應資安調整領用時間",
-      "summary_orig": "116年13至22歲1200點文化幣，自明天上午8時起開放領用，為配合文化幣身分認證連結的相關系統調整服務時間，文化部特別調整領用時間。 除1月1日上午8時起至3日晚間12時開放全日領用外...…",
-      "image_url": null,
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5688943",
-      "published_at": "2026-12-31T13:12:04+08:00",
-      "heat_metric_type": "cross_source",
-      "native_metrics": {},
-      "topics": [
-        "security"
-      ],
-      "normalized_url": "https://news.ltn.com.tw/news/life/breakingnews/5688943",
-      "mentioned_sources": [
-        "自由時報即時新聞"
-      ],
-      "mention_count": 1,
-      "original_lang": "zh",
-      "title_zh": "116年文化幣元旦開領 文化部因應資安調整領用時間",
-      "summary_zh": "116年13至22歲1200點文化幣，自明天上午8時起開放領用，為配合文化幣身分認證連結的相關系統調整服務時間，文化部特別調整領用時間。 除1月1日上午8時起至3日晚間12時開放全日領用外...…",
-      "is_translated": false,
-      "hot_score": 57.6,
-      "heat_label": "單一來源（新）"
-    },
-    {
       "source_id": "ithome",
       "source_name": "iThome",
       "region": "taiwan",
@@ -1557,7 +1557,7 @@
       "title_zh": "AI 狂熱退燒及升息陰影籠罩，全球股市震盪迎接 2027 年",
       "summary_zh": "2026 年全球金融市場在人工智慧（AI）熱潮、地緣政治危機及通膨壓力下歷經劇烈震盪，今天年終交易日到來，亞股 […]",
       "is_translated": false,
-      "hot_score": 57.4,
+      "hot_score": 57.3,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1584,7 +1584,7 @@
       "title_zh": "AI 擠壓就業市場，英國智庫：2027 將是「機器之年」",
       "summary_zh": "AI 加速取代人類工作，生活成本卻持續攀升，即使經濟保持成長，民眾生活也未必有所改善。英國智庫最新發布 202 […]",
       "is_translated": false,
-      "hot_score": 57.2,
+      "hot_score": 57.1,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1723,6 +1723,37 @@
       "heat_label": "單一來源（新）"
     },
     {
+      "source_id": "ptt_tech_job",
+      "source_name": "PTT Tech_Job",
+      "region": "taiwan",
+      "source_type": "community",
+      "title_orig": "[討論] AI顛覆，好像真的快來了",
+      "summary_orig": "PTT Tech_Job 看板貼文（作者：teddy98，日期：12/31）",
+      "image_url": null,
+      "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798695006.A.911.html",
+      "published_at": "2026-12-31T14:16:22+08:00",
+      "heat_metric_type": "native",
+      "native_metrics": {
+        "push_count": 6,
+        "raw_push": "6",
+        "board": "Tech_Job"
+      },
+      "topics": [
+        "ai"
+      ],
+      "normalized_url": "https://ptt.cc/bbs/Tech_Job/M.1798695006.A.911.html",
+      "mentioned_sources": [
+        "PTT Tech_Job"
+      ],
+      "mention_count": 1,
+      "original_lang": "zh",
+      "title_zh": "[討論] AI顛覆，好像真的快來了",
+      "summary_zh": "PTT Tech_Job 看板貼文（作者：teddy98，日期：12/31）",
+      "is_translated": false,
+      "hot_score": 56.6,
+      "heat_label": "PTT 6 推"
+    },
+    {
       "source_id": "technews",
       "source_name": "科技新報 TechNews",
       "region": "taiwan",
@@ -1746,7 +1777,34 @@
       "title_zh": "Epic 執行長：低品質 AI 遊戲難留住玩家，善用 AI 做出好遊戲的開發者將勝出",
       "summary_zh": "Epic Games 執行長蒂姆·斯維尼（Tim Sweeney）表示，AI 造成大量低品質遊戲雖然會塞滿商店 […]",
       "is_translated": false,
-      "hot_score": 56.7,
+      "hot_score": 56.6,
+      "heat_label": "單一來源（新）"
+    },
+    {
+      "source_id": "dcard_gnews",
+      "source_name": "Dcard",
+      "region": "taiwan",
+      "source_type": "community",
+      "title_orig": "ai的最新討論 - Dcard",
+      "summary_orig": "ai的最新討論 Dcard",
+      "image_url": null,
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2V0NtOHVQUmNNblNUZEc5STR1cEhPcHRyRkRjQWhIOTIzcEh6MHRjRVpDUElORGF5ZE41M2JuOEFkYmlr?oc=5",
+      "published_at": "2026-12-31T10:46:02+08:00",
+      "heat_metric_type": "cross_source",
+      "native_metrics": {},
+      "topics": [
+        "ai"
+      ],
+      "normalized_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2V0NtOHVQUmNNblNUZEc5STR1cEhPcHRyRkRjQWhIOTIzcEh6MHRjRVpDUElORGF5ZE41M2JuOEFkYmlr",
+      "mentioned_sources": [
+        "Dcard"
+      ],
+      "mention_count": 1,
+      "original_lang": "zh",
+      "title_zh": "ai的最新討論 - Dcard",
+      "summary_zh": "ai的最新討論 Dcard",
+      "is_translated": false,
+      "hot_score": 56.5,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1854,7 +1912,7 @@
       "title_zh": "機器人搶飯碗，韓國工會為勞工爭取共存權",
       "summary_zh": "當 AI 與人型機器人逐步進入工廠，如何保障人類員工的工作權，已成為韓國製造業勞資談判的核心議題。現代汽車已與 […]",
       "is_translated": false,
-      "hot_score": 56.4,
+      "hot_score": 56.3,
       "heat_label": "單一來源（新）"
     },
     {
@@ -1959,9 +2017,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
-      "summary_zh": "New RPG Stealer macOS malware uses fake Chrome updates to steal passwords, cryptocurrency wallet data and developer credentials, and hijack sessions.",
-      "is_translated": false,
+      "title_zh": "新型 RPG Stealer Mac 惡意軟體偽裝成 Google Chrome 更新",
+      "summary_zh": "新型 RPG Stealer macOS 惡意軟體利用假的 Chrome 更新來竊取密碼、加密貨幣錢包資料、開發人員憑證，並挾持工作階段（session）。",
+      "is_translated": true,
       "hot_score": 56.2,
       "heat_label": "單一來源（新）"
     },
@@ -2043,8 +2101,40 @@
       "title_zh": "AI 前景疑慮升高獲利蒙陰影，三星股價創 26 年來最大單季跌幅",
       "summary_zh": "隨著市場對人工智慧（AI）前景的疑慮升高，記憶體晶片獲利前景蒙上陰影，三星電子股價本季跌幅達 34%，寫下 2 […]",
       "is_translated": false,
-      "hot_score": 56.0,
+      "hot_score": 55.9,
       "heat_label": "單一來源（新）"
+    },
+    {
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "region": "international",
+      "source_type": "community",
+      "title_orig": "Anthropic Claude Desktop Privacy Class Action",
+      "summary_orig": "",
+      "image_url": null,
+      "url": "https://www.hallattorneys.com/anthropic",
+      "published_at": "2026-12-31T13:56:02+08:00",
+      "heat_metric_type": "native",
+      "native_metrics": {
+        "points": 35,
+        "num_comments": 2,
+        "hn_id": "51129158"
+      },
+      "topics": [
+        "privacy",
+        "ai"
+      ],
+      "normalized_url": "https://hallattorneys.com/anthropic",
+      "mentioned_sources": [
+        "Hacker News"
+      ],
+      "mention_count": 1,
+      "original_lang": "en",
+      "title_zh": "Anthropic Claude 桌面版隱私集體訴訟",
+      "summary_zh": "",
+      "is_translated": true,
+      "hot_score": 55.8,
+      "heat_label": "HN 35 pts / 2 msgs"
     },
     {
       "source_id": "bnext_gnews",
@@ -2098,9 +2188,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Meta AI chief: Humans are 'retards' and tech will replace them",
+      "title_zh": "Meta AI 主管：人類是「智障」，科技將取代他們",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 55.8,
       "heat_label": "HN 41 pts / 1 msgs"
     },
@@ -2186,33 +2276,6 @@
       "heat_label": "單一來源（新）"
     },
     {
-      "source_id": "microsoft_security_blog",
-      "source_name": "Microsoft Security Blog",
-      "region": "international",
-      "source_type": "media",
-      "title_orig": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-      "summary_orig": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft…",
-      "image_url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-2.webp",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
-      "published_at": "2026-12-31T05:00:00+08:00",
-      "heat_metric_type": "cross_source",
-      "native_metrics": {},
-      "topics": [
-        "ai"
-      ],
-      "normalized_url": "https://microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks",
-      "mentioned_sources": [
-        "Microsoft Security Blog"
-      ],
-      "mention_count": 1,
-      "original_lang": "en",
-      "title_zh": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-      "summary_zh": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft…",
-      "is_translated": false,
-      "hot_score": 54.2,
-      "heat_label": "單一來源（新）"
-    },
-    {
       "source_id": "hacker_news",
       "source_name": "Hacker News",
       "region": "international",
@@ -2237,9 +2300,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Zoho breached, leaking customer data",
+      "title_zh": "Zoho 遭遇資安漏洞入侵，導致客戶資料外洩",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 54.2,
       "heat_label": "HN 35 pts / 2 msgs"
     },
@@ -2268,11 +2331,38 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "What Are Humans Worth in a Post-AI World?",
+      "title_zh": "在後 AI 時代中，人類的價值是什麼？",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 54.1,
       "heat_label": "HN 13 pts / 12 msgs"
+    },
+    {
+      "source_id": "microsoft_security_blog",
+      "source_name": "Microsoft Security Blog",
+      "region": "international",
+      "source_type": "media",
+      "title_orig": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "summary_orig": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft…",
+      "image_url": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/Picture1-2.webp",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "published_at": "2026-12-31T05:00:00+08:00",
+      "heat_metric_type": "cross_source",
+      "native_metrics": {},
+      "topics": [
+        "ai"
+      ],
+      "normalized_url": "https://microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks",
+      "mentioned_sources": [
+        "Microsoft Security Blog"
+      ],
+      "mention_count": 1,
+      "original_lang": "en",
+      "title_zh": "將威脅情資化為實際行動：強化對抗新興 AI 驅動攻擊的防禦",
+      "summary_zh": "基於我們 12 月 11 日的客戶指引以及 12 月 21 日推出的全新代理式防禦，這篇文章展示了 Microsoft Perception 與 Microsoft Defender 如何應對 Microsoft...",
+      "is_translated": true,
+      "hot_score": 54.1,
+      "heat_label": "單一來源（新）"
     },
     {
       "source_id": "the_record",
@@ -2295,9 +2385,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Rhode Island cancels New Year court dates after cyberattack",
-      "summary_zh": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
-      "is_translated": false,
+      "title_zh": "羅德島州因資安攻擊取消新年法院庭期",
+      "summary_zh": "羅德島州司法機構表示，這起事件始於 12 月 27 日星期日，迫使該法院的首席大法官發布行政命令，暫停法院庭期直至 1 月 6 日。",
+      "is_translated": true,
       "hot_score": 53.7,
       "heat_label": "單一來源（新）"
     },
@@ -2323,9 +2413,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary_zh": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Fina…",
-      "is_translated": false,
+      "title_zh": "Google 的 Gemini AI 程式碼外洩事件正遭到 FBI 調查",
+      "summary_zh": "據報導，FBI 正在調查針對 Google 的網路攻擊，該攻擊讓駭客得以從兩個近期發布的 Gemini AI 模型中竊取程式碼。引述「熟悉內情人士」的說法，Fina...",
+      "is_translated": true,
       "hot_score": 53.4,
       "heat_label": "單一來源"
     },
@@ -2350,9 +2440,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
-      "summary_zh": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber…",
-      "is_translated": false,
+      "title_zh": "新加坡應對一波資安攻擊潮，愛滋病治療提供者揭露勒索軟體勒索",
+      "summary_zh": "一家提供愛滋病預防與治療的新加坡非營利組織表示，其接獲駭客的勒索要求，該駭客聲稱已入侵其測試註冊系統，這是近期一連串資安攻擊事件中的最新一起...",
+      "is_translated": true,
       "hot_score": 53.1,
       "heat_label": "單一來源（新）"
     },
@@ -2381,7 +2471,7 @@
       "summary_zh": "SpannerCG 是 Google Cloud 推出的開源程式碼圖譜，AI 寫程式代理會透過 MCP 查詢它，而不是搜尋檔案。Google 宣稱能減少高達 50% 的 token，但外部測試結果褒貶不一。這篇文章...",
       "is_translated": true,
       "hot_score": 53.0,
-      "heat_label": "單一來源（新）"
+      "heat_label": "單一來源"
     },
     {
       "source_id": "securityweek",
@@ -2404,37 +2494,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-      "summary_zh": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnera…",
-      "is_translated": false,
+      "title_zh": "CISA 敦促立即修補七個遭利用的漏洞",
+      "summary_zh": "資安機構將 GLPI、Carel boss、Nu.Validator、Movable Type、SonicWall SMA 1000 以及 Rocket 的漏洞加入 KEV 目錄中...",
+      "is_translated": true,
       "hot_score": 52.7,
-      "heat_label": "單一來源"
-    },
-    {
-      "source_id": "dcard_gnews",
-      "source_name": "Dcard",
-      "region": "taiwan",
-      "source_type": "community",
-      "title_orig": "ai的最新討論 - Dcard",
-      "summary_orig": "ai的最新討論 Dcard",
-      "image_url": null,
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2V0NtOHVQUmNNblNUZEc5STR1cEhPcHRyRkRjQWhIOTIzcEh6MHRjRVpDUElORGF5ZE41M2JuOEFkYmlr?oc=5",
-      "published_at": "2026-12-31T00:49:55+08:00",
-      "heat_metric_type": "cross_source",
-      "native_metrics": {},
-      "topics": [
-        "ai"
-      ],
-      "normalized_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2V0NtOHVQUmNNblNUZEc5STR1cEhPcHRyRkRjQWhIOTIzcEh6MHRjRVpDUElORGF5ZE41M2JuOEFkYmlr",
-      "mentioned_sources": [
-        "Dcard"
-      ],
-      "mention_count": 1,
-      "original_lang": "zh",
-      "title_zh": "ai的最新討論 - Dcard",
-      "summary_zh": "ai的最新討論 Dcard",
-      "is_translated": false,
-      "hot_score": 52.4,
       "heat_label": "單一來源"
     },
     {
@@ -2458,9 +2521,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Princess Cruises phishing emails use real customer booking data - BleepingComputer",
-      "summary_zh": "Princess Cruises phishing emails use real customer booking data BleepingComputer",
-      "is_translated": false,
+      "title_zh": "公主遊輪釣魚郵件使用真實的客戶預訂資料 - BleepingComputer",
+      "summary_zh": "公主遊輪釣魚郵件使用真實的客戶預訂資料 BleepingComputer",
+      "is_translated": true,
       "hot_score": 52.3,
       "heat_label": "單一來源"
     },
@@ -2485,10 +2548,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "summary_zh": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
-      "is_translated": false,
-      "hot_score": 52.0,
+      "title_zh": "人們會記住你帶給他們的感受（12 月 30 日星期三）",
+      "summary_zh": "全是人類，沒有 AI（拼字檢查沒問題...）J 博士，這真是個難能可貴的榮幸！",
+      "is_translated": true,
+      "hot_score": 51.9,
       "heat_label": "單一來源"
     },
     {
@@ -2539,9 +2602,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes - BleepingComputer",
-      "summary_zh": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes BleepingComputer",
-      "is_translated": false,
+      "title_zh": "假 IT 支援駭客在 80 分鐘內將 44 GB 資料搬到雲端 - BleepingComputer",
+      "summary_zh": "假 IT 支援駭客在 80 分鐘內將 44 GB 資料搬到雲端 BleepingComputer",
+      "is_translated": true,
       "hot_score": 51.8,
       "heat_label": "單一來源"
     },
@@ -2566,9 +2629,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "summary_zh": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which…",
-      "is_translated": false,
+      "title_zh": "駭客利用重大 Citrix NetScaler 漏洞在 8 秒內取得 94 個未授權工作階段",
+      "summary_zh": "根據 SOCRadar 的最新發現，一波大規模攻擊行動針對數千個 Citrix NetScaler 端點進行攻擊，利用了一個現已修補的驗證繞過漏洞。這項活動...",
+      "is_translated": true,
       "hot_score": 51.8,
       "heat_label": "單一來源"
     },
@@ -2593,42 +2656,11 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "summary_zh": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of cr…",
-      "is_translated": false,
+      "title_zh": "Ubiquiti 修補 UniFi 路由器、閘道器與防火牆中的重大驗證繞過漏洞",
+      "summary_zh": "UniFi 已發布安全性更新以修復 UniFi OS 中的 10 個資安漏洞，其中包括可能被利用來洩漏敏感資訊與繞過驗證的重大錯誤。重大漏洞清單包含...",
+      "is_translated": true,
       "hot_score": 51.7,
       "heat_label": "單一來源"
-    },
-    {
-      "source_id": "ptt_tech_job",
-      "source_name": "PTT Tech_Job",
-      "region": "taiwan",
-      "source_type": "community",
-      "title_orig": "[討論] AI顛覆，好像真的快來了",
-      "summary_orig": "PTT Tech_Job 看板貼文（作者：teddy98，日期：12/31）",
-      "image_url": null,
-      "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798695006.A.911.html",
-      "published_at": "2026-12-31T14:13:18+08:00",
-      "heat_metric_type": "native",
-      "native_metrics": {
-        "push_count": 4,
-        "raw_push": "4",
-        "board": "Tech_Job"
-      },
-      "topics": [
-        "ai"
-      ],
-      "normalized_url": "https://ptt.cc/bbs/Tech_Job/M.1798695006.A.911.html",
-      "mentioned_sources": [
-        "PTT Tech_Job"
-      ],
-      "mention_count": 1,
-      "original_lang": "zh",
-      "title_zh": "[討論] AI顛覆，好像真的快來了",
-      "summary_zh": "PTT Tech_Job 看板貼文（作者：teddy98，日期：12/31）",
-      "is_translated": false,
-      "hot_score": 51.2,
-      "heat_label": "PTT 4 推"
     },
     {
       "source_id": "bleepingcomputer",
@@ -2651,9 +2683,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Apache Software Foundation discloses breach, resets credentials - BleepingComputer",
-      "summary_zh": "Apache Software Foundation discloses breach, resets credentials BleepingComputer",
-      "is_translated": false,
+      "title_zh": "Apache 軟體基金會揭露資料外洩事件並重設憑證 - BleepingComputer",
+      "summary_zh": "Apache 軟體基金會揭露資料外洩事件並重設憑證 BleepingComputer",
+      "is_translated": true,
       "hot_score": 51.2,
       "heat_label": "單一來源"
     },
@@ -2705,9 +2737,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Slovakia confirms cyberattack on government systems",
-      "summary_zh": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
-      "is_translated": false,
+      "title_zh": "斯洛伐克證實政府系統遭到資安攻擊",
+      "summary_zh": "斯洛伐克政府辦公室（一個支援總理與內閣的機構）在遭受資安攻擊後，已基於預防考量將部分服務離線。",
+      "is_translated": true,
       "hot_score": 50.9,
       "heat_label": "單一來源"
     },
@@ -2733,9 +2765,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "2026: The year AI stacked the deck against cyber defenders",
-      "summary_zh": "“Defenders must be right every time, but attackers need only be right once.” This old cybersecurity saying captures why defending complex systems is much harder than breaching them: All it often take…",
-      "is_translated": false,
+      "title_zh": "2026 年：AI 對資安防禦者不利的一年",
+      "summary_zh": "「防禦者必須次次正確，而攻擊者只需成功一次。」這句古老的資安名言道出了為什麼防禦複雜系統比突破它們困難得多：通常只需要...",
+      "is_translated": true,
       "hot_score": 50.9,
       "heat_label": "單一來源"
     },
@@ -2761,9 +2793,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "summary_zh": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-      "is_translated": false,
+      "title_zh": "重大字節跳動 AI 代理漏洞在攻擊中遭到利用",
+      "summary_zh": "這個最高嚴重性的漏洞已在 UI-TARS 原始碼中修復，但修補程式尚未推送至 NPM...",
+      "is_translated": true,
       "hot_score": 50.9,
       "heat_label": "單一來源"
     },
@@ -2788,9 +2820,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary_zh": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of suppor…",
-      "is_translated": false,
+      "title_zh": "Nvidia 曾資助 AI 企業的大爆發——如今可能將其晾在一旁",
+      "summary_zh": "Neoclouds（購買 Nvidia 晶片並將運算能力租給開發和運行 AI 模型公司的企業）正迎來動盪不安的 2027 年。該產業在建立之初獲得了大量支...",
+      "is_translated": true,
       "hot_score": 50.8,
       "heat_label": "單一來源"
     },
@@ -2815,10 +2847,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "26-year-old Linux glibc flaw gives hackers root on most distros - BleepingComputer",
-      "summary_zh": "26-year-old Linux glibc flaw gives hackers root on most distros BleepingComputer",
-      "is_translated": false,
-      "hot_score": 50.8,
+      "title_zh": "存在 26 年的 Linux glibc 漏洞讓駭客在多數發行版取得 root 權限 - BleepingComputer",
+      "summary_zh": "存在 26 年的 Linux glibc 漏洞讓駭客在多數發行版取得 root 權限 BleepingComputer",
+      "is_translated": true,
+      "hot_score": 50.7,
       "heat_label": "單一來源"
     },
     {
@@ -2843,9 +2875,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "summary_zh": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
-      "is_translated": false,
+      "title_zh": "ezTaxReturn 資料外洩波及 260 萬人",
+      "summary_zh": "ezTaxReturn 提供線上申報聯邦與州稅務服務。這則文章 ezTaxReturn Data Breach Impacts 2.6 Million People 最初發表於 SecurityWeek。",
+      "is_translated": true,
       "hot_score": 50.5,
       "heat_label": "單一來源"
     },
@@ -2870,9 +2902,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "The year AI hacked it all",
-      "summary_zh": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to s…",
-      "is_translated": false,
+      "title_zh": "AI 駭遍一切的一年",
+      "summary_zh": "2026 年是充滿 fibermaxxing、勞勃·派汀森無所不在，以及尼克隊歷史性奪冠的一年。毫無疑問，這也是 AI 資安災難頻傳的一年——而人們正試圖...",
+      "is_translated": true,
       "hot_score": 50.4,
       "heat_label": "單一來源"
     },
@@ -2897,9 +2929,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "summary_zh": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. Acco…",
-      "is_translated": false,
+      "title_zh": "新款 macOS RPG Stealer 偽裝成 Chrome 更新程式以竊取密碼並綁架瀏覽器工作階段",
+      "summary_zh": "資安研究人員揭露了一款名為 RPG Stealer 的新型 macOS 資訊竊取程式，它偽裝成 Google Chrome 更新程式，並能從受害的 Mac 中收集各種資料。根據...",
+      "is_translated": true,
       "hot_score": 50.3,
       "heat_label": "單一來源"
     },
@@ -2924,9 +2956,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary_zh": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera…",
-      "is_translated": false,
+      "title_zh": "Google 再次下架在發表時大肆宣傳的 Pixel AI 功能",
+      "summary_zh": "繼去年首次在 Pixel 10 上亮相後，Google 現在正取消旨在協助使用者拍攝更好照片的 Camera Coach 功能。Google 在寄給 Pixel 使用者的電子郵件中表示，Camera...",
+      "is_translated": true,
       "hot_score": 50.0,
       "heat_label": "單一來源"
     },
@@ -2954,7 +2986,7 @@
       "title_zh": "什麼是 AI 代理外殼（Agent Harness）？其運作原理、成本與失敗之處",
       "summary_zh": "代理外殼是包圍在 AI 模型周圍、讓它能夠執行工作的軟體。它負責執行迴圈、賦予模型工具、檢查每個動作並決定何時停止。本指南將說明其運作原理、...",
       "is_translated": true,
-      "hot_score": 50.0,
+      "hot_score": 49.9,
       "heat_label": "單一來源"
     },
     {
@@ -3009,43 +3041,11 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Tell HN: I'm sick of the AI witch hunters",
-      "summary_zh": "The people who turn up in the comments and say any use of AI makes your work slop. The people who accuse you of using AI like it’s a bad thing. The people who don’t actually know what AI can do and n…",
-      "is_translated": false,
-      "hot_score": 49.8,
-      "heat_label": "HN 9 pts / 8 msgs"
-    },
-    {
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "region": "international",
-      "source_type": "community",
-      "title_orig": "Anthropic Claude Desktop Privacy Class Action",
-      "summary_orig": "",
-      "image_url": null,
-      "url": "https://www.hallattorneys.com/anthropic",
-      "published_at": "2026-12-31T13:56:02+08:00",
-      "heat_metric_type": "native",
-      "native_metrics": {
-        "points": 24,
-        "num_comments": 0,
-        "hn_id": "51129158"
-      },
-      "topics": [
-        "privacy",
-        "ai"
-      ],
-      "normalized_url": "https://hallattorneys.com/anthropic",
-      "mentioned_sources": [
-        "Hacker News"
-      ],
-      "mention_count": 1,
-      "original_lang": "en",
-      "title_zh": "Anthropic Claude 桌面版隱私集體訴訟",
-      "summary_zh": "",
+      "title_zh": "Tell HN: 我對 AI 獵巫行動感到厭倦",
+      "summary_zh": "那些出現在留言區、聲稱任何 AI 的使用都會讓你的工作變成垃圾的人。那些指責你使用 AI 彷彿這是件壞事的人。那些根本不知道 AI 能做什麼、也…",
       "is_translated": true,
       "hot_score": 49.7,
-      "heat_label": "HN 24 pts / 0 msgs"
+      "heat_label": "HN 9 pts / 8 msgs"
     },
     {
       "source_id": "cna_tech",
@@ -3096,9 +3096,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "summary_zh": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in Dece…",
-      "is_translated": false,
+      "title_zh": "懷俄明州成為 12 月第四個宣布進入資安緊急狀態的州",
+      "summary_zh": "12 月發生的四起資安攻擊中，有兩起據信是由 AI 輔助，這些攻擊癱瘓了州政府服務並暴露了個人資訊...",
+      "is_translated": true,
       "hot_score": 49.2,
       "heat_label": "單一來源"
     },
@@ -3154,9 +3154,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI is getting crypto's regulatory straitjacket",
-      "summary_zh": "The current regulatory pressure for AI is the exact same playbook they used to regulate crypto. Same \"safety\" claims, and same proposed solution: KYC everyone that wants to use it. And if we let them…",
-      "is_translated": false,
+      "title_zh": "AI 正面臨加密貨幣般的監管束縛",
+      "summary_zh": "目前對 AI 的監管壓力，與當初用來監管加密貨幣的手法如出一轍。同樣的「安全」訴求，以及相同的提議解方：對所有想使用的人進行實名認證（KYC）。如果我們放任他們…",
+      "is_translated": true,
       "hot_score": 48.8,
       "heat_label": "HN 8 pts / 14 msgs"
     },
@@ -3181,9 +3181,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "summary_zh": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than…",
-      "is_translated": false,
+      "title_zh": "數千台 iPhone 感染了讀取隱藏在品牌標誌中 C2 位址的惡意軟體",
+      "summary_zh": "觀察到一場活躍的攻擊行動，利用知名標誌的被竊取圖片來隱藏資料竊取程式的命令與控制（C2）伺服器，該竊取程式已感染了超過...",
+      "is_translated": true,
       "hot_score": 48.7,
       "heat_label": "單一來源"
     },
@@ -3240,9 +3240,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "summary_zh": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Explo…",
-      "is_translated": false,
+      "title_zh": "CISA 將 GLPI、CAREL 與 Nu.Validator 中被積極利用的 4 個漏洞列入 W3C 資料外洩相關清單",
+      "summary_zh": "美國網路安全暨基礎設施安全署（CISA）於週二將影響 Teclib GLPI、pluginsGLPI、CAREL boss 監控系統以及 Nu.Validator 的四個漏洞新增至「已知遭利用漏洞」（Known Exploited...）",
+      "is_translated": true,
       "hot_score": 47.6,
       "heat_label": "單一來源"
     },
@@ -3301,34 +3301,6 @@
       "heat_label": "單一來源"
     },
     {
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "region": "international",
-      "source_type": "media",
-      "title_orig": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary_orig": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "image_url": null,
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "published_at": "2026-12-30T07:23:56+08:00",
-      "heat_metric_type": "cross_source",
-      "native_metrics": {},
-      "topics": [
-        "security",
-        "ai"
-      ],
-      "normalized_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "mentioned_sources": [
-        "TechCrunch AI"
-      ],
-      "mention_count": 1,
-      "original_lang": "en",
-      "title_zh": "我們挖掘、我們糾纏、我們發布：我們在 2026 年最愛的獨家報導",
-      "summary_zh": "以下是我們精選的一些最愛報導，涵蓋資安與國防、AI、電動車與自動駕駛車、創投以及氣候科技。",
-      "is_translated": true,
-      "hot_score": 47.2,
-      "heat_label": "單一來源"
-    },
-    {
       "source_id": "bnext_gnews",
       "source_name": "數位時代 BusinessNext",
       "region": "taiwan",
@@ -3356,6 +3328,34 @@
       "heat_label": "單一來源"
     },
     {
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "region": "international",
+      "source_type": "media",
+      "title_orig": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary_orig": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image_url": null,
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published_at": "2026-12-30T07:23:56+08:00",
+      "heat_metric_type": "cross_source",
+      "native_metrics": {},
+      "topics": [
+        "security",
+        "ai"
+      ],
+      "normalized_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "mentioned_sources": [
+        "TechCrunch AI"
+      ],
+      "mention_count": 1,
+      "original_lang": "en",
+      "title_zh": "我們挖掘、我們糾纏、我們發布：我們在 2026 年最愛的獨家報導",
+      "summary_zh": "以下是我們精選的一些最愛報導，涵蓋資安與國防、AI、電動車與自動駕駛車、創投以及氣候科技。",
+      "is_translated": true,
+      "hot_score": 47.1,
+      "heat_label": "單一來源"
+    },
+    {
       "source_id": "bnext_gnews",
       "source_name": "數位時代 BusinessNext",
       "region": "taiwan",
@@ -3379,7 +3379,7 @@
       "title_zh": "微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？ - 數位時代",
       "summary_zh": "微軟AI掌門人2027年15大預測：AI自己開公司、賺錢買算力，連人類都難以關掉它？ 數位時代",
       "is_translated": false,
-      "hot_score": 47.0,
+      "hot_score": 46.9,
       "heat_label": "單一來源"
     },
     {
@@ -3432,9 +3432,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Why One-Size-Fits-All AI Governance Fails in APAC",
-      "summary_zh": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a b…",
-      "is_translated": false,
+      "title_zh": "為什麼一體適用的 AI 治理在亞太地區會失敗",
+      "summary_zh": "全球 AI 策略在亞太地區往往力有未逮。在此影片問答中，IQSIGHT 的 Sudhir Tiku 解釋了為什麼在地化治理、邊緣 AI 與資料主權至關重要，以及如何找到平衡...",
+      "is_translated": true,
       "hot_score": 46.2,
       "heat_label": "單一來源"
     },
@@ -3514,9 +3514,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Hackers exploit critical RCE flaw in ByteDance AI agent - BleepingComputer",
-      "summary_zh": "Hackers exploit critical RCE flaw in ByteDance AI agent BleepingComputer",
-      "is_translated": false,
+      "title_zh": "駭客利用字節跳動 AI 代理程式中的重大 RCE 漏洞 - BleepingComputer",
+      "summary_zh": "駭客利用字節跳動 AI 代理程式中的重大 RCE 漏洞 BleepingComputer",
+      "is_translated": true,
       "hot_score": 45.4,
       "heat_label": "單一來源"
     },
@@ -3541,9 +3541,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary_zh": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities…",
-      "is_translated": false,
+      "title_zh": "Meta AI 主管稱人類「愚蠢」，並預測 AI 時代過後人類將不用工作的社會",
+      "summary_zh": "年僅 29 歲的 Meta AI 主管 Alexandr Wang 今年在私人活動中向一群新創公司創辦人表示，他公司與其他人正在開發的 AI 將「顯然」超越他們的能力...",
+      "is_translated": true,
       "hot_score": 44.9,
       "heat_label": "單一來源"
     },
@@ -3569,9 +3569,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "summary_zh": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on S…",
-      "is_translated": false,
+      "title_zh": "Google 正積極追查竊取 Gemini AI 程式碼的駭客",
+      "summary_zh": "一名駭客入侵了 Google 的雲端測試環境，並竊取了兩個廣泛使用的 Gemini 4 模型程式碼。這則文章 Google Working to Identify Hacker Who Stole Gemini AI Code 最初發表於 S…",
+      "is_translated": true,
       "hot_score": 44.9,
       "heat_label": "單一來源"
     },
@@ -3597,10 +3597,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "summary_zh": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber…",
-      "is_translated": false,
-      "hot_score": 44.2,
+      "title_zh": "Google 證實駭客在聖誕節資安攻擊中竊取 Gemini 4 AI 模型程式碼",
+      "summary_zh": "Google 於週二透露，有未知的攻擊者利用員工憑證漏洞入侵測試環境，並竊取了 Gemini 4 Hydrogen 與 Carbon 的程式碼副本。這起資安...",
+      "is_translated": true,
+      "hot_score": 44.1,
       "heat_label": "單一來源"
     },
     {
@@ -3624,9 +3624,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "PaperCut patches seven flaws exploited in zero-day attacks - BleepingComputer",
-      "summary_zh": "PaperCut patches seven flaws exploited in zero-day attacks BleepingComputer",
-      "is_translated": false,
+      "title_zh": "PaperCut 修補七個遭到 Zero-day 攻擊利用的漏洞 - BleepingComputer",
+      "summary_zh": "PaperCut 修補七個遭到 Zero-day 攻擊利用的漏洞 BleepingComputer",
+      "is_translated": true,
       "hot_score": 44.0,
       "heat_label": "單一來源"
     },
@@ -3652,10 +3652,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google confirms hackers stole Gemini 4 AI model code in breach - BleepingComputer",
-      "summary_zh": "Google confirms hackers stole Gemini 4 AI model code in breach BleepingComputer",
-      "is_translated": false,
-      "hot_score": 43.7,
+      "title_zh": "Google 確認駭客在資料外洩事件中竊取 Gemini 4 AI 模型程式碼 - BleepingComputer",
+      "summary_zh": "Google 確認駭客在資料外洩事件中竊取 Gemini 4 AI 模型程式碼 BleepingComputer",
+      "is_translated": true,
+      "hot_score": 43.6,
       "heat_label": "單一來源"
     },
     {
@@ -3680,10 +3680,38 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
-      "summary_zh": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging c…",
-      "is_translated": false,
+      "title_zh": "Citrix 雲端外洩事件暴露客戶資料，引發廣泛的憑證重設警告",
+      "summary_zh": "攻擊者已入侵 Citrix Endpoint Management 雲端服務的正式環境，並竊取了客戶資料，其中可能包含敏感的驗證資訊。Citrix 目前正敦促客...",
+      "is_translated": true,
       "hot_score": 43.6,
+      "heat_label": "單一來源"
+    },
+    {
+      "source_id": "the_verge_ai",
+      "source_name": "The Verge AI",
+      "region": "international",
+      "source_type": "media",
+      "title_orig": "PlayStation has been training AI on your personal data for months",
+      "summary_orig": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Accord…",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published_at": "2026-12-29T21:57:14+08:00",
+      "heat_metric_type": "cross_source",
+      "native_metrics": {},
+      "topics": [
+        "privacy",
+        "ai"
+      ],
+      "normalized_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "mentioned_sources": [
+        "The Verge AI"
+      ],
+      "mention_count": 1,
+      "original_lang": "en",
+      "title_zh": "PlayStation 幾個月來一直在利用您的個人資料訓練 AI",
+      "summary_zh": "Sony 可能在過去幾個月裡一直使用從 PlayStation 帳號自動收集的個人資料來訓練其 AI 系統，儘管上周才剛向使用者告知這項變更。根據...",
+      "is_translated": true,
+      "hot_score": 43.2,
       "heat_label": "單一來源"
     },
     {
@@ -3712,34 +3740,6 @@
       "title_zh": "2026年AI資安年度回顧：從輔助攻擊走向自主化入侵",
       "summary_zh": "Google威脅情資小組(GTIG)與Mandiant於2026年11月16日發布研究報告，指出攻擊者運用AI技術，由生成攻擊程式碼與提供技術諮詢，逐步轉向利用AI Agent自主搜尋漏洞、執行入侵及調整攻擊策略。相關攻擊已影響政府、金融、零售及科技等產業，近半年來臺灣亦有企業因自動化攻擊導致個人資料外洩。攻擊者同時利用AI服務從事憑證竊取、資源盜用及資訊操弄等活動。 AI 攻擊手法與技術演進…",
       "is_translated": false,
-      "hot_score": 43.3,
-      "heat_label": "單一來源"
-    },
-    {
-      "source_id": "the_verge_ai",
-      "source_name": "The Verge AI",
-      "region": "international",
-      "source_type": "media",
-      "title_orig": "PlayStation has been training AI on your personal data for months",
-      "summary_orig": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Accord…",
-      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "published_at": "2026-12-29T21:57:14+08:00",
-      "heat_metric_type": "cross_source",
-      "native_metrics": {},
-      "topics": [
-        "privacy",
-        "ai"
-      ],
-      "normalized_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "mentioned_sources": [
-        "The Verge AI"
-      ],
-      "mention_count": 1,
-      "original_lang": "en",
-      "title_zh": "PlayStation has been training AI on your personal data for months",
-      "summary_zh": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Accord…",
-      "is_translated": false,
       "hot_score": 43.2,
       "heat_label": "單一來源"
     },
@@ -3765,9 +3765,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "A Defensive Framework to Mitigate Agentic Attacks",
-      "summary_zh": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents sc…",
-      "is_translated": false,
+      "title_zh": "用於緩解自主代理攻擊的防禦框架",
+      "summary_zh": "入侵攻擊不再需要由人類執行，攻擊者現在將整個入侵過程交給軟體。自主攻擊框架（Agentic offensive frameworks）賦予 AI 代理一個目標以及一組普通的駭客工具。這些代理會進行...",
+      "is_translated": true,
       "hot_score": 42.5,
       "heat_label": "單一來源"
     },
@@ -3792,10 +3792,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "summary_zh": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a state…",
-      "is_translated": false,
-      "hot_score": 42.2,
+      "title_zh": "Anthropic 移除隱藏的 Claude Desktop 裝置指紋模組，並停用相似的 Android 與 iOS 程式碼",
+      "summary_zh": "Anthropic 於週二表示，他們已移除一個悄悄塞進 Claude Desktop 應用程式中的「具侵入性的模組」，並計畫從其 Android 與 iOS 應用程式中移除類似的程式碼。在一份聲明...",
+      "is_translated": true,
+      "hot_score": 42.1,
       "heat_label": "單一來源"
     },
     {
@@ -3849,7 +3849,7 @@
       "title_zh": "2027 年 AI 使用成本將會降低，但打造成本將會提高",
       "summary_zh": "AI 投資人與創辦人預測，2027 年智慧成本將會下降、基礎設施將會整併，且前沿實驗室的定價能力將面臨壓力，這將重塑 AI 公司的競爭方式以及投資人資金的去向……",
       "is_translated": true,
-      "hot_score": 42.0,
+      "hot_score": 41.9,
       "heat_label": "單一來源"
     },
     {
@@ -3874,9 +3874,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-      "summary_zh": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on…",
-      "is_translated": false,
+      "title_zh": "Citrix 雲端服務透過已知的 Apache 漏洞遭駭",
+      "summary_zh": "攻擊者利用 Citrix Endpoint Management 雲端服務中的 Apache Axis 漏洞，竊取了客戶資料。這則文章 Citrix Cloud Service Hacked via Known Apache Vulnerability 最初發表於...",
+      "is_translated": true,
       "hot_score": 41.9,
       "heat_label": "單一來源"
     },
@@ -3905,9 +3905,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Alphabet Inc. 8-K: Material Cybersecurity Incidents",
+      "title_zh": "Alphabet Inc. 8-K 表格：重大資安事件",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 41.8,
       "heat_label": "HN 17 pts / 2 msgs"
     },
@@ -3932,10 +3932,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "60 of our biggest announcements in 2026",
-      "summary_zh": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-      "is_translated": false,
-      "hot_score": 41.7,
+      "title_zh": "我們在 2026 年的 60 項重大發表",
+      "summary_zh": "在深色網格背景上呈現大型奶油色的 2026 字樣，搭配動態 3D 彩色方塊展示 Google 產品、硬體與 AI 發布視覺效果",
+      "is_translated": true,
+      "hot_score": 41.6,
       "heat_label": "單一來源"
     },
     {
@@ -3959,10 +3959,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "The latest AI news we announced in December 2026",
-      "summary_zh": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "is_translated": false,
-      "hot_score": 41.7,
+      "title_zh": "我們在 2026 年 12 月公布的最新 AI 新聞",
+      "summary_zh": "以淺藍色背景上的卡片凸顯前端與創意模型，包含 Gemini Titanium、Nano Banana 3 與 Lyria 4。",
+      "is_translated": true,
+      "hot_score": 41.6,
       "heat_label": "單一來源"
     },
     {
@@ -3986,9 +3986,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Hidden Claude Code data collector used on less than 10% of users - BleepingComputer",
-      "summary_zh": "Hidden Claude Code data collector used on less than 10% of users BleepingComputer",
-      "is_translated": false,
+      "title_zh": "隱藏的 Claude Code 資料收集器用於不到 10% 的使用者 - BleepingComputer",
+      "summary_zh": "隱藏的 Claude Code 資料收集器用於不到 10% 的使用者 BleepingComputer",
+      "is_translated": true,
       "hot_score": 41.5,
       "heat_label": "單一來源"
     },
@@ -4013,9 +4013,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
-      "summary_zh": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
-      "is_translated": false,
+      "title_zh": "3 個若立即採取行動即可修正的 AI 導入風險",
+      "summary_zh": "AI 的快速部署擴大了企業的攻擊面，帶來了不安全的 MCP 伺服器、過度授權的代理等問題，而威脅行為者正急於將這些問題武器化。",
+      "is_translated": true,
       "hot_score": 41.4,
       "heat_label": "單一來源"
     },
@@ -4044,10 +4044,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "America's Car Dealers Have Run into a Negotiator They Can't Wear Down: AI",
+      "title_zh": "美國汽車經銷商遇到了無法擊垮的談判對手：AI",
       "summary_zh": "",
-      "is_translated": false,
-      "hot_score": 41.2,
+      "is_translated": true,
+      "hot_score": 41.1,
       "heat_label": "HN 7 pts / 3 msgs"
     },
     {
@@ -4071,9 +4071,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CISO Conversations: James Blake, CISO of CISOs",
-      "summary_zh": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "is_translated": false,
+      "title_zh": "CISO 對談：CISO 的 CISO James Blake",
+      "summary_zh": "James Blake 是一位英國籍——可以說是「非常英國」的資安專家。這則文章 CISO Conversations: James Blake, CISO of CISOs 最初發表於 SecurityWeek。",
+      "is_translated": true,
       "hot_score": 40.8,
       "heat_label": "單一來源"
     },
@@ -4098,9 +4098,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Red Hat Investigating Ansible Galaxy Hack",
-      "summary_zh": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appea…",
-      "is_translated": false,
+      "title_zh": "Red Hat 正在調查 Ansible Galaxy 遭駭事件",
+      "summary_zh": "一個 Zero-day 漏洞讓攻擊者能夠在套件匯入期間執行程式碼，並在公開日誌中暴露 API token、GitHub token 以及管理者憑證。這則文章 Red Hat Investigating Ansible Galaxy Hack 最初發...",
+      "is_translated": true,
       "hot_score": 40.8,
       "heat_label": "單一來源"
     },
@@ -4179,9 +4179,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "summary_zh": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated…",
-      "is_translated": false,
+      "title_zh": "新的「BunkerBuster」Linux 核心漏洞允許攻擊者存取受 IPv6 防火牆規則封鎖的服務",
+      "summary_zh": "資安研究公司 Ikotas Labs 展示了一個 Linux 核心中的漏洞，該漏洞可讓來自公開 IPv6 網際網路的流量連線至伺服器自身防火牆所封鎖的 SSH 服務...",
+      "is_translated": true,
       "hot_score": 40.7,
       "heat_label": "單一來源"
     },
@@ -4207,9 +4207,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary_zh": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026…",
-      "is_translated": false,
+      "title_zh": "駭客利用 CVSS 10.0 的字節跳動 UI-TARS 漏洞，該漏洞在 3 個 npm 套件中仍未修補",
+      "summary_zh": "一個影響開源人工智慧（AI）代理字節跳動 UI-TARS 的最高嚴重性安全漏洞正在野外遭到積極利用。該漏洞被追蹤編號為 CVE-2026...",
+      "is_translated": true,
       "hot_score": 40.7,
       "heat_label": "單一來源"
     },
@@ -4234,9 +4234,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "summary_zh": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does n…",
-      "is_translated": false,
+      "title_zh": "Laravel Livewire 發布修補程式以修復可能讓未驗證攻擊者執行 PHP 程式碼的重大漏洞",
+      "summary_zh": "Laravel 的全端框架 Livewire 已針對一個重大安全漏洞發布修補程式，若遭到成功利用，可能會導致遠端程式碼執行（RCE）。該漏洞不需...",
+      "is_translated": true,
       "hot_score": 40.6,
       "heat_label": "單一來源"
     },
@@ -4261,9 +4261,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Red Hat takes Ansible Galaxy offline following security breach - BleepingComputer",
-      "summary_zh": "Red Hat takes Ansible Galaxy offline following security breach BleepingComputer",
-      "is_translated": false,
+      "title_zh": "Red Hat 在發生資安外洩後將 Ansible Galaxy 離線 - BleepingComputer",
+      "summary_zh": "Red Hat 在發生資安外洩後將 Ansible Galaxy 離線 BleepingComputer",
+      "is_translated": true,
       "hot_score": 40.6,
       "heat_label": "單一來源"
     },
@@ -4288,9 +4288,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
-      "summary_zh": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliance…",
-      "is_translated": false,
+      "title_zh": "CISA 警告利用 SonicWall、Movable Type 與 Rocket Software 漏洞的活躍攻擊",
+      "summary_zh": "美國網路安全暨基礎設施安全署（CISA）於週一新增了三個影響 Six Apart Movable Type、SonicWall Secure Mobile Access 1000（SMA 1000）系列設備的資安漏洞...",
+      "is_translated": true,
       "hot_score": 40.4,
       "heat_label": "單一來源"
     },
@@ -4318,7 +4318,7 @@
       "title_zh": "Anthropic 移除會默默掃描裝置的 Claude 功能",
       "summary_zh": "在引發強烈反彈並被指控具備檢查功能後，Anthropic 已從 Claude Desktop 應用程式中移除了一個侵入性模組，該模組先前被用來默默蒐集部分使用者裝置的資訊。",
       "is_translated": true,
-      "hot_score": 40.1,
+      "hot_score": 40.0,
       "heat_label": "單一來源"
     },
     {
@@ -4342,10 +4342,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-      "summary_zh": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "is_translated": false,
-      "hot_score": 39.8,
+      "title_zh": "HaloPSA Zero-day 漏洞 Halo2Shell 在揭露一天後即遭利用",
+      "summary_zh": "Halo 已經修補所有託管執行個體，但威脅行為者正針對自架部署進行攻擊。這則文章 HaloPSA Zero-day Halo2Shell Exploited One Day After Disclosure 最初發表於 SecurityWeek。",
+      "is_translated": true,
+      "hot_score": 39.7,
       "heat_label": "單一來源"
     },
     {
@@ -4369,9 +4369,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CISA confirms SonicWall auth bypass now exploited in attacks - BleepingComputer",
-      "summary_zh": "CISA confirms SonicWall auth bypass now exploited in attacks BleepingComputer",
-      "is_translated": false,
+      "title_zh": "CISA 確認 SonicWall 驗證繞過漏洞目前已被利用於攻擊中 - BleepingComputer",
+      "summary_zh": "CISA 確認 SonicWall 驗證繞過漏洞目前已被利用於攻擊中 BleepingComputer",
+      "is_translated": true,
       "hot_score": 39.3,
       "heat_label": "單一來源"
     },
@@ -4423,9 +4423,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Citrix discloses breach, urges customers to rotate credentials - BleepingComputer",
-      "summary_zh": "Citrix discloses breach, urges customers to rotate credentials BleepingComputer",
-      "is_translated": false,
+      "title_zh": "Citrix 揭露資料外洩事件，敦促客戶輪換憑證 - BleepingComputer",
+      "summary_zh": "Citrix 揭露資料外洩事件，敦促客戶輪換憑證 BleepingComputer",
+      "is_translated": true,
       "hot_score": 38.8,
       "heat_label": "單一來源"
     },
@@ -4512,9 +4512,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "CS Junior Here",
-      "summary_zh": "Hi, I'm a CS junior from India, and I have some doubts. I've explored domains like robotics and ML. Which skills should I learn to get a job that pays well and is AI-proof? Also, is LeetCode a must e…",
-      "is_translated": false,
+      "title_zh": "我是資工系大三學生",
+      "summary_zh": "嗨，我是一名來自印度的資工系大三學生，有些疑問。我探索了機器人與機器學習等領域。我應該學習哪些技能才能找到薪資優渥且具備 AI 抗性（AI-proof）的工作？另外，LeetCode 是必要的嗎？",
+      "is_translated": true,
       "hot_score": 36.0,
       "heat_label": "HN 2 pts / 3 msgs"
     },
@@ -4543,9 +4543,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "title_zh": "Meta AI 主管為使用辱罵字眼並稱人類「愚蠢」致歉",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 35.7,
       "heat_label": "HN 6 pts / 1 msgs"
     },
@@ -4574,9 +4574,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Ask HN: Low-tech fallbacks in case of more severe telecom disruptions?",
-      "summary_zh": "Curious about this community's planned low-tech fallbacks or other alternatives in case more severe cybersecurity incidents mean telecom service is unavailable for extended periods. A huge reason we…",
-      "is_translated": false,
+      "title_zh": "請教 HN：若發生更嚴重的電信中斷，有哪些低科技的備用方案？",
+      "summary_zh": "很好奇這個社群針對更嚴重的資安事件導致電信服務長時間中斷的情況下，有什麼計劃中的低科技備用方案或其他替代方案。我們的一大理由...",
+      "is_translated": true,
       "hot_score": 35.5,
       "heat_label": "HN 2 pts / 3 msgs"
     },
@@ -4605,9 +4605,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Travis Kalanick Proposes an \"AI Bill of Rights\"",
+      "title_zh": "特拉維斯・卡蘭尼克（Travis Kalanick）提出「AI 權利法案」",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 35.2,
       "heat_label": "HN 2 pts / 3 msgs"
     },
@@ -4638,9 +4638,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google says hacker stole code of two Gemini AI models in data breach",
+      "title_zh": "Google 表示駭客在資料外洩事件中竊取了兩個 Gemini AI 模型的程式碼",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 33.8,
       "heat_label": "HN 6 pts / 2 msgs"
     },
@@ -4731,9 +4731,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "The centaur phase is over. The AI labs have set Talos in motion",
+      "title_zh": "人馬一體（Centaur）階段已結束，AI 實驗室已啟動 Talos",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 32.0,
       "heat_label": "HN 2 pts / 2 msgs"
     },
@@ -4762,9 +4762,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Artist Aims to Stop AI Slop with Faux Violation Stickers, and They're Taking Off",
+      "title_zh": "藝術家旨在用仿冒違規貼紙阻止 AI 垃圾內容，且廣受歡迎",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 31.9,
       "heat_label": "HN 6 pts / 0 msgs"
     },
@@ -4793,9 +4793,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Hacker claims to have leaked data on over 280k Freemasons in the US",
+      "title_zh": "駭客聲稱外洩美國超過 28 萬名共濟會成員的資料",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 30.5,
       "heat_label": "HN 3 pts / 1 msgs"
     },
@@ -4824,9 +4824,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+      "title_zh": "為 Claude、Codex 與 Antigravity 開發了 AI 每小時／每週使用量桌面小工具",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 30.4,
       "heat_label": "HN 3 pts / 1 msgs"
     },
@@ -4948,11 +4948,42 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Big scientific publisher down for five days due to cybersecurity incident",
+      "title_zh": "大型科學出版商因資安事件癱瘓五天",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 28.6,
       "heat_label": "HN 6 pts / 0 msgs"
+    },
+    {
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "region": "international",
+      "source_type": "community",
+      "title_orig": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+      "summary_orig": "",
+      "image_url": null,
+      "url": "https://sgyal.ai/",
+      "published_at": "2026-12-31T11:31:53+08:00",
+      "heat_metric_type": "native",
+      "native_metrics": {
+        "points": 2,
+        "num_comments": 1,
+        "hn_id": "51128256"
+      },
+      "topics": [
+        "ai"
+      ],
+      "normalized_url": "https://sgyal.ai/",
+      "mentioned_sources": [
+        "Hacker News"
+      ],
+      "mention_count": 1,
+      "original_lang": "en",
+      "title_zh": "Show HN: Sgyal – 適用於 Mac/Linux 的本機 AI，附帶 Claude 追蹤器掃描器",
+      "summary_zh": "",
+      "is_translated": true,
+      "hot_score": 28.4,
+      "heat_label": "HN 2 pts / 1 msgs"
     },
     {
       "source_id": "hacker_news",
@@ -4979,9 +5010,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI built 5 day bare metal project",
+      "title_zh": "AI 打造為期五天的裸機專案",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 27.9,
       "heat_label": "HN 2 pts / 1 msgs"
     },
@@ -5010,9 +5041,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Meta Insiders Admitted That AI Is a Theft from Human Creatives",
+      "title_zh": "Meta 內部人士坦承 AI 是對人類創作者的竊取",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 27.9,
       "heat_label": "HN 4 pts / 0 msgs"
     },
@@ -5041,9 +5072,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Contextual Copyleft AI License",
+      "title_zh": "具備情境感知的Copyleft AI 授權條款",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 27.6,
       "heat_label": "HN 2 pts / 1 msgs"
     },
@@ -5075,7 +5106,7 @@
       "title_zh": "Show HN: Whodis – 掌握哪些 AI Agent 訪問了你的網站以及它們在哪裡卡住",
       "summary_zh": "AI Agent 現在可能正卡在你的網站上，而傳統的機器人偵測工具很難辨識出它們。我是 Sid，我正與 @ebrivera 和 @ry4nrodriguez_ 共同開發 Whodis。它能告訴你哪些訪客是...",
       "is_translated": true,
-      "hot_score": 27.4,
+      "hot_score": 27.3,
       "heat_label": "HN 4 pts / 0 msgs"
     },
     {
@@ -5197,9 +5228,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Recursive game decision-making, moral dilemmas, and AI that learns how you think",
+      "title_zh": "遞迴遊戲決策、道德困境，以及能學習你思考方式的 AI",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 25.7,
       "heat_label": "HN 1 pts / 1 msgs"
     },
@@ -5228,42 +5259,11 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
-      "summary_zh": "This was inspired by the shrooms.md thread.",
-      "is_translated": false,
+      "title_zh": "Show HN: Prometheus.md – 將羅伯特·安東·威爾森的八個神經迴路引入 AI 代理",
+      "summary_zh": "這靈感來自於 shrooms.md討論串。",
+      "is_translated": true,
       "hot_score": 25.6,
       "heat_label": "HN 3 pts / 0 msgs"
-    },
-    {
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "region": "international",
-      "source_type": "community",
-      "title_orig": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
-      "summary_orig": "",
-      "image_url": null,
-      "url": "https://sgyal.ai/",
-      "published_at": "2026-12-31T11:31:53+08:00",
-      "heat_metric_type": "native",
-      "native_metrics": {
-        "points": 1,
-        "num_comments": 1,
-        "hn_id": "51128256"
-      },
-      "topics": [
-        "ai"
-      ],
-      "normalized_url": "https://sgyal.ai/",
-      "mentioned_sources": [
-        "Hacker News"
-      ],
-      "mention_count": 1,
-      "original_lang": "en",
-      "title_zh": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
-      "summary_zh": "",
-      "is_translated": false,
-      "hot_score": 25.5,
-      "heat_label": "HN 1 pts / 1 msgs"
     },
     {
       "source_id": "hacker_news",
@@ -5321,9 +5321,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Entrust acquires Israeli cybersecurity startup PlainID for an estimated $250M",
+      "title_zh": "Entrust 以約 2.5 億美元收購以色列資安新創 PlainID",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 25.4,
       "heat_label": "HN 4 pts / 0 msgs"
     },
@@ -5383,9 +5383,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "I got overwhelmed by voice AI news on X, so I built a simple site for it",
+      "title_zh": "我被 X（前推特）上的語音 AI 新聞淹沒，因此我為其打造了一個簡單的網站",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 24.7,
       "heat_label": "HN 1 pts / 1 msgs"
     },
@@ -5417,7 +5417,7 @@
       "title_zh": "Empowered House OS：用於執行 AI 構建之商業應用的自架平台",
       "summary_zh": "",
       "is_translated": true,
-      "hot_score": 24.5,
+      "hot_score": 24.4,
       "heat_label": "HN 3 pts / 0 msgs"
     },
     {
@@ -5480,7 +5480,7 @@
       "title_zh": "Meta 一直在兜售關於 AI 的美好願景，但私底下其 AI 長卻描繪了不同的面貌",
       "summary_zh": "如果你還認為有任何事情是私密的，不妨去問問 Alexandr Wang 最近過得怎麼樣。",
       "is_translated": true,
-      "hot_score": 23.9,
+      "hot_score": 23.8,
       "heat_label": "HN 4 pts / 0 msgs"
     },
     {
@@ -5570,9 +5570,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Can you please stop selling me AI wrapper apps",
+      "title_zh": "拜託不要再向我推銷 AI 包殼應用程式 (AI wrapper apps) 了",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.9,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5601,9 +5601,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Chinese vs. Western interpretations of AI safety [video]",
+      "title_zh": "中國與西方對 AI 安全的解讀 [影片]",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.6,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5632,9 +5632,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
+      "title_zh": "DuckDuckGo 在其 AI 搜尋結果中引用了諷刺性的「狗肉農場」",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.6,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5663,9 +5663,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "OpenFactory by Agently: the open standard for AI factories",
+      "title_zh": "Agently 推出的 OpenFactory：AI 工廠的開放標準",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.6,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5725,9 +5725,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Show HN: Code with Dory 2 (looped) on Mac 92 tps",
+      "title_zh": "Show HN：在 Mac 上以每秒 92 個 Token 迴圈執行的 Code with Dory 2",
       "summary_zh": "brew install maralski/tap/dory2-metal dory pull dory launch [opencode|pi|claude|codex|goose|qwen|aider|claw|mini-swe-agent]",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.6,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5787,9 +5787,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Chinese AI Companion App Barred by Apple Scores $1B Value",
+      "title_zh": "遭 Apple 封殺的中國 AI 陪伴應用程式估值達 10 億美元",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 21.1,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5818,9 +5818,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Show HN: Estimate the AI token bill of any GitHub repo",
-      "summary_zh": "Software value is now token value. So it only makes sense to estimate what the most popular repos had their authors drop on them in token costs. If you scan a repo where you know your real token bill…",
-      "is_translated": false,
+      "title_zh": "Show HN：估算任何 GitHub 儲存庫的 AI Token 帳單",
+      "summary_zh": "軟體價值現在就是 Token 價值。因此，估算最受歡迎的儲存庫作者在 Token 成本上花費了多少是非常合理的。如果你掃描一個你知道實際 Token 帳單的儲存庫...",
+      "is_translated": true,
       "hot_score": 21.0,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5849,9 +5849,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI Needs a Social Role",
+      "title_zh": "AI 需要社會角色",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 20.9,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -5945,7 +5945,7 @@
       "title_zh": "Reakpoint – Prompt 注入對戰競技場，嘗試對 LLM 進行越獄",
       "summary_zh": "",
       "is_translated": true,
-      "hot_score": 20.8,
+      "hot_score": 20.7,
       "heat_label": "HN 2 pts / 0 msgs"
     },
     {
@@ -6004,9 +6004,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Google Alerted SEC Regarding \"Material Cybersecurity Incidents\"",
+      "title_zh": "Google 向美國證券交易委員會（SEC）通報「重大資安事件」",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 20.1,
       "heat_label": "HN 3 pts / 0 msgs"
     },
@@ -6067,9 +6067,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+      "title_zh": "西班牙稅務局再度遭受資料外洩，導致納稅人資料曝光",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 18.8,
       "heat_label": "HN 2 pts / 0 msgs"
     },
@@ -6098,9 +6098,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "VOOL Goblin – Native, local-first AI agent workspace (Tauri, Rust)",
+      "title_zh": "VOOL Goblin – 原生、本機優先的 AI 代理工作空間 (Tauri, Rust)",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 17.0,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6129,9 +6129,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "My AI Homelab – 2yr later",
+      "title_zh": "我的 AI 個人實驗室 – 兩年後",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 16.9,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6160,9 +6160,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "I Used 21B AI Tokens in 2026. Am I Any More Productive?",
+      "title_zh": "我在 2026 年消耗了 21B 的 AI Token。我有變得更具生產力嗎？",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 16.9,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6192,9 +6192,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Show HN: Realdetector MCP – Reality check and injection firewall for AI agents",
-      "summary_zh": "Hi HN, We built Realdetector MCP ( https://mcp.realdetector.ai , Official MCP Registry: ai.realdetector/mcp, open-source bridge & blueprints: https://github.com/jommas/realdetector-mcp ) - a hosted S…",
-      "is_translated": false,
+      "title_zh": "Show HN: Realdetector MCP – AI 代理的現實檢驗與注入防火牆",
+      "summary_zh": "大家好，我們開發了 Realdetector MCP (https://mcp.realdetector.ai，官方 MCP 登錄檔：ai.realdetector/mcp，開源橋接與藍圖：https://github.com/jommas/realdetector-mcp) —— 一個託管的 S…",
+      "is_translated": true,
       "hot_score": 16.6,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6223,9 +6223,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "AI Security Tool",
+      "title_zh": "AI 資安工具",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 16.6,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6254,9 +6254,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Prize-winning Australian writer accused of wholesale use of generative AI",
+      "title_zh": "獲獎澳洲作家被指控全面大量使用生成式 AI",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 16.6,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6285,9 +6285,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "The state of Rust LLM inference",
-      "summary_zh": "A long time ago I wanted to use my two 3090's to run LLMs locally for coding projects, and couldn't get speed parity with https://github.com/EricLBuehler/mistral.rs. Opened an issue about it but they…",
-      "is_translated": false,
+      "title_zh": "Rust LLM 推論的現狀",
+      "summary_zh": "很久以前，我想用我的兩張 3090 顯示卡在本機執行 LLM 來進行寫程式專案，但速度無法達到與 https://github.com/EricLBuehler/mistral.rs 相當的水準。為此開了一個 Issue，但他們...",
+      "is_translated": true,
       "hot_score": 16.6,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6316,9 +6316,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Running local AI models on my M1 MacBook Air",
+      "title_zh": "在我的 M1 MacBook Air 上執行本機 AI 模型",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 16.6,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6347,10 +6347,10 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+      "title_zh": "在 Linux 上使用 bubblewrap 與凍結的 Git 強制執行唯讀的 AI 程式碼審查者",
       "summary_zh": "",
-      "is_translated": false,
-      "hot_score": 16.5,
+      "is_translated": true,
+      "hot_score": 16.4,
       "heat_label": "HN 1 pts / 0 msgs"
     },
     {
@@ -6409,9 +6409,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Ask HN: Has your AI missed things People spotted easily?",
-      "summary_zh": "Has it ever happened to you that you published or created something using AI and it completely overlooked simple things that normal people spotted in seconds? I had just posted my Paper on HN but som…",
-      "is_translated": false,
+      "title_zh": "Ask HN: 你的 AI 是否曾漏掉人類一眼就能看出的問題？",
+      "summary_zh": "你有沒有發佈或製作過使用 AI 的東西，結果它完全忽略了一些普通人在幾秒鐘內就能看出的簡單問題？我才剛在 HN 上發佈我的論文，但有些...",
+      "is_translated": true,
       "hot_score": 16.3,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6471,9 +6471,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Harvard Disables Data Repository&12 Research Websites over Cybersecurity Concern",
+      "title_zh": "哈佛大學基於資安考量關閉資料庫與 12 個研究網站",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 15.2,
       "heat_label": "HN 1 pts / 0 msgs"
     },
@@ -6598,7 +6598,7 @@
       "title_zh": "從尋找漏洞到發布修補程式：在 LLM 時代擴展 Firefox 資安防護 [影片]",
       "summary_zh": "",
       "is_translated": true,
-      "hot_score": 14.5,
+      "hot_score": 14.4,
       "heat_label": "HN 1 pts / 0 msgs"
     },
     {
@@ -6657,9 +6657,9 @@
       ],
       "mention_count": 1,
       "original_lang": "en",
-      "title_zh": "Privacy-focused Linux tablet flips over to become an e-reader",
+      "title_zh": "主打隱私的 Linux 平板可翻轉變身為電子書閱讀器",
       "summary_zh": "",
-      "is_translated": false,
+      "is_translated": true,
       "hot_score": 10.0,
       "heat_label": "HN 1 pts / 0 msgs"
     }
