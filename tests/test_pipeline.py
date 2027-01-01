@@ -935,7 +935,7 @@ def test_dashboard_generation_highlights_thumbnails_js_and_workflow_yaml(tmp_pat
     wf_data = yaml.safe_load(workflow_path.read_text(encoding="utf-8"))
     assert isinstance(wf_data, dict)
     on_block = wf_data.get("on", wf_data.get(True))
-    assert on_block["schedule"][0]["cron"] == "0 0 * * *"
+    assert on_block["schedule"][0]["cron"] == "30 0 * * *"
     assert "workflow_dispatch" in on_block
     run_steps = wf_data["jobs"]["run-radar"]["steps"]
     radar_step = [s for s in run_steps if s.get("run") == "python run_radar.py"][0]
