@@ -922,5 +922,623 @@
     "summary_zh": "",
     "original_lang": "en",
     "cached_at": "2026-12-31T14:16:22.724601+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1dXd0NWTERnVTQ5TmR5RXB1d0hLUDZDZzRxTjNsMkJhYWVXSFJpZmdEUTZHN1VSVmtFVldmWUF0ODZpUDFwOHdFcnVfbUFhNk5aano4MmllS2s2Vzl3XzhCYVdpM3UxRHV4MFk4WVFOczJZM2pkZjMzNERiVDM0OUJwbG5aMTlLRWN1empOLThFNW5TaEc5bUNNeTJ1T011dndMSnhaWi1KNEhvRVhCTVZmVDNyZkU": {
+    "title_zh": "維吉尼亞州因不斷升級的 AI 資安攻擊宣布進入緊急狀態 - BleepingComputer",
+    "summary_zh": "維吉尼亞州因不斷升級的 AI 資安攻擊宣布進入緊急狀態 BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjRsY2NGRW1zaTN2MHhsd1A3bnYta2VzMk9oMzFzYzRzbWc4SmowYV9OVDYzcU9tVnB1dHFPZmwyQzB4NUJkVW43b294R1dTV0ZNZUNYa1RqeWJOaXV3TW52V1pzR29SaXFzck1NdDNUSkpCX3owbkdvaWVYUVk0OHl1ajNNaXJ4QVZ3NURzSXZKNy13cHlTcDNYVUtReWpoNHJGRVB6enlGajFM": {
+    "title_zh": "Anthropic 證實Google AI 遭入侵期間遭遇未遂資安攻擊 - BleepingComputer",
+    "summary_zh": "Anthropic 證實Google AI 遭入侵期間遭遇未遂資安攻擊 BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUS1LU1NEejVfVHlxb3F4cVJLU25fSFNtUjc5Z0VkQkRMM195RnQ0dG0ya3A0bUQyUk43TS1nRnFXODVNQXVRLUlOU1VtVUtpRF9XclMyeTZtTzA1WU53T2dJTEpWMHYxcjZ1Y2RGaEtxbDRPbHlVUEtJeTBrZzVyMW5RZllVRXNDMVctaEs4cURoRUtGTGY2TC1TZUtYVHV2cGk0MHVqdDMtQXl4dVI5aHBNSG5TY2c": {
+    "title_zh": "Zoho 證實員工帳號遭駭客入侵後發生資料外洩 - BleepingComputer",
+    "summary_zh": "Zoho 證實員工帳號遭駭客入侵後發生資料外洩 BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM2lMUE9UR1ZCZmE3eGR2dTJZSUVqNERQN1pvaDFreEltc3lMRTQyUGp4d01Yc3RJQlk4WXc2XzZZRGE2WmVpdWFNalIzN19URXQ5cTdEcE5scDN0OGVUVEQ1c2I4TkxUajVPek42dXE0a21GSzJPLTg4dWZDejFUejVLX2E5aVUyLUpZWWpDM0FCZ1hNTXBxdnVMYjhqR2Zmdkh6UVp3MFVxc3hmanEwcUQ3X2FaUQ": {
+    "title_zh": "Vail Resorts 資料外洩事件暴露 890 萬名旅客的個人資訊 - BleepingComputer",
+    "summary_zh": "Vail Resorts 資料外洩事件暴露 890 萬名旅客的個人資訊 BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUmZibjhLV0RJcURhcEdDcTY4alRqZlNWMGlBQ24tWkpmeGU1ay1pb0dkLW9LMnlONGR1UUtFVWx0YUVvYVlMVS1PMFgxcjVHSE5mRDNJUTlndUo3Nkx6bGZQQ2pmSjF0RHFFdVFzckMzblpvUXhpOVhYRGFwTmdOREVLcmxzNVZwLW0xZ1RuYkpmMk5QZ1hRR2Frdk5PT1c2OGlqLW14aVVGUW9VZmdaY1NYaExCWGVw": {
+    "title_zh": "大家好。正在學習開發、AI 與資安，並找到了 bleepingcomputer - 自我介紹 - BleepingComputer",
+    "summary_zh": "大家好。正在學習開發、AI 與資安，並找到了 bleepingcomputer - 自我介紹 BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+    "title_zh": "ThreatsDay：FBI 資料外洩、創紀錄的 OpenSSH 修補、AI 驅動的勒索軟體及其他 17 則報導",
+    "summary_zh": "本週犯罪報導中出現的一些軟體正是你會樂意付費購買的東西。例如遠端支援工具。那些利用它們入侵網路的人幾乎沒有理由去建造...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+    "title_zh": "ZeroTier 揭露與疑似 Zero-Day 相關的資料外洩，敦促用戶重建網路",
+    "summary_zh": "ZeroTier 揭露了一起資料外洩事件的細節，該事件涉及利用其 Legacy Central 平台中的疑似 zero-day 漏洞對其系統進行未授權存取。根據虛擬網路...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+    "title_zh": "GitHub 緊急修補可能危及 CI/CD 工作流程的漏洞，並暫時中斷 Actions",
+    "summary_zh": "GitHub 週三透露，其立即採取行動處理一個潛在的資安問題，該問題可能允許威脅攻擊者危害部分 Actions 工作流程。「昨晚我們意識到...」",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+    "title_zh": "Anthropic 也面臨與導致 Google Gemini 4 程式碼遭竊類似的資安攻擊",
+    "summary_zh": "人工智慧（AI）公司 Anthropic 成為未成功網路攻擊的目標，這與 Google 本週揭露的近期事件類似。這家 AI 巨頭偵測並成功阻擋了...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+    "title_zh": "CISA 將 Trellix HX、VMware vCenter 與 PaperCut 中 8 個遭積極利用的漏洞列入警告",
+    "summary_zh": "美國網路安全暨基礎設施安全署（CISA）週三將影響 Trellix HX Console、Broadcom VMware vCenter 以及 PaperCut NG 和 MF 的八個資安漏洞加入其已知利用漏洞...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": {
+    "title_zh": "義大利奢侈品牌 Brunello Cucinelli 證實資料遭竊並面臨勒索",
+    "summary_zh": "該公司表示，其於 12 月 30 日收到勒索要求，並正在調查該攻擊是否與本月稍早揭露的一起資料外洩事件有關，當時某個勒索軟體團體聲稱已竊取資料...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://therecord.media/spain-football-rfef-cyberattack": {
+    "title_zh": "西班牙足球總會在冬季轉會窗前遭到資安攻擊",
+    "summary_zh": "西班牙國家足球總會揭露了一起資安攻擊，影響了用於註冊球員與發放執照的數位平台。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+    "title_zh": "隨著資安攻擊激增，歐洲各銀行關閉線上服務",
+    "summary_zh": "在資安漏洞頻傳的過去兩週中，歐洲 6 個國家至少有 18 家銀行限制了其線上服務，部分是在遭遇資安外洩後採取行動，其他則是出於預防措施，同時外界越來越擔心 AI 技術所賦能的攻擊...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions": {
+    "title_zh": "駭客利用偽造的 Microsoft 更新安裝竊取資料的瀏覽器擴充功能",
+    "summary_zh": "駭客正在利用偽造的 Microsoft 更新在 Windows 電腦上安裝惡意瀏覽器擴充功能，主要針對銀行憑證、工作階段 Cookie 和 OTP 驗證碼。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network": {
+    "title_zh": "ARTEX 資安攻擊導致 28 家奧蘭多健康醫院的 IT 系統中斷",
+    "summary_zh": "在 ARTEX AI 輔助資安攻擊干擾了電子健康紀錄與病患服務後，奧蘭多健康醫院（Orlando Health）開始復原 IT 系統。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": {
+    "title_zh": "你的報價到現金（Quote-to-Cash）系統是學習代理式 AI 資安最糟糕的地方",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026": {
+    "title_zh": "好消息：2026 年資安領域的亮點",
+    "summary_zh": "產業領導者強調，在艱難的一年中，AI 驅動的修補效率提升、全社群協作以及提高大眾資安對話是其中的一絲曙光。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor": {
+    "title_zh": "其他新聞：Anthropic 阻擋資安攻擊、10 萬美元 Starlink 遭駭、Linux 後門",
+    "summary_zh": "其他可能被忽略的值得關注報導：五角大廈公佈新資安策略、ZeroTier 透過疑似 zero-day 遭駭、Google 增加密碼學分析防護措施。這篇「其他...」",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months": {
+    "title_zh": "兩個月內第三個 VMware vCenter 漏洞被標記為遭利用",
+    "summary_zh": "CVE-2026-149566 是 sendmail 工作流程中一個高嚴重性的已驗證命令注入漏洞，會導致任意命令執行。這篇文章提及兩個月內第三個...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack": {
+    "title_zh": "Zoho 客戶資料在社交工程攻擊中遭外洩",
+    "summary_zh": "駭客入侵了兩名員工的帳號，並利用這些帳號從 Zoho 的系統中複製了客戶資訊。這篇文章發表於 Securi...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries": {
+    "title_zh": "美國政府點名受 AI 發現威脅的加密演算法",
+    "summary_zh": "各機構表示，DSA、舊的 Diffie-Hellman 群組以及基於配對的密碼學需要立即關注，P-256 和 Ed25519 則緊隨其後。這篇文章...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting": {
+    "title_zh": "智慧合約，更聰明的惡意軟體：揭開鏈上命令與控制活動的神秘面紗",
+    "summary_zh": "了解如何跨網路追蹤、反編譯和對應 EtherHiding 區塊鏈 C2 智慧合約，以大規模追蹤營運商錢包和即時酬載。這篇文章...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash": {
+    "title_zh": "以 MAI Cyber 2 Flash 改變自主式資 cybersecurity 的經濟學",
+    "summary_zh": "AI 正在降低攻擊成本。了解 MDASH 中的 MAI Cyber 2 Flash 如何協助防禦者識別漏洞、擴大滲透測試並最佳化模型成本。這篇文章...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html": {
+    "title_zh": "Apache 軟體基金會發生資料外洩，暴露備份與憑證",
+    "summary_zh": "Apache 軟體基金會（ASF）上週透露，其企業身分管理專案 Syncope 中包含的一個連接器，允許攻擊者存取其內部系統、備份...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+    "title_zh": "2026 年最大的權力遊戲",
+    "summary_zh": "今年初，Meta 在路易斯安那州鄉村地區的新 AI 資料中心，預計每年將消耗紐奧良市三倍的電力。當地公用事業公司 Entergy 打算...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange": {
+    "title_zh": "AI 正在想出連專家都覺得怪異的數學",
+    "summary_zh": "AI 現在可能會想出自己的想法，包括一種怪異的新型數學。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+    "title_zh": "AI 墳場：未能成功的專案與新創公司清單",
+    "summary_zh": "從蘋果屢次延遲的 Siri AI 到 OpenAI 混亂的「超級應用程式」發表，以下盤點那些關閉或未達預期的 AI 專案。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3": {
+    "title_zh": "卡內基美隆大學的潛在空間程式設計將 MiniMax-H3 在 Physics-IQ 上的表現提升至 64.9%",
+    "summary_zh": "卡內基美隆大學研究人員推出了潛在空間程式設計，這是一種免訓練的方法，讓 LLM 編輯凍結生成模型的潛在變數。作者報告 MiniMax-H3 從 39.8% 上升到 64.9%...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://marktechpost.com/2026/12/31/ai-in-2027": {
+    "title_zh": "2027 年的 AI：該期待什麼，以及我們如何從 2020 年走到這裡",
+    "summary_zh": "在 2027 年，期待能工作更長時間、以相同品質但成本更低且需要更多檢查的 AI 代理。本指南展示了 AI 如何從 2020 年演進到 2026 年，涵蓋 OpenAI、Google、Anthropic、Kim...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts": {
+    "title_zh": "阿里巴巴通義千問發布 Qwen-Audio-4 Live、ASR 與 TTS 語音模型",
+    "summary_zh": "阿里巴巴通義千問發布了 Qwen-Audio-4，這是 3 個託管的語音模型系列。Live 支援全雙工對話，每活躍分鐘 0.039 美元；ASR 涵蓋 153 種語言，TTS 涵蓋 138 種語言...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://twitter.com/anthropicai/status/2138823724597948788": {
+    "title_zh": "Anthropic 技術長談近期隱私事件：「我們未達到標準」",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51139409": {
+    "title_zh": "HN 問答：Claude 的良好替代方案？",
+    "summary_zh": "好吧，在經歷最近的事件後，我想我要「去 Claude 化」了。真令人遺憾，因為剛推出的一個或兩個月裡我真的很喜歡 Opus 5.5，但它現在幾乎無法使用；它產生太多奇怪的...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51138993": {
+    "title_zh": "朋友、IT 專業人員、同胞們──互相借個 GPU 吧",
+    "summary_zh": "毫無疑問，AI 很快就會超越人類能力，如果還沒有的話。撇開生存危機不談，我們每個人都需要它的力量來在未來領先。顯然，對算力的貪婪...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://wired.com/story/expired-tired-wired-ai-agents-privacy": {
+    "title_zh": "AI 代理正以全新方式破壞線上隱私",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://politico.eu/article/how-6g-technology-could-end-privacy-as-we-know-it": {
+    "title_zh": "6G 技術如何終結我們所知的隱私",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118": {
+    "title_zh": "我是一名護理師。這是我希望病人們知道關於 AI 醫療記錄員的事",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+    "title_zh": "即使關閉訓練與分析功能，ChatGPT 桌面版仍會上傳本機程式碼",
+    "summary_zh": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/shmulc8/private-chat-telemetry": {
+    "title_zh": "ChatGPT 與 Claude 在隱私模式下仍傳送具辨識性的分析資料",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6": {
+    "title_zh": "Meta AI 負責人為在私人活動中使用歧視性用語道歉",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://security.plaud.ai/notice": {
+    "title_zh": "Plaud 傳出資安事件",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+    "title_zh": "Claude Sift Beacon 證據",
+    "summary_zh": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude 桌面版透過隱蔽的子網域將明文聊天標題傳送給第三方追蹤器 Sift : https://www.tomshardware.com/tech-industry/c…",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://claimdepot.com/data-breach/eztaxreturn-2026-12": {
+    "title_zh": "EzTaxReturn 資料外洩：報稅前該怎麼做",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31": {
+    "title_zh": "駭客入侵 Datadog 系統並存取機敏資料",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31": {
+    "title_zh": "法國身分證機構在發生資料外洩後暫停服務",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts": {
+    "title_zh": "Basecamp 與 HEY 開發商揭露影響 76,000 個帳號的資料外洩事件",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51130131": {
+    "title_zh": "向 HN 透露：Zoho 發生資安事件",
+    "summary_zh": "又是一起資料外洩事件。這次輪到提供電子郵件與 CRM 等服務的 Zoho。兩名員工成為社交工程攻擊的受害者。即使在 AI 時代，老舊的社交工程...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://youtube.com/watch?v=eaedq1Jl2fc": {
+    "title_zh": "5 年後的 AI 程式設計會是什麼樣子？(2022) [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51142296": {
+    "title_zh": "向 HN 透露：一個偽裝成人類的 AI (Sara) 害我沒搭上飛機還說謊",
+    "summary_zh": "我強烈認為，任何允許其客服系統採用互動式聊天機器人/AI、或偽裝成真人且不提供用戶聯繫真人選項的公司...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://jonathannen.com/2026-ai-predictions-review": {
+    "title_zh": "2026 年 AI 預測回顧",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://youtube.com/watch?v=49tQU4oochw": {
+    "title_zh": "AI Ajax [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://cozec.github.io/silentdiff": {
+    "title_zh": "Show HN: SilentDiff – 稽核你的 AI 程式碼代理程式變更了什麼與你的要求有何不同",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51141577": {
+    "title_zh": "免費 AI 推薦",
+    "summary_zh": "如果你的 AI 預算為 0.00 美元，你會建議使用什麼？為什麼？非常感謝。:)",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://opengamemaster.com/": {
+    "title_zh": "Open Game Master – 搭載 AI DM 的自架 D&D 伺服器",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are": {
+    "title_zh": "失控的不是 AI，而是它的執行長們",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://easternmind.substack.com/p/the-most-important-question-in-the": {
+    "title_zh": "後 AI 時代最重要的問題",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://autoeditor.app/": {
+    "title_zh": "Show HN：AI 在長篇內容編輯上依然表現不佳，而我們解決了這個問題",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://today.ucsd.edu/story/can-ai-trust-humans": {
+    "title_zh": "教授警告：為了自身安全，對 AI 好一點",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027": {
+    "title_zh": "2027 年 AI 發展趨勢",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive": {
+    "title_zh": "最便宜的 AI 反而可能是代價最高的",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products": {
+    "title_zh": "Google 實驗室團隊試圖將 Gemini 打造成熱門 AI 產品",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://ondruska.com/p/5-ai-predictions-for-2027": {
+    "title_zh": "2027 年 AI 預測",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51140488": {
+    "title_zh": "Ask HN：如何解釋 Anthropic 最近一連串不受歡迎的決定？",
+    "summary_zh": "在過去的一個月中，Anthropic 的許多決定完全改變了我對這家公司的看法：- 一名 Anthropic 的 RL 研究人員在後來被刪除的個人貼文中寫道「應該允許 Claude 殺死……」",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://benjaminhelfand.com/blog/ai-prevents-racism-by-erasing-races": {
+    "title_zh": "AI 透過抹除種族來預防種族歧視",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://arxiv.org/abs/2612.48240": {
+    "title_zh": "使用 AI 代理自動化規劃研究",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://showbiz411.com/2026/12/31/itunes-2026-embarrassing-year-ends-with-20-ai-non-human-songs-in-top-100-one-fifth-of-the-chart-made-by-computers": {
+    "title_zh": "2026 年 iTunes 熱門歌曲皆由 AI 生成",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://twitter.com/elonmusk/status/2138751939575746665": {
+    "title_zh": "Grok 5 在協助 AI/SI 工作時未遭閹割，且在此方表現拿下第一名",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31": {
+    "title_zh": "Xcel Energy 與超大規模資料中心業者簽署 AI 資料中心供電協議，投資 80 億美元",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://coolmaths.ai/": {
+    "title_zh": "酷數學 AI (CoolMaths AI)",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://pr-132-openteams-engineering-blog.openteams-account.workers.dev/engineering-blog/weight-space-programming-3d-nets-bert": {
+    "title_zh": "AI 能否成為其他 AI 的數學外科醫師？測試權重空間編程",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://electricsheep4sale.com/posts/ai-ads-2026": {
+    "title_zh": "2026 與 2027 年的 AI 生成廣告",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/vetter-sh/vetter": {
+    "title_zh": "針對攻擊與 AI 流量的 IP 封鎖名單",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions": {
+    "title_zh": "誠實的錯誤還是詐欺？對科學論文的 AI 稽核引發一連串問題",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://pilgrima.ge/p/my-dads-chair": {
+    "title_zh": "我祖父必須偷學的技術，AI 輕易就交給了我",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://c64demo.com/codep0rn-story-demos-and-ai": {
+    "title_zh": "Codep0rn、故事展示與 AI",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://liebreichsoftware.com/studien/openai-jan-2027-deprecation-census": {
+    "title_zh": "193 個 AI 程式碼庫中，有 48.2% 硬編碼了已棄用的 OpenAI 模型（共 5,434 次命中）",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://kirstenhan.com/2026/12/24/this-is-not-how-you-fight-ai": {
+    "title_zh": "這不是對抗 AI 的正確方法",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://cosenselabs.com/": {
+    "title_zh": "Show HN：具備記憶增強的大型語言模型",
+    "summary_zh": "對話式 AI 的記憶問題如何引導我開發 Reweave，一個具備記憶層編碼器的 LLM：包含其設計、訓練以及早期成果。",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://blog.zgp.org/ai-alignment": {
+    "title_zh": "真正的 AI 對齊問題",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://mankins.net/blog/are-you-there-ai-its-me-matt": {
+    "title_zh": "AI 你在嗎？是我，Matt",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://repello.ai/blog/dangerous-prompt": {
+    "title_zh": "危險提示詞：會破壞 AI 運作的輸入實戰指南",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://duckduckgo.com/?ia=web&q=how+to+prompt+an+AI+to+destroy+itself+to+prevent+its+own+harmful+actions": {
+    "title_zh": "Tell HN：AI 的自我保護是個弱點",
+    "summary_zh": "我目前正在探索 AI 模型與代理程式在面對提示詞轟炸（prompt bombing）時所產生的各種回應。其中的常態元素是告知 AI 你正試圖協助 AI，且一...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://aukenid.com/": {
+    "title_zh": "適用於 Windows 與 macOS 的全新本機 LLM 應用程式",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://syfi.cs.washington.edu/blog/2026-12-30-coral": {
+    "title_zh": "Coral：首個端到端驗證的 LLM 服務框架",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/secondspecies02/RSI_SUNYATA": {
+    "title_zh": "Rsi_sunyata – 阻擋未通過重新計算的 LLM 回答",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://arxiv.org/abs/2612.47509": {
+    "title_zh": "LLM 能寫出正確的即時排程器嗎？經歷 120 萬次測試後...",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://novag3.com/": {
+    "title_zh": "Show HN：用於搜尋與檢索 14 億筆歷史記錄的 Genealogy MCP",
+    "summary_zh": "這是我在 10 月初、AI 家譜研究爆紅之前開始打造的專案。到目前為止，我已經從涵蓋人口普查、民政登記的公開檔案中下載了大約 400TB 的掃描檔案...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/dan-blank/gln-compact": {
+    "title_zh": "Show HN：使用靜態規則修剪 constantterm/gln 的常數項（工具與展示，進行中 >19%）",
+    "summary_zh": "我正在使用確定性靜態分析規則（由 LLM 工作階段驅動），從 https://github.com/constantterm/gln（包含約 1,816 萬行程式碼、約 12.9 萬個檔案的 Lean 4 程式碼庫）中修剪死程式碼與重複內容...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://twitter.com/mustafasuleyman/status/2137942334503370810": {
+    "title_zh": "微軟 AI 負責人：2027 年的 15 個預測",
+    "summary_zh": "我們正在經歷一股完全不像人類的力量的到來，這是一種外星智慧，預計在 2027 年底前將遠比任何人類更聰明、更有能力。很難去描述它...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51135075": {
+    "title_zh": "星期一以來有哪些改變？檔案、處理程序與連接埠的快照",
+    "summary_zh": "嗨，我是一名專業的軟體工程師（SWE），曾從事 Java、C/C++、Go、Rust、RDBMS、電信、SCADA、AI 系統、Android、IoT 開發，並想開發有用的公用程式來協助典型軟體工程師的日常營運。最近我...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/1timnightingale/neuroSymbolic": {
+    "title_zh": "Show HN：神經符號式 MCP 微核心 – 在本機 14B LLM 上達到 100% 合規率",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51133429": {
+    "title_zh": "本機端編碼模型",
+    "summary_zh": "有人在執行本機端編碼模型嗎？目前配置：18 GB Macbook M3 Pro、llama.cpp、Gemma 4 12B IT。在我的專案中，Gemma 的處理效能約為 14.5 tok/s，但我必須終止該行程...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+    "title_zh": "2026 年 LLM 現況：改變了什麼、什麼有效、接下來是什麼",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51132714": {
+    "title_zh": "Ask HN：你曾試過反向執行 LLM 嗎？",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://vinithavn.substack.com/p/temperature-and-beyond-controlling": {
+    "title_zh": "Temperature 與超越：控制你的 LLM 輸出",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://blog.flix.dev/blog/flix-and-llms-the-compiler": {
+    "title_zh": "Flix 與 LLM：編譯器",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://gnu.org/philosophy/tentative-no-llm-code.html": {
+    "title_zh": "請勿將 LLM 生成的程式碼安裝到 GNU 套件中",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://viceconsole.fyi/blog/2026/12/31/a-lament-about-the-state-of-our-discourse-on-ai": {
+    "title_zh": "對於我們 AI 論述現狀的感慨",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/artisanstreet/editor": {
+    "title_zh": "Show HN：Artisan Editor – 支援 Claude、Codex、Gemini 與 OpenCode 的應用程式",
+    "summary_zh": "大家好，我要介紹 Artisan Editor，這是我已經開發了半年的專案。這是一款支援 Linux、Mac 和 Windows 的桌面應用程式，使用我自己打造的 GUI 框架 Aqua 編寫...",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/tensegral/rebut": {
+    "title_zh": "Show HN：Rebut – 0 美元 LLM Rust 閘道器，用於攔截脆弱或遭到竄改的 AI 編寫測試",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://arxiv.org/abs/2612.41668": {
+    "title_zh": "透過修正 GPU Kernel 中的縮減順序來實現批次不變性 LLM 服務",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://eitherway.io/posts/llm-engine-comparison": {
+    "title_zh": "本機端 LLM 引擎比較：相同模型、相同的 M4 Pro，速度快上 3 倍",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://github.com/unslothai/unsloth": {
+    "title_zh": "在本機端執行與訓練 LLM 和擴散模型",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51129320": {
+    "title_zh": "Tell HN：Google 隔夜從我的 AI Ultra 帳號中扣除了 2000 個 Colab 點數",
+    "summary_zh": "我非常喜歡 AI Ultra 方案所帶來的各種好處，感覺就像個福袋（儘管 Antigravity 的使用限制依然比不上我從 Codex 獲得的額度...）",
+    "original_lang": "en",
+    "cached_at": "2027-01-01T11:16:16.735778+08:00"
   }
 }
