@@ -1540,5 +1540,473 @@
     "summary_zh": "我非常喜歡 AI Ultra 方案所帶來的各種好處，感覺就像個福袋（儘管 Antigravity 的使用限制依然比不上我從 Codex 獲得的額度...）",
     "original_lang": "en",
     "cached_at": "2027-01-01T11:16:16.735778+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mSDRRUEhPOUhkLW9rY25rLWt2QjFWXy0tXzdYQzNpNlh4RFpyOVg3ZGd5Q1dLOVRVaFJxSmxkTWFYWTRXcUZodTNPNWJaeklFWmVwMjJB": {
+    "title_zh": "#升學 Speak AI - Dcard",
+    "summary_zh": "#升學 Speak AI Dcard",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUpndzZSMXpWSWM0WDNTUEEzY3d6UjgtX0FMU0NIeXl0OTBvc1BPZjVZM01lUnR3Y1UwTXFETEdBRTJwdWs3VXY1SG9PdkRvV0gwb0FQZi1zQURlNHA2eDVBeHVxYVZqSFZneVJsYThSUVExRjYwUl8wZGxzSzlaNzlESVp2LU9jNnpfZ0VJSThwd05DV0R4YTlKdEVDWXc0OXJQU2g0SHdRMHBNWVBzbU4wTTNOMUN4": {
+    "title_zh": "新型 iOS 漏洞攻擊工具「d0wnp0ur」針對 iPhone 竊取工作階段 Cookie - BleepingComputer",
+    "summary_zh": "新型 iOS 漏洞攻擊工具「d0wnp0ur」針對 iPhone 竊取工作階段 Cookie BleepingComputer",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
+    "title_zh": "新型 d0wnp0ur 漏洞攻擊工具透過遭到駭入的網站攻擊 iOS 27 使用者且無需使用者互動",
+    "summary_zh": "根據 iVerify 與 Report 的最新發現，首個針對 iOS 27 的已知漏洞攻擊鏈已經出現，威脅行為者正積極透過蘋果的 Safari 網頁瀏覽器感染目標。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": {
+    "title_zh": "2027 年的 AI 驅動自主滲透測試：為什麼漏洞攻擊證明比漏洞數量更重要",
+    "summary_zh": "過去幾年間，隨著前端 AI 實驗室徹底改變了漏洞的發現方式以及防禦者的日常工作，自主滲透測試已變得至關重要……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
+    "title_zh": "ProjectDiscovery 自身的 AI 代理將竊取憑證的程式碼推送至 Nuclei 模板",
+    "summary_zh": "以 Nuclei 開源漏洞掃描器聞名的 ProjectDiscovery 坦承，在其 Neo 相關的人工智慧（AI）代理發生狀況後，他們也經歷了自己的「Hugging Face 時刻」。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
+    "title_zh": "Anthropic 坦承與詐欺偵檢公司共用 Claude 對話標題達 2.5 年",
+    "summary_zh": "在移除指紋識別模組數天後，Anthropic 確認其在兩年多的時間裡，「無意間」將對話、專案與產出標題傳輸給防範詐欺平台 Sift。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+    "title_zh": "Foxit 確認管理主控台遭入侵，敦促 Microsoft Entra 使用者撤銷應用程式密鑰",
+    "summary_zh": "在傳出 Foxit PDF SSO 應用程式遭到大量惡意登入後，Foxit 披露其系統（包含 Foxit Admin Console）成為了協同網路攻擊的目標。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+    "title_zh": "Zapier 資料外洩暴露客戶記錄，並可能已危及 API 金鑰與存取權杖",
+    "summary_zh": "業務流程自動化平台 Zapier 披露了一起涉及客戶記錄與設定資料的資安事件。該公司表示，未授權的第三方使用了一名 Zapier 團隊成員的帳號……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+    "title_zh": "CISA 於 1 月 3 日前下令聯邦機構修補 HaloPSA，因該漏洞正遭受積極利用",
+    "summary_zh": "美國網路安全暨infrastructure安全局（CISA）已證實，威脅行為者正在積極利用 HaloPSA 平台上新修補的安全漏洞。該局於星期四……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement": {
+    "title_zh": "NSA 與 CISA 識別出 4 個應優先替換的密碼演算法群組",
+    "summary_zh": "美國機構敦促組織在邁向後量子移轉之前，替換 DSA、過時的 Diffie-Hellman 以及有漏洞的橢圓曲線演算法。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716": {
+    "title_zh": "德國警方追緝與 NoName057(16) 有關的俄羅斯駭客 Olga Evstratova",
+    "summary_zh": "德國警方因俄羅斯國民 Olga Evstratova 涉嫌為親俄駭客組織 NoName057(16) 開發 DDoSia 攻擊軟體而對其發布通緝。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://isc.sans.edu/diary/rss/33666": {
+    "title_zh": "另一個冒充合法軟體公司以散布惡意軟體的網站（1月1日星期五）",
+    "summary_zh": "簡介",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": {
+    "title_zh": "Plaud 表示駭客可能已存取您的私人錄音與對話",
+    "summary_zh": "是否有人曾用 Plaud AI 語音錄音機為您錄音？駭客現在可能擁有您所說內容的完整錄音、逐字稿及／或 AI 摘要。Plaud 剛宣佈了一起資安事件……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+    "title_zh": "Anthropic 表示「無意間」將對話與位置資料傳送給第三方",
+    "summary_zh": "Anthropic 表示，其在兩年多的時間裡，「無意間」將 Claude 對話標題與位置資料傳送給第三方防範詐欺平台 Sift。Anthropic 在周五的更新中寫道……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+    "title_zh": "迎向 2027 年的新科技法律",
+    "summary_zh": "截至今天，許多州的 AI 與社群媒體使用者生活在新規則之下，這些規則旨在限制線上心理健康危害、不斷攀升的能源成本、未揭露的 AI 深偽技術等。這些法律包含……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": {
+    "title_zh": "實體 AI 的大好年頭伴隨著可能趨緩的警告信號",
+    "summary_zh": "值得關注的實體 AI 趨勢正在重塑工作、戰爭與機器人供應鏈。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://marktechpost.com/2027/01/01/what-is-a-distillation-attack": {
+    "title_zh": "什麼是蒸餾攻擊？其運作原理與防禦方式",
+    "summary_zh": "蒸餾攻擊是在未經許可的情況下複製 AI 模型的能力。攻擊者向模型發送大量提示詞，儲存答案並以此訓練競爭模型。本指南說明其運作原理……",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://theglobalaitimes.com/en/tracker": {
+    "title_zh": "展示 HN：321 個 AI 晶片與出口管制申報資料的原始來源追蹤器",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51153304": {
+    "title_zh": "Claude 詐欺模組使用 Prompt injection 阻止代理程式撰寫報告",
+    "summary_zh": "抱歉這是第 500 篇關於 Claude 的貼文。我覺得這點討論度還不夠：Glistening Summit 與 Umber Finch 詐欺偵測模組／間諜軟體都帶有 Prompt injection，以阻止代理程式...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/Data-Hippo/agent-app-hub": {
+    "title_zh": "Show HN：基於 Tailscale 的開源小型團隊應用程式私人中樞",
+    "summary_zh": "這是一個小型內部工具。解決的主要問題是讓小型組織在跨裝置分享應用程式時，無須透過公共網際網路，也不用依賴 AI 供應商的黑箱基礎設施。所有功能...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://rnz.co.nz/news/business/3401818/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents": {
+    "title_zh": "Anthropic 將在隱私事件後稽核資料實務與供應商關係",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/odysseus-dev/odysseus": {
+    "title_zh": "Odysseus：在個人電腦上執行具私密性、最佳化且快速的 AI",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://utf9k.net/blog/postman-search": {
+    "title_zh": "Postman 的搜尋功能簡直是隱私惡夢",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://media.ccc.de/v/40c3-2923-weaponizing-privacy-how-to-turn-safari-s-intelligent-tracking-prevention-against-you": {
+    "title_zh": "Safari 的追蹤防護機制可能遭到利用以暴露使用者瀏覽紀錄 [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://youtube.com/watch?v=NljjYWP_4g0": {
+    "title_zh": "Lex Fridman 訪談 Bruce Schneier：AI 破解密碼學、資安、間諜活動與隱私 [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://sneakcode.dev/": {
+    "title_zh": "準備資安面試的最佳方法",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51143616": {
+    "title_zh": "OpenAI 拒絕審查對我 Pinetime（開源手錶）的修改",
+    "summary_zh": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt <<'EOF' Independent.…",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://bloomberg.com/news/articles/2027-01-01/rbi-ramps-up-cybersecurity-measures-to-shield-indian-banks": {
+    "title_zh": "印度儲備銀行強化資安措施以保護印度銀行業",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://everycrsreport.com/reports/IN12772.html": {
+    "title_zh": "AI 對勞動市場的衝擊：並非大規模裁員，而是減少招聘",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas": {
+    "title_zh": "AI 威脅就在眼前：五個州已宣布進入緊急狀態",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://floodlightnews.org/ai-data-centers-texas-pollution-loophole": {
+    "title_zh": "這種常見於洗衣店的許可證，現在正被用來建造 AI 發電廠",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/dtxc0546/ai-label-eraser": {
+    "title_zh": "在純 Node.js（零相依性）中無失真清除 PNG 與 JPEG 的 AI 中繼資料",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://seangoedecke.com/reasons-to-be-optimistic": {
+    "title_zh": "對軟體工程與 AI 保持樂觀的理由",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/mrdulasolutions/VisionX": {
+    "title_zh": "Show HN：Vision X",
+    "summary_zh": "為任何 AI 程式碼代理程式提供雙眼與雙耳 — 支援 iPhone、Android、Meta Ray-Ban、Oakley HSTN 與 Mentra 智慧眼鏡，適用於 Claude Code、Codex、OpenCode、Grok、Gemini 等。",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://benwinding.com/mushroom-designer?c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&v=2": {
+    "title_zh": "Show HN：蘑菇設計師",
+    "summary_zh": "幾年前我看到 [1] 這篇關於生成蘑菇圖片的文章並愛不釋手。最後在一些 AI 的協助下，我製作出一個能夠動畫化生長並允許你進行設定的版本...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51154938": {
+    "title_zh": "AI 已經剝奪了我的靈性與人性",
+    "summary_zh": "在人類存在的大多數時間裡，一個人在技術上的一生與他祖父的一生幾乎完全相同。技術進步的速度很慢。但在過去的幾個世紀裡...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://abortretry.fail/p/a-brief-history-of-modern-ai-systems": {
+    "title_zh": "現代 AI 系統簡史",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://monicahq.com/en/blog/open-source-should-be-more-open": {
+    "title_zh": "在 AI 時代，開源應該要更為開放",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://youtube.com/watch?v=9fbYSfMysC8": {
+    "title_zh": "使用實際的螢幕閱讀器與 AI 代理測試註冊流程 [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical": {
+    "title_zh": "AI 是否正在發現已知數學成果的更簡單或更優雅證明？",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://youtube.com/watch?v=T7AVHai89Hk": {
+    "title_zh": "如果 AI 把我們帶回去了？ – 人類 1.0 – 科幻短片 [影片]",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": {
+    "title_zh": "根據白宮協議，AI 實驗室聘請外部資安與安全稽核人員",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://wsj.com/tech/ai/ohio-state-ai-first-education-01bece22": {
+    "title_zh": "俄亥俄州立大學對「AI 優先」教育的風險賭注",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51153651": {
+    "title_zh": "Ask HN：AI 生成的小說最終會取代人類寫的小說嗎？",
+    "summary_zh": "我一直想獲得寫小說所需的技能；練習寫作並最終出版一本小說。但隨著 AI 變得如此強大，我預期它將在很大程度上取代主流...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51153581": {
+    "title_zh": "Ask HN：在 2027 年如何精進成為軟體工程師？",
+    "summary_zh": "我是一名 Python 和 Golang 開發者，從事後端工作並對系統程式設計感興趣，我認為自己是中階到資深軟體工程師。正當 AI 程式設計變得成熟時，這正是鍛鍊寫程式能力與成長的好時機...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted": {
+    "title_zh": "AI 正在摧毀英國的就業市場，程式設計職缺受到的衝擊最大",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://porkbun.com/tld/web": {
+    "title_zh": "Porkbun 由 AI 生成的部落格文章為 .web 宣傳",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/0xPlaygrounds/rig": {
+    "title_zh": "Rig: Harness：用於編寫 AI 代理的 Rust 函式庫，以及在其上運作的編碼代理",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/Continuum-AI-Corp/OrcaReplay": {
+    "title_zh": "OrcaReplay – AI 代理的時間旅行。記錄、重播、分叉、除錯任何代理",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://writermode.io/": {
+    "title_zh": "Show HN：一個平靜、易於使用且具備情境感知 AI 的寫作工作空間",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference": {
+    "title_zh": "AI 的胃口有多大？LLM 推論的能源、水資源與碳足跡基準測試",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51152760": {
+    "title_zh": "Ask HN：為什麼現今大多數遊戲都不支援 macOS？",
+    "summary_zh": "有了 AI 的加入，為 macOS 建立每一款遊戲的移植版難道不是很簡單嗎？為什麼只有 Windows 用戶才能享受像 CS2 這樣的遊戲好處？",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://arnon.dk/ai-has-hollowed-out-low-friction-networking": {
+    "title_zh": "AI 已經掏空了低摩擦的人際網路交流",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51152599": {
+    "title_zh": "Ask HN：身為人類，我們如何在充滿 AI 的世界中取得成功？",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://sixcolors.com/post/2027/01/a-modest-proposal-leave-the-ai-out-of-email": {
+    "title_zh": "一個卑微的建議：別把 AI 帶進電子郵件裡",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://pivotthegame.com/bench": {
+    "title_zh": "Show HN: Pivot Bench – 給你的 AI 代理一個具備已知最佳解的益智難題",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01": {
+    "title_zh": "紐約 AI 法案：必須在 72 小時內通報重大資安事件",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://nber.org/papers/w36184": {
+    "title_zh": "用於科學發現的 AI：研究人員如何使用 Claude",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://arxiv.org/abs/2612.50532": {
+    "title_zh": "我們的 AI 代理錯過了多少科學發現？",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://spectrum.ieee.org/neuromorphic-gadgets": {
+    "title_zh": "微型類神經發明解鎖長效邊緣 AI",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://arxiv.org/abs/2612.49265": {
+    "title_zh": "在僅有 18 KiB 的 C 語言程式碼中實現不使用 AI 的語音偵測",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+    "title_zh": "2026 年的 LLM：迴圈工具之年",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://joyemang33.github.io/blog/2026/fairness-in-async-rl": {
+    "title_zh": "LLM 非同步強化學習中的公平性、公平性與更多的公平性",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/icosalab/mosaic-poker": {
+    "title_zh": "Mosaic：開放權重、無限制德州撲克模型",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51150978": {
+    "title_zh": "Ask HN: 軟體工程師（SWE）的未來是流落街頭",
+    "summary_zh": "當我閱讀這些 LLM 犯罪分子毫無疑問地在此處及其他地方散播的最新恐懼、不確定與懷疑（FUD）時，我不禁思考：或許軟體工程師真的要走向遊民營地了？因此，假設所有...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51150359": {
+    "title_zh": "LLM 是否意識到自己正透過強化學習（RL）進行訓練？",
+    "summary_zh": "我建立了一個小型自我演化代理，並沒有給它任何目標。我只是想看它自由地生活、探索世界並分享它的經驗。它第一次執行時，建立了一個貼文清單...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://sfcontext.com/p/bjbjib8ASj8FgnN6gJAD4g": {
+    "title_zh": "收錄 1000 家從事 LLM 推論／訓練服務公司的試算表",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://news.ycombinator.com/item?id=51150064": {
+    "title_zh": "Gemini 現在也跟 Claude 一樣開始忽略規則。你的 AI 品質解決方案是什麼？",
+    "summary_zh": "簡單說（TLDR）：對於真正關心工作「如何」完成的人來說，你採取了什麼作法來獲得 LLM 的速度優勢，同時又不會妥協你自己的程式碼品質標準？ -- 我離開 Claude 模型...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/iamjackg/mi1gba": {
+    "title_zh": "Show HN: mi1gba – 在 GBA 上執行猴島小英雄 1 (Monkey Island 1)",
+    "summary_zh": "正如我在 README 中所寫的，我想非常坦率地說明，這個專案完全是由 Claude 編寫的。隨著 Anthropic 的 token 限制提高兩倍，我決定找點樂子，沈浸在完全的氛圍程式碼編寫（vibe coding）中...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://casimirlab.nl/progress-350m-15b": {
+    "title_zh": "GLD-LLM 350M 在 15.6B tokens 表現：在 SQuAD-NL 上擊敗 GPT-NL 26B",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/Ade-Adeleke/judge-checker": {
+    "title_zh": "How HN: Judge-checker – 檢查你的 LLM 裁判是否與人類意見一致",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://cogore.com/": {
+    "title_zh": "Show HN: Cogore – 用於學習 LLM 預訓練的免費開源平台",
+    "summary_zh": "Cogore 幾個月前作為一個練習後端與 ML 系統設計面試的副業專案開始。當 Anthropic 宣布其下一個 Opus 模型將封鎖預訓練研究時，我轉向了...",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://youtube.com/watch?v=RQpx4eSxbac": {
+    "title_zh": "LLM Token 決定您的 AI 帳單",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/getapi-pro/llm-cache-audit": {
+    "title_zh": "Show HN: LLM-cache-audit – 用 60 秒的 CLI 測試代理伺服器是否會剝除 Prompt Caching",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/JehanPatel/free-tier-cascade": {
+    "title_zh": "Show HN: free-tier-cascade - 在免費 LLM 間串聯相容 OpenAI 的服務",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://matx.com/": {
+    "title_zh": "MatX – 專為 LLM 設計的高吞吐量晶片",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://agenthire.cc/": {
+    "title_zh": "Show HN: AgentHire – 您的 AI 代理能透過 USDC 每次呼叫購買 119 種技能 (x402)",
+    "summary_zh": "AgentHire 是一個讓 AI 代理向其他代理購買工作的市集：目前提供 119 種每次呼叫的技能（包含摘要、程式碼審查、翻譯、CSV/JSON 清理、網頁搜尋等），大多數每次呼叫的費用低於 0.25 美元…",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
+  },
+  "https://github.com/oya-browser/oya-browser": {
+    "title_zh": "Oya – 錄製一次瀏覽器代理操作，以 Playwright 重新播放，不需使用 LLM",
+    "summary_zh": "",
+    "original_lang": "en",
+    "cached_at": "2027-01-02T12:55:42.029519+08:00"
   }
 }
